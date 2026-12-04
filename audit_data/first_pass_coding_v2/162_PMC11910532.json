@@ -1,0 +1,131 @@
+{
+  "idx": 162,
+  "pmcid": "PMC11910532",
+  "eligibility": "include",
+  "exclusion_code": "",
+  "eligibility_reason": "Original research training and evaluating a lightweight improved YOLOv8n bounding-box detector (with GhostNet, MPCA, and SIoU) on NEU-DET.",
+  "detector_family": "YOLOv8",
+  "is_preprint_or_version_note": "",
+  "datasets": [
+    {
+      "dataset": "NEU-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "1800 images, 6 classes (300 each), Northeastern University [39]",
+          "evidence": "The NEU-DET dataset contains a total of six major types of steel surface defects, including crazing, pitter surface, patches, rolled-in scale, scratches and inclusion. With 300 images of each type of defect, for a total of 1,800 images.",
+          "location": "§Experiment and discussion / Materials"
+        },
+        "F02": {
+          "status": "reported",
+          "value": "train/test/val (verification) 8:1:1 (1440/180/180; stratified sampling across categories)",
+          "evidence": "The dataset was divided into a training set (1440 images), test set (180 images) and verification set (180 images) according to an 8:1:1 ratio.",
+          "location": "§Experiment and discussion / Materials"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (Supplementary Material 1 & 2 .rar files not obtained offline)"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (Supplementary Material 1 & 2 .rar files not obtained offline)"
+        },
+        "F05": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (Supplementary Material 1 & 2 .rar files not obtained offline)"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (verification/validation set exists, but checkpoint selection criterion not stated)"
+        },
+        "F07": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "Tables 1–6 (quantitative tables do not specify test vs verification set; only Fig. 8 qualitative comparison mentions 'the same test set')"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "§Experiment and discussion / Materials, Tables 1–6"
+        },
+        "F09": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (Supplementary Material 1 & 2 .rar files not obtained offline)"
+        },
+        "F10": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (Supplementary Material 1 & 2 .rar files not obtained offline)"
+        },
+        "F11": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (Supplementary Material 1 & 2 .rar files not obtained offline)"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (Supplementary Material 1 & 2 .rar files not obtained offline)"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (Supplementary Material 1 & 2 .rar files not obtained offline)"
+        },
+        "F14": {
+          "status": "ambiguous",
+          "value": "mixed/unclear (explicitly rerun under identical protocols/environment for Table 1 backbone comparisons and Table 6 ablations; not explicitly stated for Table 4 external baselines though FPS and model size are reported for all rows)",
+          "evidence": "All experiments were carried out under identical network environment and parameters.",
+          "location": "§Lightweight model comparison experiment, §Comparison experiment of different models, §Ablation experiment, Tables 1, 4, 6"
+        },
+        "F15": {
+          "status": "ambiguous",
+          "value": "NVIDIA GeForce GTX2080Ti (11G) GPU reported in Materials and FPS (171.5) in Table 4; inference batch size, precision, and pre/post-processing inclusion not reported",
+          "evidence": "The experiment utilizes the Windows operating system, with a CPU model of Intel i9-9900k@3.60 GHz and a GPU model of NVIDIA GeForce GTX2080Ti graphics card with 11G video memory.",
+          "location": "§Experiment and discussion / Materials, Table 4"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "no code URL in manuscript; Data availability states 'Data is provided within the manuscript or supplementary information files' (Supplementary Material 1 & 2 .rar files not obtained offline)",
+          "evidence": "",
+          "location": "Data availability, §Electronic supplementary material (full text checked)"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (Supplementary Material 1 & 2 .rar files not obtained offline)"
+        }
+      },
+      "main_result": {
+        "model": "Improved YOLOv8n (GhostNet + MPCA + SIoU)",
+        "map50": 78.6,
+        "map50_95": null,
+        "baseline": "YOLOv8n",
+        "baseline_map50": 77.4,
+        "improvement_pp": 1.2,
+        "single_run": null,
+        "evidence": "Ours | 0.786 | 2.04 | 171.5 | 5.1 | 4.5",
+        "location": "Table 4, Table 6, Abstract, §Conclusion"
+      }
+    }
+  ],
+  "code_links": [],
+  "coder_notes": "Re-coded by Gemini (Gemini 4 Hydrogen) on 2026-11-14. Fixed detector_family from erroneous 'YOLO11' to 'YOLOv8', fixed F15 from 'reported' to 'ambiguous' (FPS reported in Table 4 and GTX2080Ti GPU in Materials, but inference batch size, precision, and pre/post-processing not stated), refined F14, and fixed main_result (previous regex fabricated map50=75.0/baseline=72.5, whereas Table 4 and Table 6 report 0.786 vs YOLOv8n 0.774, +1.2 pp as also stated in Abstract). Note Table 3 (IoU ablation) reports SIoU with mAP50=0.786, P=0.752, R=0.747 (matching Table 6 Model 5) and mAP50-95=0.456, but Table 4 and Table 6 omit mAP50-95 so main_result.map50_95 is kept null. Unobtained supplementary files noted in XML: 41598_2025_93469_MOESM1_ESM.rar and 41598_2025_93469_MOESM2_ESM.rar (linked via DOI 10.1038/s41598-025-93469-5, not checked offline). Internal inconsistencies: Table 4 includes Chinese column header '模型大小/MB' and mixes percentage '70.7' for Faster R-CNN among [0,1] decimals; Table 6 Model 2 (MPCA only) reports mAP50=0.794, higher than final Model 5 (0.786), and prose misnumbers Models 2-4; Table 1 lists YOLOv8n+GhostNet Params=1.72M whereas Table 2 lists 1.71M."
+}

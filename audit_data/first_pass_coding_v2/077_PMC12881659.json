@@ -1,0 +1,251 @@
+{
+  "idx": 77,
+  "pmcid": "PMC12881659",
+  "eligibility": "include",
+  "exclusion_code": "",
+  "eligibility_reason": "Original research proposing MSEOD-DDFusionNet (built on YOLOv11s) and training/evaluating bounding-box defect detection on DDTE, NEU-DET, GC10-DET, PASCAL VOC 2007, and BCCD.",
+  "detector_family": "YOLO11 (YOLOv11s-based MSEOD-DDFusionNet)",
+  "is_preprint_or_version_note": "",
+  "datasets": [
+    {
+      "dataset": "NEU-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "1,800 grayscale images, 6 classes (300 samples per type)",
+          "evidence": "NEU-DET: This dataset contains 1,800 grayscale images of hot-rolled steel strips. It includes six common defect types: rolled-in scale (Rs), patches (Pa), cracks (Cr), pitting surfaces (Ps), inclusions (In), and scratches (Sc)",
+          "location": "§Experiments > Data sets and assessment indicators"
+        },
+        "F02": {
+          "status": "reported",
+          "value": "train/val/test 8:1:1",
+          "evidence": "All datasets were split into training, validation, and test sets at a consistent 8:1:1 ratio to ensure fair evaluation.",
+          "location": "§Experiments > Data sets and assessment indicators"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and Data availability)"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F05": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F07": {
+          "status": "not_reported_in_paper",
+          "value": "8:1:1 train/val/test split stated, but Tables 1, 5, 7, and 11 do not state whether reported NEU-DET metrics are evaluated on val or test",
+          "evidence": "",
+          "location": "full text checked (§Experiments, Tables 1, 5, 7, 11)"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F09": {
+          "status": "ambiguous",
+          "value": "640x640 stated for mosaic training input during the first 190 epochs; input size for final 10 non-mosaic epochs and test/inference evaluation not explicitly stated",
+          "evidence": "into a single 640\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\times$$\\end{document}640 input to simulate multi-defect scenarios.",
+          "location": "§Experiments > Experimental environment"
+        },
+        "F10": {
+          "status": "reported",
+          "value": "200 epochs (main training); 100 epochs retraining after pruning (Table 11)",
+          "evidence": "Training was performed for 200 epochs using stochastic gradient descent.",
+          "location": "§Experiments > Experimental environment"
+        },
+        "F11": {
+          "status": "ambiguous",
+          "value": "batch size not stated in §Experimental environment for main 200-epoch training; batch size 16 stated only for 100-epoch post-pruning retraining",
+          "evidence": "Training runs for 100 epochs with a batch size of 16, including a 3-epoch warm-up.",
+          "location": "§Experiments > Comparison of pruning experiments"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "random seeds 0, 123, and 456 reported only for 3-run DDTE statistical ablation (Table 2), not for NEU-DET",
+          "evidence": "",
+          "location": "full text checked (§Experiments > Analysis of ablation experiments, Table 2)"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "3-run mean ± std reported only for DDTE in Table 2, not for NEU-DET",
+          "evidence": "",
+          "location": "full text checked (Tables 1, 2, 5, 7, 11)"
+        },
+        "F14": {
+          "status": "ambiguous",
+          "value": "unclear (YOLOv11s clearly rerun in Table 1 ablation and Figs. 9–14, but whether cited baselines [15–21] in Tables 5 and 7 were rerun or copied is not explicitly stated and several entries have missing '-' metrics)",
+          "evidence": "DAB-DETR17 | 44 | 216 | 18 | 68.6 | 33.9\nDeformable-DETR18 | 40 | 173 | 18 | 64.3 | -\nDINO19 | 218 | - | 14 | 55.2 | 43",
+          "location": "§Experiments > Analysis of comparison experiments; Tables 5, 7"
+        },
+        "F15": {
+          "status": "ambiguous",
+          "value": "NVIDIA A30 GPU and Intel Xeon Silver 4314 CPU reported for all experiments; inference batch size, precision, warmup, and pre/post-processing scope for FPS not reported",
+          "evidence": "All experiments were conducted on a computational server equipped with an NVIDIA A30 GPU and an Intel Xeon Silver 4314 processor.",
+          "location": "§Experiments > Experimental environment; Table 7"
+        },
+        "F16": {
+          "status": "ambiguous",
+          "value": "https://github.com/jiunian158/DDTE_Anonymous_Subset/blob/main/DDTE_Anonymous_Subset%20(3).zip (claimed to provide complete implementation including code; accessibility and training code for NEU-DET unverified offline)",
+          "evidence": "To ensure reproducibility and enable further application, we provide the complete implementation, including code and pre-trained models, at: https://github.com/jiunian158/DDTE_Anonymous_Subset/blob/main/DDTE_Anonymous_Subset%20(3).zip",
+          "location": "Data availability"
+        },
+        "F17": {
+          "status": "ambiguous",
+          "value": "https://github.com/jiunian158/DDTE_Anonymous_Subset/blob/main/DDTE_Anonymous_Subset%20(3).zip (claimed to include pre-trained models; accessibility and trained weights for NEU-DET unverified offline)",
+          "evidence": "To ensure reproducibility and enable further application, we provide the complete implementation, including code and pre-trained models, at: https://github.com/jiunian158/DDTE_Anonymous_Subset/blob/main/DDTE_Anonymous_Subset%20(3).zip",
+          "location": "Data availability"
+        }
+      },
+      "main_result": {
+        "model": "MSEOD-DDFusionNet",
+        "map50": 80.5,
+        "map50_95": 46.9,
+        "baseline": "YOLOv11s",
+        "baseline_map50": 75.0,
+        "improvement_pp": 5.5,
+        "single_run": null,
+        "evidence": "Ours | 8.46 | 159 | 156.1 | 80.5 | 46.9",
+        "location": "Table 7 (NEU-DET); Table 5; Table 1; §Experiments > Analysis of comparison experiments"
+      }
+    },
+    {
+      "dataset": "GC10-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "3,570 grayscale images, 10 defect categories (paper's stated count)",
+          "evidence": "GC10-DET: An industrial surface defect dataset comprising 3,570 grayscale images across 10 defect categories, such as punched holes, welds, and crescent gaps.",
+          "location": "§Experiments > Data sets and assessment indicators"
+        },
+        "F02": {
+          "status": "reported",
+          "value": "train/val/test 8:1:1",
+          "evidence": "All datasets were split into training, validation, and test sets at a consistent 8:1:1 ratio to ensure fair evaluation.",
+          "location": "§Experiments > Data sets and assessment indicators"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and Data availability)"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F05": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F07": {
+          "status": "not_reported_in_paper",
+          "value": "8:1:1 train/val/test split stated, but Tables 1, 6, 7, and 11 do not state whether reported GC10-DET metrics are evaluated on val or test",
+          "evidence": "",
+          "location": "full text checked (§Experiments, Tables 1, 6, 7, 11)"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F09": {
+          "status": "ambiguous",
+          "value": "640x640 stated for mosaic training input during the first 190 epochs; input size for final 10 non-mosaic epochs and test/inference evaluation not explicitly stated",
+          "evidence": "into a single 640\\documentclass[12pt]{minimal} \\usepackage{amsmath} \\usepackage{wasysym} \\usepackage{amsfonts} \\usepackage{amssymb} \\usepackage{amsbsy} \\usepackage{mathrsfs} \\usepackage{upgreek} \\setlength{\\oddsidemargin}{-69pt} \\begin{document}$$\\times$$\\end{document}640 input to simulate multi-defect scenarios.",
+          "location": "§Experiments > Experimental environment"
+        },
+        "F10": {
+          "status": "reported",
+          "value": "200 epochs (main training); 100 epochs retraining after pruning (Table 11)",
+          "evidence": "Training was performed for 200 epochs using stochastic gradient descent.",
+          "location": "§Experiments > Experimental environment"
+        },
+        "F11": {
+          "status": "ambiguous",
+          "value": "batch size not stated in §Experimental environment for main 200-epoch training; batch size 16 stated only for 100-epoch post-pruning retraining",
+          "evidence": "Training runs for 100 epochs with a batch size of 16, including a 3-epoch warm-up.",
+          "location": "§Experiments > Comparison of pruning experiments"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "random seeds 0, 123, and 456 reported only for 3-run DDTE statistical ablation (Table 2), not for GC10-DET",
+          "evidence": "",
+          "location": "full text checked (§Experiments > Analysis of ablation experiments, Table 2)"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "3-run mean ± std reported only for DDTE in Table 2, not for GC10-DET",
+          "evidence": "",
+          "location": "full text checked (Tables 1, 2, 6, 7, 11)"
+        },
+        "F14": {
+          "status": "ambiguous",
+          "value": "unclear (YOLOv11s clearly rerun in Table 1 ablation and Figs. 10–14, but whether cited baselines [15–21] in Tables 6 and 7 were rerun or copied is not explicitly stated and several entries have missing '-' or '/' metrics)",
+          "evidence": "Faster R-CNN16 | 41.364 | 90.913 | 27 | 55.4 | /\nYOLOv5s | 9.13 | 192.67 | 60.35 | 61.7 | 32\nYOLOv7 | 43.5 | 130.2 | 35 | 58.0 | /",
+          "location": "§Experiments > Analysis of comparison experiments; Tables 6, 7"
+        },
+        "F15": {
+          "status": "ambiguous",
+          "value": "NVIDIA A30 GPU and Intel Xeon Silver 4314 CPU reported for all experiments; inference batch size, precision, warmup, and pre/post-processing scope for FPS not reported",
+          "evidence": "All experiments were conducted on a computational server equipped with an NVIDIA A30 GPU and an Intel Xeon Silver 4314 processor.",
+          "location": "§Experiments > Experimental environment; Table 7"
+        },
+        "F16": {
+          "status": "ambiguous",
+          "value": "https://github.com/jiunian158/DDTE_Anonymous_Subset/blob/main/DDTE_Anonymous_Subset%20(3).zip (claimed to provide complete implementation including code; accessibility and training code for GC10-DET unverified offline)",
+          "evidence": "To ensure reproducibility and enable further application, we provide the complete implementation, including code and pre-trained models, at: https://github.com/jiunian158/DDTE_Anonymous_Subset/blob/main/DDTE_Anonymous_Subset%20(3).zip",
+          "location": "Data availability"
+        },
+        "F17": {
+          "status": "ambiguous",
+          "value": "https://github.com/jiunian158/DDTE_Anonymous_Subset/blob/main/DDTE_Anonymous_Subset%20(3).zip (claimed to include pre-trained models; accessibility and trained weights for GC10-DET unverified offline)",
+          "evidence": "To ensure reproducibility and enable further application, we provide the complete implementation, including code and pre-trained models, at: https://github.com/jiunian158/DDTE_Anonymous_Subset/blob/main/DDTE_Anonymous_Subset%20(3).zip",
+          "location": "Data availability"
+        }
+      },
+      "main_result": {
+        "model": "MSEOD-DDFusionNet",
+        "map50": 67.4,
+        "map50_95": 34.3,
+        "baseline": "YOLOv11s",
+        "baseline_map50": 60.4,
+        "improvement_pp": 7.0,
+        "single_run": null,
+        "evidence": "Ours | 8.46 | 159 | 192.2 | 67.4 | 34.3",
+        "location": "Table 7 (GC10-DET); Table 6; §Experiments > Analysis of comparison experiments"
+      }
+    }
+  ],
+  "code_links": [
+    "https://github.com/jiunian158/DDTE_Anonymous_Subset/blob/main/DDTE_Anonymous_Subset%20(3).zip"
+  ],
+  "coder_notes": "Re-coded by Gemini (Gemini 4 Hydrogen) on 2026-11-14. Fixed numerous regex extraction errors: DDTE's 5,001/625/626 split and DDTE's Table 2 3-run mean±std (seeds 0, 123, 456) do NOT apply to NEU-DET or GC10-DET; NEU-DET main_result is 80.5% vs YOLOv11s 75.0% (+5.5 pp, not 75.0 vs 72.5) and GC10-DET is 67.4% vs 60.4% (+7.0 pp, not 65.0 vs 62.5). Paper text/captions cite relative % gains (+7.3% NEU, +11.6% GC10) rather than absolute pp. Pruned variant in Table 11 achieves 77.6% mAP50 (NEU-DET) and 67.1% mAP50 (GC10-DET). Table 1 in XML omits the final full-model GC10-DET ablation row (present in Tables 6–7). Paper reports GC10-DET as 3,570 images (standard GC10-DET has ~2,294–2,300 images). Table 7 reports implausible params/Gflops for LFF-YOLO (60.51M params / 6.85 Gflops) and missing '-' or '/' cells for several baselines. Data availability links DDTE_Anonymous_Subset%20(3).zip claiming complete implementation including code and pre-trained models; left ambiguous pending online verification per PROMPT.md and v1.4."
+}

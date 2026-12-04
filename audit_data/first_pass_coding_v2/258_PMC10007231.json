@@ -1,0 +1,131 @@
+{
+  "idx": 258,
+  "pmcid": "PMC10007231",
+  "eligibility": "include",
+  "exclusion_code": "",
+  "eligibility_reason": "Original research proposing cost-sensitive YOLOv5 (CS-YOLOv5) and evaluating bounding-box object detection on NEU-DET (NEU surface defect database) and a custom Paint dataset.",
+  "detector_family": "YOLOv5 (CS-YOLOv5)",
+  "is_preprint_or_version_note": "",
+  "datasets": [
+    {
+      "dataset": "NEU-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "1800 images, 6 classes (300/class), 200x200 original pixels, ref [41] (NEU surface defect database)",
+          "evidence": "which contains six types of defects, i.e., rolled-in scale (RS), patches (Pa), crazing (Cr), pitted surface (PS), inclusion (In), and scratches (Sc). There are 300 images in each class for a total of 1800 images.",
+          "location": "§3.1"
+        },
+        "F02": {
+          "status": "reported",
+          "value": "train/test 1500/300 (5:1)",
+          "evidence": "In the experiment, 1500 images were divided into a training set, and the remaining 300 images were divided into a test set.",
+          "location": "§3.1"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including Data Availability Statement)"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F05": {
+          "status": "ambiguous",
+          "value": "Algorithm 1 pseudocode states 'Initialize parameters randomly of the model g(θ0)', whereas §3.2 states YOLOv5 code is provided by [7] (Ultralytics v5.0) without explicitly confirming whether experiments trained from scratch or loaded pretrained weights",
+          "evidence": "Output: trained model g(θ*)1: Initialize parameters randomly of the model g(θ0)",
+          "location": "§2.3.2 Algorithm 1, §3.2"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "Algorithm 1 mentions evaluating on validation set (Xv,Dv) and returning g(θ*) without specifying a selection criterion, while §3.1 defines only 1500 training and 300 test images with no validation set",
+          "evidence": "",
+          "location": "full text checked (§2.3.2 Algorithm 1, §3.1, §3.2)"
+        },
+        "F07": {
+          "status": "not_reported_in_paper",
+          "value": "unclear (§3.1 defines 1500 train / 300 test while Algorithm 1 references validation set Xv,Dv; Tables 2-4 do not state which split is evaluated)",
+          "evidence": "",
+          "location": "full text checked (Tables 2-4, §3.4-3.6)"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "§2.3.2 Algorithm 1, §3.1, Tables 2-4"
+        },
+        "F09": {
+          "status": "reported",
+          "value": "192x192 (NEU experimental input size; inference size not separately stated)",
+          "evidence": "The original data size was 200 × 200 pixels, which was converted to size 192 × 192 in the experiments.",
+          "location": "§3.1, §3.7"
+        },
+        "F10": {
+          "status": "reported",
+          "value": "90 epochs (NEU)",
+          "evidence": "For the NEU dataset, the batch size was set to 230, with 90 epochs of training.",
+          "location": "§3.2"
+        },
+        "F11": {
+          "status": "reported",
+          "value": "230 (NEU default; Table 5 also ablates batch sizes 64 and 128 on NEU)",
+          "evidence": "For the NEU dataset, the batch size was set to 230, with 90 epochs of training.",
+          "location": "§3.2, Table 5"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F13": {
+          "status": "ambiguous",
+          "value": "§3.5.1 states positive classes were 'randomly selected and tested several times' without run count, dispersion, or stating whether Table 3 summarizes multiple runs; no repeated runs mentioned for Tables 2 or 4",
+          "evidence": "Considering the preciseness, the positive classes were randomly selected and tested several times.",
+          "location": "§3.5.1 (Tables 2-4)"
+        },
+        "F14": {
+          "status": "reported",
+          "value": "rerun (baseline YOLOv5 from [7] trained/evaluated by authors under §3.2 settings and as r=0 degeneration in §3.6)",
+          "evidence": "YOLOv5 was selected as the baseline model in experiments, whose code is provided by [7].",
+          "location": "§3.2, §3.6.2, Tables 2-4"
+        },
+        "F15": {
+          "status": "not_applicable",
+          "value": "no inference speed (FPS or latency) reported",
+          "evidence": "",
+          "location": "full text checked (Tables 1-5)"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "no author code link (ref [7] cites Ultralytics YOLOv5 v5.0 Zenodo DOI; Data Availability only states datasets available on reasonable request)",
+          "evidence": "",
+          "location": "full text checked (Data Availability Statement, §3.2)"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        }
+      },
+      "main_result": {
+        "model": "CS-YOLOv5 (r=0.75)",
+        "map50": 76.0,
+        "map50_95": null,
+        "baseline": "YOLOv5 (r=0)",
+        "baseline_map50": 75.0,
+        "improvement_pp": 1.0,
+        "single_run": null,
+        "evidence": "0 | 0.75 | 0.73 | 0.61 | 0.63\n0.25 | 0.74 | 0.72 | 0.61 | 0.63\n0.5 | 0.72 | 0.70 | 0.61 | 0.64\n0.75 | 0.76 | 0.73 | 0.63 | 0.63",
+        "location": "Table 4, §3.6.2"
+      }
+    }
+  ],
+  "code_links": [],
+  "coder_notes": "Re-coded by Gemini (Gemini 4 Hydrogen) on 2026-11-14. Replaced regex placeholder values (75.0/73.0 and bogus dataset-description main_result evidence). Note that the paper evaluates misclassification cost reduction (67.58%-91.93%) rather than claiming a single headline mAP across all experiments; no mAP figure appears in Abstract or Conclusions. Across the three NEU mAP tables: Table 2 (risk coefficients a-d) reports NEU mAP 0.74-0.76 for YOLOv5 vs 0.74-0.76 for CS-YOLOv5 (base group a: 0.76 vs 0.75); Table 3 (1-4 positive classes) reports NEU mAP 0.73-0.77 for YOLOv5 vs 0.74-0.78 for CS-YOLOv5; Table 4 (weight ratio sweep r=lambda_cost/lambda_cls with base risk group a and 4 positive classes) defines r=0 as original YOLOv5 (0.75 = 75.0%) and §3.6.2 identifies r=0.75 as optimal mAP (0.76 = 76.0%, +1.0 pp), used here as main_result. IoU threshold for mAP is not explicitly stated in §3.3.2. Also note Algorithm 1 references a validation set (Xv,Dv) and random initialization, whereas §3.1 defines only 1500 training / 300 test images and §3.2 does not explicitly state random vs pretrained initialization."
+}

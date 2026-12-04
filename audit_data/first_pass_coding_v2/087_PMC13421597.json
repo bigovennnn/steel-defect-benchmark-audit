@@ -1,0 +1,134 @@
+{
+  "idx": 87,
+  "pmcid": "PMC13421597",
+  "eligibility": "include",
+  "exclusion_code": "",
+  "eligibility_reason": "Original research proposing WTCF-Net (built on YOLOv5s) for bounding-box defect detection evaluated on NEU-DET (as well as PCB and DeepPCB).",
+  "detector_family": "YOLOv5s (WTCF-Net)",
+  "is_preprint_or_version_note": "",
+  "datasets": [
+    {
+      "dataset": "NEU-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "1,800 original images (300/class, 6 classes, Northeastern University [37]), expanded via offline augmentation to 3,600 images",
+          "evidence": "The dataset has six types of defects: Cracks(Cr), Inclusions(In), Patches(Pa) ,Surface Pitting(SP),Rolling oxide(RS) and Scratches(Sc). 300 images for each type of defect, 1800 in total.",
+          "location": "§Experiment > Experiments on the NEU-DET dataset"
+        },
+        "F02": {
+          "status": "reported",
+          "value": "train/test = 8:2 random split of the 3,600 offline-augmented images (augmented before splitting from 1,800 to 3,600 via rotation, noise, flipping, brightness)",
+          "evidence": "The baseline dataset was rotated, noise added, flipped and brightness changed to augment the dataset, totalling 3600 images. Following an 8:2 training-test split ratio, the dataset was randomly divided",
+          "location": "§Experiment > Experiments on the NEU-DET dataset"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including Data availability)"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "no duplicate/near-duplicate check or removal reported; offline augmentation (rotation, noise, flipping, brightness) expanded NEU-DET from 1,800 to 3,600 images before the random 8:2 train-test split, creating train-test leakage risk across augmented variants",
+          "evidence": "",
+          "location": "§Experiment > Experiments on the NEU-DET dataset; full text checked"
+        },
+        "F05": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (only 8:2 train-test split defined; no validation split or checkpoint selection criterion stated)"
+        },
+        "F07": {
+          "status": "ambiguous",
+          "value": "only an 8:2 training-test split is defined in §Experiments on the NEU-DET dataset; Tables 1-6 do not explicitly state the evaluation split",
+          "evidence": "Following an 8:2 training-test split ratio, the dataset was randomly divided",
+          "location": "§Experiment > Experiments on the NEU-DET dataset; Tables 1, 5, 6"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "§Experiment > Experiments on the NEU-DET dataset"
+        },
+        "F09": {
+          "status": "reported",
+          "value": "640x640 (input image size in §Experimental parameter settings; test resize not separately specified)",
+          "evidence": "Set the input image size is 640×640, training Batch-size is 32, optimizer is SGD, Num-workers is 8, the number of cycles is 300, and the learning rate is 0.001.",
+          "location": "§Experiment > Experimental parameter settings"
+        },
+        "F10": {
+          "status": "reported",
+          "value": "300 epochs (phrased as 'the number of cycles is 300' in §Experimental parameter settings)",
+          "evidence": "Set the input image size is 640×640, training Batch-size is 32, optimizer is SGD, Num-workers is 8, the number of cycles is 300, and the learning rate is 0.001.",
+          "location": "§Experiment > Experimental parameter settings"
+        },
+        "F11": {
+          "status": "reported",
+          "value": "32 (training batch size)",
+          "evidence": "Set the input image size is 640×640, training Batch-size is 32, optimizer is SGD, Num-workers is 8, the number of cycles is 300, and the learning rate is 0.001.",
+          "location": "§Experiment > Experimental parameter settings"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F14": {
+          "status": "not_reported_in_paper",
+          "value": "not stated whether comparative models in Tables 5-6 were retrained under the same protocol or cited (ablation baseline YOLOv5s matches Table 5 at 88.8%)",
+          "evidence": "",
+          "location": "§Experiment > Comparative tests; Tables 5, 6"
+        },
+        "F15": {
+          "status": "ambiguous",
+          "value": "NVIDIA GeForce RTX 3080 (24 GB) GPU stated in §Experimental parameter settings and FPS (53 FPS for WTCF-Net) reported in Tables 1 and 5, but inference batch size, precision, warmup, and pre/post-processing are not stated",
+          "evidence": "The experimental running environment is Windows 11 operating system, using PyTorch1.12.1 deep learning framework based on Python3.8, CUDA11.0, CUDNN11.3, using GPU model NVIDIA GeForce RTX3080, memory is 24GB.",
+          "location": "§Experiment > Experimental parameter settings; Tables 1, 5"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "no author code link (Data availability states datasets available from corresponding author on reasonable request; reference [37] links to NEU-DET dataset page only)",
+          "evidence": "",
+          "location": "Data availability; full text checked"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including Data availability)"
+        }
+      },
+      "main_result": {
+        "model": "WTCF-Net",
+        "map50": 94.7,
+        "map50_95": null,
+        "baseline": "YOLOv5s",
+        "baseline_map50": 88.8,
+        "improvement_pp": 5.9,
+        "single_run": null,
+        "evidence": "WTCF-Net | 90.1 | 94.7 | 89.75 | 7.52 | 53",
+        "location": "Table 5; Table 6; Abstract"
+      }
+    }
+  ],
+  "code_links": [
+    "http://faculty.neu.edu.cn/songkechen/zh-CN/zhym/263269/list/index.htm",
+    "https://robotics.pkusz.edu.cn/resources/dataset"
+  ],
+  "coder_notes": "Re-coded by Gemini (Gemini 4 Hydrogen) on 2026-11-14. Previously regex-generated draft misidentified the detector family as YOLO11 and extracted fabricated/ablation numbers (92.5 vs 90.0) instead of Table 5 WTCF-Net (94.7%) vs baseline YOLOv5s (88.8%, +5.9 pp per Abstract), missed F10 (300 epochs/'cycles') and F11 (Batch-size 32) in the same §Experimental parameter settings sentence as F09, and marked F15 reported without inference batch/precision. Note: offline augmentation (rotation, noise, flipping, brightness) doubled NEU-DET from 1,800 to 3,600 images prior to the random 8:2 train/test split, creating high train-test leakage risk and likely inflating mAP@.5 values (e.g., YOLOv5s 88.8%, WTCF-Net 94.7%, Faster RCNN 94.9%). Internal inconsistencies in paper: (1) §Comparative tests prose says WTCF-Net improves mAP over YOLOv5s by 6.2%, whereas Table 5/6 (94.7 - 88.8 = 5.9 pp) and Abstract (5.9%) give 5.9 pp; (2) Table 5 shows Faster RCNN (94.9%) higher than WTCF-Net (94.7%), which prose acknowledges once ('slightly lower than that of the Faster RCNN') but later contradicts ('WGCF-Net has the highest detection accuracy' and Table 6 prose claiming Faster RCNN falls short in average detection accuracy); (3) Table 1 text states +WFC improves mAP by 1.0% while Table 1 shows 89.4 - 88.8 = 0.6%; (4) paper inconsistently names the model WTCF-Net / WGCF-Net, neck CFA-Net / CPF-Net, and loss CDIoU / DRIoU. PCB and DeepPCB experiments are excluded from datasets per coding protocol."
+}

@@ -1,0 +1,25 @@
+{
+  "sample_size": 120,
+  "delta_map50": {
+    "mean": 4.29,
+    "std": 3.34,
+    "median": 3.96,
+    "iqr": 3.47,
+    "min": -1.1,
+    "max": 20.9
+  },
+  "protocol_completeness_score": {
+    "mean": 5.5,
+    "std": 2.12,
+    "median": 5.0
+  },
+  "correlation_delta_vs_completeness": -0.02,
+  "code_availability_comparison": {
+    "open_code_n": 8,
+    "open_code_mean_delta": 2.35,
+    "open_code_median_delta": 2.35,
+    "closed_code_n": 112,
+    "closed_code_mean_delta": 4.43,
+    "closed_code_median_delta": 4.05
+  }
+}

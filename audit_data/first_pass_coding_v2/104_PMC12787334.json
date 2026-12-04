@@ -1,0 +1,133 @@
+{
+  "idx": 104,
+  "pmcid": "PMC12787334",
+  "eligibility": "include",
+  "exclusion_code": "",
+  "eligibility_reason": "Original research proposing SD-GASNet (MLVT backbone, AES-FPN neck, self-distilled anchor-free head) trained and evaluated for bounding-box defect detection on NEU-DET (plus PCB and TILDA).",
+  "detector_family": "other (Transformer-based SD-GASNet with MLVT/LVT backbone and decoupled anchor-free head)",
+  "is_preprint_or_version_note": "",
+  "datasets": [
+    {
+      "dataset": "NEU-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "1800 images, 6 classes (Cr, Ic, Ps, Rs, Sc, Pc), NEU-DET [44]",
+          "evidence": "The NEU-DET [44] dataset comprises steel surface defects with six classes: Cr (crazing), Ic (inclusion), Ps (pitted surface), Rs (rolled-in scale), Sc (scratches), and Pc (patches).",
+          "location": "§4.1"
+        },
+        "F02": {
+          "status": "reported",
+          "value": "train/validation 1440/360 images (80:20, totaling 1800 images; no separate test set)",
+          "evidence": "The dataset includes train and validation sets, totaling 1800 images. The training set consists of 1440 images, while the validation set contains 360 images.",
+          "location": "§4.1"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "no split manifest or split seed in paper (Data Availability links https://github.com/wwbing/GASNet, unverified offline)",
+          "evidence": "",
+          "location": "full text checked; Data Availability Statement"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F05": {
+          "status": "reported",
+          "value": "COCO pre-trained weights (all models; two-stage self-distillation)",
+          "evidence": "All models are initialized with COCO pre-trained weights.",
+          "location": "§4.1 (Parameters Setting)"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "only train (1440) and validation (360) sets exist; checkpoint selection criterion not stated",
+          "evidence": "",
+          "location": "full text checked (including §4.1 and tables)"
+        },
+        "F07": {
+          "status": "ambiguous",
+          "value": "only train/validation (1440/360) split is defined in §4.1; results and ablation tables (Tables 1, 4–10) do not explicitly name the evaluation split",
+          "evidence": "The dataset includes train and validation sets, totaling 1800 images. The training set consists of 1440 images, while the validation set contains 360 images.",
+          "location": "§4.1, Tables 1, 4–10"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "§4.1 (only train/validation split exists with no held-out test set, and checkpoint selection rule is not stated)"
+        },
+        "F09": {
+          "status": "reported",
+          "value": "640x640",
+          "evidence": "Input images are resized to 640 × 640 and predictions are generated at three scales via an anchor-free detection mechanism.",
+          "location": "§4.1 (Implementation Details)"
+        },
+        "F10": {
+          "status": "reported",
+          "value": "180 epochs (two-stage training: teacher then self-distillation; unclear if 180 epochs per stage or total)",
+          "evidence": "We train our model for 180 epochs using an AdamW optimizer with a weight decay of 0.05.",
+          "location": "§4.1 (Parameters Setting)"
+        },
+        "F11": {
+          "status": "reported",
+          "value": "32",
+          "evidence": "Training is conducted with a batch size of 32.",
+          "location": "§4.1 (Parameters Setting)"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F14": {
+          "status": "reported",
+          "value": "mixed",
+          "evidence": "In Table 1, Table 2 and Table 3, (*) indicates results reproduced by us based on source code, with all hyperparameters set according to the original paper.",
+          "location": "§4.2, Table 1, Table 10"
+        },
+        "F15": {
+          "status": "reported",
+          "value": "NVIDIA A30 GPU, batch size 1, FP32 precision, 640x640, end-to-end latency 5.53 ms (5.07 ms inference + 0.04 ms DFL decoding + 0.42 ms NMS) = 180 FPS",
+          "evidence": "This speed was benchmarked on a single GPU with a batch size of 1 and using FP32 precision.",
+          "location": "§4.1, §4.2, Table 1"
+        },
+        "F16": {
+          "status": "ambiguous",
+          "value": "https://github.com/wwbing/GASNet (Data Availability claims code and data are publicly available; repository accessibility and training code presence unverified offline per v1.4)",
+          "evidence": "The code and data are publicly available in the following repository: https://github.com/wwbing/GASNet (accessed on 1 December 2025).",
+          "location": "Data Availability Statement"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "trained weights not mentioned in paper or Data Availability Statement",
+          "evidence": "",
+          "location": "full text checked; Data Availability Statement"
+        }
+      },
+      "main_result": {
+        "model": "SD-GASNet",
+        "map50": 81.8,
+        "map50_95": 49.6,
+        "baseline": "Baseline (no FIGA, no CS in Table 4; Table 1 best competing AP50 is FCOS at 79.5 and best competing AP is ETDNet at 77.7 AP50 / 45.2 AP)",
+        "baseline_map50": 78.3,
+        "improvement_pp": 3.5,
+        "single_run": null,
+        "evidence": "Specifically, the core accuracy metrics AP, AP50, and AP75 reach 49.6, 81.8, and 51.4, respectively.",
+        "location": "§4.2, Table 1, Table 4"
+      }
+    }
+  ],
+  "code_links": [
+    "https://github.com/wwbing/GASNet"
+  ],
+  "coder_notes": "Re-coded by Gemini (Gemini 4 Hydrogen) on 2026-11-14. Notes: (1) Old regex draft mistakenly extracted TILDA AP=63.1 / 60.6 as NEU-DET mAP50; actual NEU-DET results in Table 1 & §4.2 are AP50=81.8% and AP=49.6% (mAP50-95). Against Table 4 Baseline (no FIGA/CS, AP50=78.3%), gain is +3.5 pp (vs Table 9 Baseline without KD 79.7%, +2.1 pp; vs Table 1 second-best AP50 FCOS 79.5%, +2.3 pp; vs ETDNet 77.7%, +4.1 pp). (2) F16 changed from reported to ambiguous per v1.4/PROMPT L39 because https://github.com/wwbing/GASNet accessibility and training code could not be verified offline. (3) Table 1 mixes (*) reproduced baselines with un-starred literature-copied entries (GC-Net, DFP-YOLO, Wu et al. [54]). (4) Minor prose/table typos in §4.3: lines swap AP and AP50 labels when citing Tables 4 and 7 (e.g., calling 81.8 'AP' and 49.6 'AP50'), and Table 1 caption prints 'NE-DET'. (5) Also evaluates PCB and TILDA datasets, outside NEU/GC10 audit scope."
+}

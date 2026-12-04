@@ -1,0 +1,74 @@
+{
+  "suite": "e7_modules",
+  "arch": "yolo11n-base",
+  "seed": 7,
+  "epochs": 100,
+  "imgsz": 640,
+  "batch": 8,
+  "workers": 2,
+  "pretrained_tensors_transferred": 493,
+  "pretrained_coco_verified": true,
+  "pretrained_conv0_max_diff": 0.0,
+  "split_name": "neu_grouped_v6",
+  "split_design_sha256": "1a635ccfc6a61b3bdeb8f198f4812dc7693ef93954bc138ff9294f01ec11ce85",
+  "val": {
+    "precision": 0.7148494601898251,
+    "recall": 0.7713977842896013,
+    "map50": 0.7938488210138962,
+    "map50_95": 0.45384154363115253,
+    "per_class_ap50": {
+      "crazing": 0.4031909922754455,
+      "inclusion": 0.8009172344786835,
+      "patches": 0.9556463181237072,
+      "pitted_surface": 0.916120264138481,
+      "rolled-in_scale": 0.7262479411990538,
+      "scratches": 0.9609701758680063
+    },
+    "per_class_ap50_95": {
+      "crazing": 0.14182097636517577,
+      "inclusion": 0.43942193392048556,
+      "patches": 0.657999789059525,
+      "pitted_surface": 0.4924320669203645,
+      "rolled-in_scale": 0.3627601304865338,
+      "scratches": 0.6286143650348304
+    },
+    "speed_ms_per_image": {
+      "preprocess": 1.0908031047114894,
+      "inference": 8.041086717922655,
+      "loss": 0.006067614433252149,
+      "postprocess": 2.6366195667328105
+    }
+  },
+  "test": {
+    "precision": 0.6606118247966286,
+    "recall": 0.7184429832422315,
+    "map50": 0.75270784039184,
+    "map50_95": 0.4340674828776191,
+    "per_class_ap50": {
+      "crazing": 0.3691814857952495,
+      "inclusion": 0.8253971645330337,
+      "patches": 0.9547367064868888,
+      "pitted_surface": 0.7997580821314649,
+      "rolled-in_scale": 0.6553382313050139,
+      "scratches": 0.9118353720993895
+    },
+    "per_class_ap50_95": {
+      "crazing": 0.14688382108334022,
+      "inclusion": 0.49289660981032135,
+      "patches": 0.6304182946594721,
+      "pitted_surface": 0.428780485012505,
+      "rolled-in_scale": 0.3018995157674862,
+      "scratches": 0.6035261709325896
+    },
+    "speed_ms_per_image": {
+      "preprocess": 0.4865733557380736,
+      "inference": 7.453737917563153,
+      "loss": 0.006255788159453207,
+      "postprocess": 1.6412526084524062
+    }
+  },
+  "train_seconds": 3757.8,
+  "torch": "2.12.1+cu130",
+  "cuda": "13.0",
+  "gpu": "NVIDIA GeForce RTX 3090"
+}

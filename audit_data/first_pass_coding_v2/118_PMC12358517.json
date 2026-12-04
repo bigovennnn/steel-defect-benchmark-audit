@@ -1,0 +1,131 @@
+{
+  "idx": 118,
+  "pmcid": "PMC12358517",
+  "eligibility": "include",
+  "exclusion_code": "",
+  "eligibility_reason": "Proposes an improved Faster R-CNN (ResNet50-FPN with feature fusion, LCAM lightweight channel attention, and depthwise separable convolutions) trained and evaluated for steel surface defect object detection on NEU-DET.",
+  "detector_family": "Faster R-CNN (ResNet50-FPN + Feature Fusion + LCAM)",
+  "is_preprint_or_version_note": "",
+  "datasets": [
+    {
+      "dataset": "NEU-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "NEU-DET dataset: 1,800 grayscale images (200 x 200 native resolution), 6 classes (300 images per class: Crazing Cr, Inclusions In, Patches Pa, Pitted Surface Ps, Rolled-in Scale Rs, Scratches Sc)",
+          "evidence": "it encompasses six typical defect categories: Crazing (Cr), Inclusions (In), Patches (Pa), Pitted Surface (Ps), Rolled-in Scale (Rs), and Scratches (Sc). The dataset comprises 1,800 grayscale images at 200 × 200 pixel resolution,",
+          "location": "Results — Experimental preparation (NEU-DET data set)"
+        },
+        "F02": {
+          "status": "reported",
+          "value": "5:1 stratified train/test split (1,500 training and 300 testing images, maintaining equal defect class distribution in both subsets)",
+          "evidence": "Training and test sets are partitioned in a 5:1 ratio (1,500 and 300 images respectively), maintaining identical defect type distributions in both subsets.",
+          "location": "Results — Experimental preparation (NEU-DET data set)"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "No split file list, image IDs, or split script/seed reported",
+          "evidence": "",
+          "location": "NEU-DET data set section and Data availability checked"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "No duplicate, near-duplicate, or split-leakage audit reported",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F05": {
+          "status": "not_reported_in_paper",
+          "value": "No backbone or detector pretraining / weight initialization provenance reported",
+          "evidence": "",
+          "location": "Faster R-CNN algorithm, Experimental preparation, and full text checked"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "No validation set or checkpoint/epoch selection criterion reported",
+          "evidence": "",
+          "location": "Experimental environment and parameter setting, Tables 2–7 checked"
+        },
+        "F07": {
+          "status": "reported",
+          "value": "Evaluated on the 300-image NEU-DET test set (explicitly stated in Ablation test; Table 5 Group 6 80.2% matches Table 7 Ours 80.2%)",
+          "evidence": "To validate the efficacy of different enhancement strategies for Faster R-CNN, model superiority was determined by mean Average Precision (mAP) and detection speed on the test set",
+          "location": "Results — Ablation test; Tables 5 and 7"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "NEU-DET data set section and Tables 1–7 checked (only 1,500 train / 300 test split reported; no validation split described)"
+        },
+        "F09": {
+          "status": "not_reported_in_paper",
+          "value": "Training and inference input image dimensions not reported (only native NEU-DET 200 x 200 pixel resolution is mentioned)",
+          "evidence": "",
+          "location": "NEU-DET data set and Table 2 Experimental Parameters checked"
+        },
+        "F10": {
+          "status": "ambiguous",
+          "value": "Table 2 states 'Frequency of training: 100' (ambiguous terminology for 100 epochs without naming the unit 'epochs'; LR decay prose mentions 'every 4 epochs')",
+          "evidence": "Initial learning rate | 0.0001 | Frequency of training | 100 Momentum | 0.9 | Batch size | 4",
+          "location": "Results — Experimental environment and parameter setting (Table 2)"
+        },
+        "F11": {
+          "status": "reported",
+          "value": "4",
+          "evidence": "Momentum | 0.9 | Batch size | 4 Weight coefficient | 0.0005 | IoU threshold | 0.5",
+          "location": "Results — Experimental environment and parameter setting (Table 2)"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "No random seed reported",
+          "evidence": "",
+          "location": "Experimental environment and parameter setting and full text checked"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "No repeated runs (n >= 2) or dispersion metrics (SD/CI/range) reported",
+          "evidence": "",
+          "location": "Tables 3–7 and full text checked"
+        },
+        "F14": {
+          "status": "ambiguous",
+          "value": "Mixed/incomplete provenance: Faster R-CNN backbones (Table 3: VGG16 67.6%, ResNet50 72.8%) and ablation/attention models (Tables 5-6) were run locally by authors, whereas Table 7 mixes [References22]-[References25] (apparently literature-copied) with SSD/Cascade R-CNN/YOLOv5-v12 without stating rerun vs copied provenance",
+          "evidence": "To validate the comparative performance of the proposed optimized model, analyses were conducted against Faster R-CNN, SSD, Cascade R-CNN, YOLOv5,YOLOv6,YOLOv7,YOLOv8,YOLOv9,YOLOv10,YOLOv11,and YOLOv12.",
+          "location": "Results — Comparative analysis of detection results of different algorithms, Tables 3, 5, 6, and 7"
+        },
+        "F15": {
+          "status": "ambiguous",
+          "value": "Hardware/software reported in Table 1 (AMD Ryzen 7 5800H, NVIDIA GeForce RTX 3050 laptop GPU, Windows 11, PyTorch 2.1.1+); FPS reported (9.68 in Table 5 vs 9.83 in ablation prose vs 9.78 in Table 6), but inference batch size, input size, precision, warmup, and timing scope omitted",
+          "evidence": "GPU | NVIDIA Geforce RTX 3050 laptop GPU Operating system | Windows 11 Deep learning framework | Pytorch2.1.1+",
+          "location": "Results — Experimental environment and parameter setting (Table 1); Tables 3, 5, and 6"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "No author code repository URL reported (Data availability cites supplementary .rar file only; no public code URL)",
+          "evidence": "",
+          "location": "Data availability, Electronic supplementary material, and [LINKS] checked"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "No author trained model weights URL reported",
+          "evidence": "",
+          "location": "Data availability, Electronic supplementary material, and [LINKS] checked"
+        }
+      },
+      "main_result": {
+        "model": "Improved Faster R-CNN (ResNet50-FPN + Feature Fusion + LCAM + Depthwise Separable Conv)",
+        "map50": 80.2,
+        "map50_95": null,
+        "baseline": "Faster R-CNN (ResNet50-FPN)",
+        "baseline_map50": 72.8,
+        "improvement_pp": 7.4,
+        "single_run": null,
+        "evidence": "With an mAP of 80.2%,it accurately identifies small-scale defects, thereby enabling more precise steel surface defect inspection (Table 7).",
+        "location": "Results — Comparative analysis of detection results of different algorithms, Table 7 (also Tables 5 and 6)"
+      }
+    }
+  ],
+  "code_links": [],
+  "coder_notes": "Re-coded by Gemini (Gemini 4 Hydrogen) on 2026-11-14. Replaced legacy regex errors (wrongly labeled detector_family as YOLO11, wrongly marked native 200x200 dataset image size as reported F09, and used fabricated baseline 77.7 / +2.5 pp). Key findings & internal inconsistencies: (1) Dual-baseline discrepancy: Abstract and Conclusions claim 'mAP of 80.2%-yielding a 12.6% improvement over the baseline-while increasing detection speed by 40.9%', which compares Group 6 (80.2%, 9.68 FPS) against Table 3 VGG16 Faster R-CNN (67.6%, 6.87 FPS: +12.6 pp, +40.90% relative FPS), whereas Intro, Ablation prose ('mAP increases by 7.4% points'), Table 5 Group 1, Table 6 Baseline, and Table 7 Faster R-CNN all establish ResNet50-FPN Faster R-CNN (72.8%, +7.4 pp) as the model baseline; (2) Proposed model FPS varies across sections: 9.68 FPS (Table 5 Group 6), 9.83 FPS (ablation prose), and 9.78 FPS (Table 6 LCAM); (3) Reported parameter count also varies: 162,737 KB (Table 5 Group 6) vs 167,737 (Table 6 LCAM), and Conclusions' 'parameter reduction of 1419KB' matches Group 3 (163,627 - 162,208 = 1,419), not Group 6; (4) Table 3 prose says 'five architectures' while listing four; Table 7 caption prose references 'Table 5' and cites 'Ref. [20]'s approach (52.9% AP)' which appears misnumbered for [References23] (52.9% Cr AP)."
+}

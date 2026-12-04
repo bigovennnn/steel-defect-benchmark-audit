@@ -1,0 +1,131 @@
+{
+  "idx": 321,
+  "pmcid": "PMC9988608",
+  "eligibility": "include",
+  "exclusion_code": "",
+  "eligibility_reason": "Original peer-reviewed study proposing FDD (Cascade R-CNN with deformable conv/RoI, GA-RPN, random/ultimate scaling) for steel surface defect detection evaluated on NEU-DET (Table 4) alongside Severstal and DAGM.",
+  "detector_family": "Cascade R-CNN (FDD with ResNet-50 + DEF-FPN + GA-RPN)",
+  "is_preprint_or_version_note": "",
+  "datasets": [
+    {
+      "dataset": "NEU-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "NEU surface defect dataset [7]: 1,800 images, 200x200, 6 classes (crazing, inclusion, patches, pitted surface, rolled-in scales, scratches); NEU dataset URL in Data availability",
+          "evidence": "The second dataset is the Northeastern University (NEU) surface defect dataset [7], as shown in Fig. 8. It contains 1800 images, belonging to six classes of hot-rolled steel plates: crazing, inclusion, patches, pitted surface, rolled-in scales, and scratches.",
+          "location": "§Experimental results / Parameter configuration and datasets & Data availability"
+        },
+        "F02": {
+          "status": "reported",
+          "value": "1,260 training images / 540 test images (following [7]); no validation set",
+          "evidence": "Following [7], we use 1260 images as the training set and 540 images as the test set.",
+          "location": "§Experimental results / Parameter configuration and datasets"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no split random seed, sample indices, or train/test file list provided for 1260/540 split)"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no duplicate or near-duplicate check reported)"
+        },
+        "F05": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (ResNet-50 backbone stated in Table 4 and prose without ImageNet/COCO pretraining or initialization details)"
+        },
+        "F06": {
+          "status": "ambiguous",
+          "value": "ultimate scaling optimal test image size (700x700) selected using highest mAP on training set; training checkpoint/epoch selection and confidence threshold criteria not reported",
+          "evidence": "The size that leads to the highest mAP for the training set will be selected as the optimal size, and all test images are resized to this optimal size before testing.",
+          "location": "§Proposed method / Ultimate scaling scheme & §Objective performance"
+        },
+        "F07": {
+          "status": "reported",
+          "value": "test (540 test images; optimal test image size 700x700)",
+          "evidence": "Following [7], we use 1260 images as the training set and 540 images as the test set.",
+          "location": "§Experimental results / Parameter configuration and datasets & §Objective performance"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear (only a 2-way 1260 train / 540 test split is defined; the image-size tuning uses the training set, and no checkpoint-selection protocol is stated)",
+          "evidence": "",
+          "location": "full text checked (2-way split without explicit checkpoint-selection protocol; coded unclear per Manual v1.0 / PROMPT.md line 36; harmonized with out_expanded_300 on 2026-11-22)"
+        },
+        "F09": {
+          "status": "reported",
+          "value": "Train: random scaling 500x500 to 1200x1200 (from 200x200), horizontal flipping, padding, shift-scale-rotate, normalization; Test: ultimate scaling 700x700",
+          "evidence": "for this dataset, the initial width and height (w1,h1) are set as (500, 500) and the maximum width and height (wn,hn) are set as (1200, 1200).",
+          "location": "§Objective performance and discussion, Table 1 & §Proposed method"
+        },
+        "F10": {
+          "status": "reported",
+          "value": "40 epochs (initial lr 0.001 reduced by 10x at epochs 16 and 19)",
+          "evidence": "The initial learning rate is set at 0.001 and is reduced by a factor of 10 when the number of epochs reaches 16 and 19. The total number of epochs is 40.",
+          "location": "§Experimental results / Parameter configuration and datasets"
+        },
+        "F11": {
+          "status": "reported",
+          "value": "1",
+          "evidence": "The batch size is 1.",
+          "location": "§Experimental results / Parameter configuration and datasets"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no training random seed reported)"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no multiple runs, dispersion, SD, CI, or range reported)"
+        },
+        "F14": {
+          "status": "ambiguous",
+          "value": "mixed: Cascade R-CNN [32] baseline appears rerun across Tables 2-6 (with AR and Table 6 FPS), whereas DDN[7], DEA_RetinaNet[30], DIN[34], DCC-CenterNet[29] in Table 4 show '-' AR and lack Table 6 FPS",
+          "evidence": "Cascade R-CNN [32] | Resnet-50 | 0.492 | 0.871 | 0.906 | 0.885 | 0.686 | 0.904 | 0.957 | 0.793",
+          "location": "Table 4 & Table 6"
+        },
+        "F15": {
+          "status": "ambiguous",
+          "value": "12 FPS on single NVIDIA GeForce RTX 2080Ti GPU (Table 6); inference batch size, precision (FP32/FP16), NMS timing, and which dataset/resolution timed not specified",
+          "evidence": "the proposed FDD with the ResNet-50 backbone achieved an inference speed of 12 frames per second (fps) on a single NVIDIA GeForce RTX 2080Ti GPU",
+          "location": "§Objective performance and discussion & Table 6"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "Code availability (explicitly states 'Not applicable.')"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "Code availability (no weights, environment export, or code repository)"
+        }
+      },
+      "main_result": {
+        "model": "FDD (Cascade R-CNN + ResNet-50)",
+        "map50": 83.4,
+        "map50_95": null,
+        "baseline": "Cascade R-CNN [32] (ResNet-50)",
+        "baseline_map50": 79.3,
+        "improvement_pp": 4.1,
+        "single_run": null,
+        "evidence": "FDD (Proposed) | Resnet-50 | 0.622 | 0.890 | 0.924 | 0.880 | 0.749 | 0.937 | 0.997 | 0.834",
+        "location": "Table 4 & §Objective performance and discussion"
+      }
+    }
+  ],
+  "code_links": [],
+  "coder_notes": "Re-coded in full by Gemini 4 Hydrogen (2026-11-14) per Coding Manual v1.4. Prior regex extraction misidentified detector as YOLOv5 and substituted Severstal Table 2 baseline mAP (67.5%) and placeholder +2.0 pp. Actual detector is FDD (Cascade R-CNN + ResNet-50); Table 4 NEU mAP is 0.834 (83.4%) vs Cascade R-CNN [32] 0.793 (79.3%), +4.1 pp (evaluation IoU threshold not explicitly specified as 0.50 in paper, recorded under map50 consistent with NEU DDN/DIN baselines). Severstal and DAGM excluded per scope. Single_run is null per v1.2."
+}

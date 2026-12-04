@@ -1,0 +1,131 @@
+{
+  "idx": 98,
+  "pmcid": "PMC12575864",
+  "eligibility": "include",
+  "exclusion_code": "",
+  "eligibility_reason": "Original research training and evaluating a Mamba-based bounding-box object detector (DC-Mamba) on NEU-DET (alongside a self-made optical surface micro-defect dataset, OSMD).",
+  "detector_family": "VMamba (DC-Mamba)",
+  "is_preprint_or_version_note": "",
+  "datasets": [
+    {
+      "dataset": "NEU-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "1800 images, 6 classes (crazing, patches, inclusion, pitted surface, rolled-in scales, scratches), ref 11",
+          "evidence": "The dataset comprises a total of 1800 images, which we split into training, validation, and test sets in a ratio of 8:1:1.",
+          "location": "Materials and methods > Dataset > NEU-DET dataset"
+        },
+        "F02": {
+          "status": "reported",
+          "value": "train/val/test 8:1:1 (1800 total; 1440/180/180 implied)",
+          "evidence": "The dataset comprises a total of 1800 images, which we split into training, validation, and test sets in a ratio of 8:1:1.",
+          "location": "Materials and methods > Dataset > NEU-DET dataset"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F05": {
+          "status": "ambiguous",
+          "value": "pre-trained ResNet50 stated for comparison models such as Faster R-CNN, ATSS, and DETR; pretraining/scratch initialization of DC-Mamba, VMamba, Vision Mamba, and YOLO baselines not stated",
+          "evidence": "In the transfer learning section, a pre-trained ResNet50 model was used as the backbone network for feature extraction in comparison models such as Faster R-CNN, ATSS, and DETR.",
+          "location": "Materials and methods > Experimental configurations"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "validation set exists (8:1:1 split) and Implementation details mentions 'train, and validate DC-Mamba', but checkpoint selection criterion/set is not stated",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F07": {
+          "status": "not_reported_in_paper",
+          "value": "8:1:1 train/val/test split is defined, and Implementation details states 'build, train, and validate DC-Mamba', but Tables 1-2 do not specify whether metrics are evaluated on val or test",
+          "evidence": "",
+          "location": "Results and discussion > Implementation details, Comparative experiments, Ablation experiments; Tables 1-2"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "Materials and methods > Dataset > NEU-DET dataset; Results and discussion > Implementation details"
+        },
+        "F09": {
+          "status": "reported",
+          "value": "598x500 (stated as input image size in Experimental configurations; training vs inference size not separately distinguished)",
+          "evidence": "Additionally, the input image size was specified as 598 × 500.",
+          "location": "Materials and methods > Experimental configurations"
+        },
+        "F10": {
+          "status": "not_reported_in_paper",
+          "value": "mentions 'during each epoch' without specifying total epoch or iteration count",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F11": {
+          "status": "reported",
+          "value": "2",
+          "evidence": "The batch size was set to 2, and the AdamW optimizer34 was used.",
+          "location": "Materials and methods > Experimental configurations"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F14": {
+          "status": "ambiguous",
+          "value": "rerun (implied for Table 1 comparators, since pre-trained ResNet50 is stated for comparison models such as Faster R-CNN, ATSS, and DETR and all comparators also appear on self-made OSMD in Table 3, but identical retraining protocol across all baselines is not explicitly stated)",
+          "evidence": "In the transfer learning section, a pre-trained ResNet50 model was used as the backbone network for feature extraction in comparison models such as Faster R-CNN, ATSS, and DETR.",
+          "location": "Materials and methods > Experimental configurations; Results and discussion > Comparative experiments; Table 1"
+        },
+        "F15": {
+          "status": "not_applicable",
+          "value": "no FPS or inference latency reported anywhere in the paper (only training/dev hardware RTX 3090 24 GB reported)",
+          "evidence": "",
+          "location": "full text checked (Tables 1-4; Results and discussion)"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "Data availability states only that datasets are available on reasonable request; no code repository URL",
+          "evidence": "",
+          "location": "full text checked (Data availability and back matter)"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including back matter)"
+        }
+      },
+      "main_result": {
+        "model": "DC-Mamba",
+        "map50": 74.7,
+        "map50_95": 45.7,
+        "baseline": "VMamba",
+        "baseline_map50": 72.2,
+        "improvement_pp": 2.5,
+        "single_run": null,
+        "evidence": "Evaluation on the NEU-DET dataset demonstrates that DC-Mamba, with MACSA, increases the AP from 41.7% to 45.7% and AP50 from 72.2% to 74.7%, compared to the original VMamba model.",
+        "location": "Abstract; Table 1"
+      }
+    }
+  ],
+  "code_links": [],
+  "coder_notes": "Re-coded by Gemini (Gemini 4 Hydrogen) on 2026-11-14. Despite 'classification' in the title, the model performs bounding-box object detection on NEU-DET (Tables 1-2) and a custom optical surface micro-defect dataset (OSMD, Tables 3-4; excluded from datasets array). Internal discrepancies: (1) Table 1 and Abstract report DC-Mamba AP50 = 74.7% on NEU-DET, whereas Table 2 (ablation) reports AP50 = 73.7% for the full DC-Mamba (MISSM + MIFPN) model (both report AP = 45.7%); (2) In Tables 1 and 3, DC-Mamba has identical FLOPs (164.89G) and Params (51.17 M) to baseline VMamba despite adding MACSA and MIFPN, CenterNet and YOLOv3 share identical 193.87G/61.54 M, and FCOS and Faster-RCNN share identical 162.81G/41.78 M; (3) Implementation details says 'the operating system is PyCharm 2024.1.4'; (4) On OSMD (not NEU-DET), 923 original images were expanded 3x to 2,769 via offline augmentation before random 8:1:1 splitting, whereas NEU-DET applies random augmentation during each epoch on training data."
+}

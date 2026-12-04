@@ -1,0 +1,253 @@
+{
+  "idx": 136,
+  "pmcid": "PMC10984981",
+  "eligibility": "include",
+  "exclusion_code": "",
+  "eligibility_reason": "Original research proposing an improved YOLOv5s bounding-box detector (with MSF multi-scale fusion and CRA residual attention block) trained and evaluated on NEU-DET and GC10-DET (plus APDDD).",
+  "detector_family": "YOLOv5",
+  "is_preprint_or_version_note": "",
+  "datasets": [
+    {
+      "dataset": "NEU-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "1800 grayscale images, 6 classes (300 per class), 200x200 pixels; source link http://faculty.neu.edu.cn/songkechen/zh_CN/zdylm/263270/list/",
+          "evidence": "It includes 1800 grayscale images with a size of 200Ã-200 pixels. There are six common surface flaws in hot-rolled steel strips: crazing, inclusion, patches, pitted surface, rolled-in scale, and scratches.",
+          "location": "§Experiments and analysis / NEU-DET dataset, Data availability"
+        },
+        "F02": {
+          "status": "reported",
+          "value": "train/test 70:30 (1260 train / 540 test = 1800; no validation set)",
+          "evidence": "Dataset | Train set | Test set | Sum\nNEU-DET | 1260 | 540 | 1800",
+          "location": "Table 1, §Experiments and analysis / Datasets for evaluation"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (random 70/30 split, no file list, indices, or split seed)"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no duplicate/near-duplicate check mentioned)"
+        },
+        "F05": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no pretraining weight source vs. from-scratch training stated)"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (only train/test split defined, checkpoint selection criterion not stated)"
+        },
+        "F07": {
+          "status": "reported",
+          "value": "test set (remaining 30%, 540 images)",
+          "evidence": "the network model is trained on about 70% of the data that are randomly selected, and the accuracy and robustness of the model are tested on the remaining 30% of the data, as shown in Table 1.",
+          "location": "§Experiments and analysis / Datasets for evaluation, Table 1"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "§Datasets for evaluation, Table 1 (only train and test sets defined with no validation set; checkpoint selection criterion not stated)"
+        },
+        "F09": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (only raw dataset image size 200x200 and output feature grids 80x80/40x40/20x20 stated; model train/test input resolution not reported)"
+        },
+        "F10": {
+          "status": "reported",
+          "value": "500 epochs",
+          "evidence": "The SGD optimizer was used throughout the training process, with 500 epochs, an initial learning rate of 0.01, a momentum of 0.937, a weight decay factor of 0.005, a batch size of 8, and 1 worker for data loading.",
+          "location": "§Experiments and analysis / Experimental details"
+        },
+        "F11": {
+          "status": "reported",
+          "value": "8",
+          "evidence": "The SGD optimizer was used throughout the training process, with 500 epochs, an initial learning rate of 0.01, a momentum of 0.937, a weight decay factor of 0.005, a batch size of 8, and 1 worker for data loading.",
+          "location": "§Experiments and analysis / Experimental details"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no random seed stated)"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no repeated runs or dispersion metrics reported)"
+        },
+        "F14": {
+          "status": "ambiguous",
+          "value": "mixed / unclear: Table 2 reports local FPS for all compared models (implying local evaluation, though identical retraining protocol is not explicitly stated), while Table 7 cites literature baselines [56, 58] with missing FPS",
+          "evidence": "By contrasting the two parameters, GFLOPs and FPS, with those of other models using the NEU-DET and GC10-DET datasets",
+          "location": "§Performance assessment / Comparison with state-of-the-art, Table 2, Table 7"
+        },
+        "F15": {
+          "status": "ambiguous",
+          "value": "NVIDIA GeForce RTX 3060Ti G6X GPU reported and FPS defined via per-image time t, but inference batch size, precision, and pre/post-processing scope are not stated",
+          "evidence": "The experiment’s hardware and software setup are as follows: Intel Core i5-12400F CPU, NVIDIA GeForce RTX 3060Ti G6X GPU, PyTorch 1.12.1, and CUDA 11.6.",
+          "location": "§Experiments and analysis / Experimental details, §Metrics for evaluation, Table 2"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "no author code URL (Data availability provides dataset URLs only)",
+          "evidence": "",
+          "location": "full text checked (including Data availibility)"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including Data availibility)"
+        }
+      },
+      "main_result": {
+        "model": "Improved YOLOv5s (Our work)",
+        "map50": 78.5,
+        "map50_95": null,
+        "baseline": "YOLOv5s (Baseline)",
+        "baseline_map50": 73.6,
+        "improvement_pp": 4.9,
+        "single_run": null,
+        "evidence": "the mAP on the NEU-DET and GC10-DET datasets approaches 78.5% and 67.3%, respectively, which is 4.9% and 2.1% higher than that of the baseline.",
+        "location": "Abstract, Table 2, Table 4"
+      }
+    },
+    {
+      "dataset": "GC10-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "2298 images in Table 1 vs. 2300 images in prose (10 classes, 2048x1000); Kaggle link https://www.kaggle.com/datasets/alex000kim/gc10det",
+          "evidence": "It includes a total of 2300 images with a resolution of 2048Ã-1000 pixels. The dataset includes ten types of defects found on the surface of steel plates",
+          "location": "§Experiments and analysis / GC10-DET dataset, Table 1, Data availability"
+        },
+        "F02": {
+          "status": "reported",
+          "value": "train/test 70:30 (1608 train / 690 test = 2298 in Table 1; no validation set)",
+          "evidence": "Dataset | Train set | Test set | Sum\nNEU-DET | 1260 | 540 | 1800\nGC10-DET | 1608 | 690 | 2298",
+          "location": "Table 1, §Experiments and analysis / Datasets for evaluation"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (random 70/30 split, no file list, indices, or split seed)"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no duplicate/near-duplicate check mentioned)"
+        },
+        "F05": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no pretraining weight source vs. from-scratch training stated)"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (only train/test split defined, checkpoint selection criterion not stated)"
+        },
+        "F07": {
+          "status": "reported",
+          "value": "test set (remaining 30%, 690 images)",
+          "evidence": "the network model is trained on about 70% of the data that are randomly selected, and the accuracy and robustness of the model are tested on the remaining 30% of the data, as shown in Table 1.",
+          "location": "§Experiments and analysis / Datasets for evaluation, Table 1"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "§Datasets for evaluation, Table 1 (only train and test sets defined with no validation set; checkpoint selection criterion not stated)"
+        },
+        "F09": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (only raw image resolution 2048x1000 and output feature grids 80x80/40x40/20x20 stated; model train/test input resolution not reported)"
+        },
+        "F10": {
+          "status": "reported",
+          "value": "500 epochs",
+          "evidence": "The SGD optimizer was used throughout the training process, with 500 epochs, an initial learning rate of 0.01, a momentum of 0.937, a weight decay factor of 0.005, a batch size of 8, and 1 worker for data loading.",
+          "location": "§Experiments and analysis / Experimental details"
+        },
+        "F11": {
+          "status": "reported",
+          "value": "8",
+          "evidence": "The SGD optimizer was used throughout the training process, with 500 epochs, an initial learning rate of 0.01, a momentum of 0.937, a weight decay factor of 0.005, a batch size of 8, and 1 worker for data loading.",
+          "location": "§Experiments and analysis / Experimental details"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no random seed stated)"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no repeated runs or dispersion metrics reported)"
+        },
+        "F14": {
+          "status": "ambiguous",
+          "value": "mixed / unclear: Table 3 reports local FPS for all compared models (implying local evaluation, though identical retraining protocol is not explicitly stated), while Table 7 cites literature baselines [56, 57] with missing FPS",
+          "evidence": "By contrasting the two parameters, GFLOPs and FPS, with those of other models using the NEU-DET and GC10-DET datasets",
+          "location": "§Performance assessment / Comparison with state-of-the-art, Table 3, Table 7"
+        },
+        "F15": {
+          "status": "ambiguous",
+          "value": "NVIDIA GeForce RTX 3060Ti G6X GPU reported and FPS defined via per-image time t, but inference batch size, precision, and pre/post-processing scope are not stated",
+          "evidence": "The experiment’s hardware and software setup are as follows: Intel Core i5-12400F CPU, NVIDIA GeForce RTX 3060Ti G6X GPU, PyTorch 1.12.1, and CUDA 11.6.",
+          "location": "§Experiments and analysis / Experimental details, §Metrics for evaluation, Table 3"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "no author code URL (Data availability provides dataset URLs only)",
+          "evidence": "",
+          "location": "full text checked (including Data availibility)"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including Data availibility)"
+        }
+      },
+      "main_result": {
+        "model": "Improved YOLOv5s (Our work)",
+        "map50": 67.3,
+        "map50_95": null,
+        "baseline": "YOLOv5s (Baseline)",
+        "baseline_map50": 65.2,
+        "improvement_pp": 2.1,
+        "single_run": null,
+        "evidence": "the mAP on the NEU-DET and GC10-DET datasets approaches 78.5% and 67.3%, respectively, which is 4.9% and 2.1% higher than that of the baseline.",
+        "location": "Abstract, Table 3, Table 4"
+      }
+    }
+  ],
+  "code_links": [
+    "http://faculty.neu.edu.cn/songkechen/zh_CN/zdylm/263270/list/",
+    "https://www.kaggle.com/datasets/alex000kim/gc10det",
+    "https://tianchi.aliyun.com/dataset/148297"
+  ],
+  "coder_notes": "Re-coded by Gemini (Gemini 4 Hydrogen) on 2026-11-14. Detector is improved YOLOv5s (with MSF and CRA block), NOT YOLOv8 as previously mislabeled by regex. Paper also evaluates on APDDD (Table 8, excluded from dataset list). Tables 2-7 report 'mAP (%)' without explicitly printing '@0.5' (IoU threshold unstated; Eq. 10 in text also contains a formula typo AP=(Precision+Recall)/2). Minor text vs. Table 1 discrepancy for GC10-DET total images (2300 in prose vs. 2298 = 1608+690 in Table 1). In XML/txt_v2 Table 4, 'Baseline' label was placed on the 4th row (✓ ✓, 78.5 / 67.3) rather than the 1st row (× ×, 73.6 / 65.2); Tables 2 and 3 confirm Baseline = 73.6% (NEU-DET) and 65.2% (GC10-DET), and Our work = 78.5% (+4.9 pp) and 67.3% (+2.1 pp). Notice in Tables 2 vs 3, GFLOPs for identical model names differ (e.g. Faster R-CNN ResNet50 91.3 vs 52.8; YOLOV3-spp 155.5 vs 283.9; Ours 20.1 vs 20.4). Previous regex output missed F02 (70:30 split in Table 1), F07, and F11 (batch size 8), wrongly marked F15 reported, mislabeled detector_family as YOLOv8, and fabricated fake NEU-DET baseline 76.0 (+2.5 pp) and GC10-DET 65.0 vs 62.5 (+2.5 pp)."
+}

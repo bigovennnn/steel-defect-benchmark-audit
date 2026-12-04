@@ -1,0 +1,254 @@
+{
+  "idx": 115,
+  "pmcid": "PMC11902471",
+  "eligibility": "include",
+  "exclusion_code": "",
+  "eligibility_reason": "Proposes HCT-Det (hierarchical CNN-Transformer with WSA-R backbone, ISFI/CSFI encoder, and Soft IoU-Aware decoder) trained and evaluated for bounding-box defect detection on both NEU-DET and GC10-DET (§3.1-§3.5, Tables 2-7).",
+  "detector_family": "CNN-Transformer (HCT-Det)",
+  "is_preprint_or_version_note": "",
+  "datasets": [
+    {
+      "dataset": "NEU-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "NEU-DET dataset: 1,800 images across 6 defect classes (crazing, patches, inclusion, pitted surface, rolled-in scale, scratches)",
+          "evidence": "covering six different types of surface defects, namely, crazing, patches, inclusion, pitted surface, rolled-in scale, and scratches, with example images shown in Figure 6. The dataset contains a total of 1800 images.",
+          "location": "§3.1 Datasets"
+        },
+        "F02": {
+          "status": "ambiguous",
+          "value": "States 80% train / 20% test split resulting in 1,448 training and 352 testing images (sum = 1,800, but 80%/20% of 1,800 equals 1,440/360 rather than 1,448/352; random vs stratified split method also unstated)",
+          "evidence": "The dataset contains a total of 1800 images. In this study, we split the dataset into 80% for training and 20% for testing, resulting in 1448 training images and 352 testing images.",
+          "location": "§3.1 Datasets"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "No split file list, image IDs, or split script/seed reported",
+          "evidence": "",
+          "location": "§3.1 Datasets and Data Availability Statement checked"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "No duplicate, near-duplicate, or split-leakage audit reported",
+          "evidence": "",
+          "location": "full text checked (including §3.1 and back matter)"
+        },
+        "F05": {
+          "status": "not_reported_in_paper",
+          "value": "No backbone or decoder pretraining / weight initialization provenance reported",
+          "evidence": "",
+          "location": "§2 Methods, §3.2 Experimental Setup, and full text checked"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "No validation set or checkpoint/epoch selection criterion reported across the 500 training epochs",
+          "evidence": "",
+          "location": "§3.1, §3.2 Experimental Setup, and full text checked"
+        },
+        "F07": {
+          "status": "ambiguous",
+          "value": "§3.1 partitions NEU-DET into training and testing sets only (1,448 / 352), but §3.3 and Table 2 report results 'on the NEU-DET dataset' without explicitly naming the test set",
+          "evidence": "As shown in Table 2, the HCT-Det model demonstrated robust performance on both the NEU-DET and GC10-DET datasets, achieving mAP@0.5 values of 0.795 on the NEU-DET dataset and 0.733 on the GC10-DET dataset.",
+          "location": "§3.1 Datasets, §3.3, and Table 2"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "§3.1 and §3.2 checked (only train/test split reported; no validation split mentioned)"
+        },
+        "F09": {
+          "status": "ambiguous",
+          "value": "640 x 640 specified under 'training parameters' (§3.2); test/inference input resolution not separately reported",
+          "evidence": "The training parameters were as follows: image input size, 640 × 640; TopK selection, 100; initial learning rate, 0.0001; number of epochs, 500; and batch size, 2.",
+          "location": "§3.2 Experimental Setup"
+        },
+        "F10": {
+          "status": "reported",
+          "value": "500 epochs",
+          "evidence": "The training parameters were as follows: image input size, 640 × 640; TopK selection, 100; initial learning rate, 0.0001; number of epochs, 500; and batch size, 2.",
+          "location": "§3.2 Experimental Setup"
+        },
+        "F11": {
+          "status": "reported",
+          "value": "2",
+          "evidence": "The training parameters were as follows: image input size, 640 × 640; TopK selection, 100; initial learning rate, 0.0001; number of epochs, 500; and batch size, 2.",
+          "location": "§3.2 Experimental Setup"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "No random seed reported for dataset splitting or training",
+          "evidence": "",
+          "location": "§3.2 Experimental Setup and full text checked"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "No repeated runs (n >= 2) or dispersion metrics (SD/CI/range) reported",
+          "evidence": "",
+          "location": "§3.3–§3.5, Tables 2–7, and full text checked"
+        },
+        "F14": {
+          "status": "not_reported_in_paper",
+          "value": "Baseline provenance (rerun vs copied) not reported; Table 3 includes dashes ('-') for MSFT-YOLO, CABF-FCOS, ES-Net, and DEA_RetinaNet on GC10-DET, suggesting mixed/copied literature figures alongside non-exact 1,448/352 split",
+          "evidence": "",
+          "location": "§3.4, Tables 3–4 checked"
+        },
+        "F15": {
+          "status": "not_applicable",
+          "value": "No inference speed (FPS) or latency reported anywhere in the paper",
+          "evidence": "",
+          "location": "full text and Tables 2–7 checked"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "No author HCT-Det code URL reported (Data Availability provides NEU-DET and GC10-DET dataset links only; [LINKS] also contains third-party ultralytics/yolov5 reference links)",
+          "evidence": "",
+          "location": "Data Availability Statement and [LINKS] checked"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "No author trained model weights URL reported",
+          "evidence": "",
+          "location": "Data Availability Statement and [LINKS] checked"
+        }
+      },
+      "main_result": {
+        "model": "HCT-Det",
+        "map50": 79.5,
+        "map50_95": null,
+        "baseline": null,
+        "baseline_map50": null,
+        "improvement_pp": null,
+        "single_run": null,
+        "evidence": "As shown in Table 2, the HCT-Det model demonstrated robust performance on both the NEU-DET and GC10-DET datasets, achieving mAP@0.5 values of 0.795 on the NEU-DET dataset and 0.733 on the GC10-DET dataset.",
+        "location": "§3.3, Table 2"
+      }
+    },
+    {
+      "dataset": "GC10-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "GC10-DET dataset: 3,570 grayscale images across 10 defect classes (punching holes, weld lines, crescent gaps, water spots, oil spots, silk spots, inclusions, rolled pits, creases, waist folding)",
+          "evidence": "ten types of surface defects as shown in Figure 7: punching holes, weld lines, crescent gaps, water spots, oil spots, silk spots, inclusions, rolled pits, creases, and waist folding. This dataset consists of 3570 grayscale images",
+          "location": "§3.1 Datasets"
+        },
+        "F02": {
+          "status": "reported",
+          "value": "8:2 train/test split resulting in 2,856 training and 714 testing images (exact 80%/20% of 3,570; random vs stratified split method not stated)",
+          "evidence": "This dataset consists of 3570 grayscale images, which are also split into training and testing sets in an 8:2 ratio, containing 2856 training images and 714 testing images.",
+          "location": "§3.1 Datasets"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "No split file list, image IDs, or split script/seed reported",
+          "evidence": "",
+          "location": "§3.1 Datasets and Data Availability Statement checked"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "No duplicate, near-duplicate, or split-leakage audit reported",
+          "evidence": "",
+          "location": "full text checked (including §3.1 and back matter)"
+        },
+        "F05": {
+          "status": "not_reported_in_paper",
+          "value": "No backbone or decoder pretraining / weight initialization provenance reported",
+          "evidence": "",
+          "location": "§2 Methods, §3.2 Experimental Setup, and full text checked"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "No validation set or checkpoint/epoch selection criterion reported across the 500 training epochs",
+          "evidence": "",
+          "location": "§3.1, §3.2 Experimental Setup, and full text checked"
+        },
+        "F07": {
+          "status": "ambiguous",
+          "value": "§3.1 partitions GC10-DET into training and testing sets only (2,856 / 714), but §3.3 and Table 2 report results 'on the GC10-DET dataset' without explicitly naming the test set",
+          "evidence": "As shown in Table 2, the HCT-Det model demonstrated robust performance on both the NEU-DET and GC10-DET datasets, achieving mAP@0.5 values of 0.795 on the NEU-DET dataset and 0.733 on the GC10-DET dataset.",
+          "location": "§3.1 Datasets, §3.3, and Table 2"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "§3.1 and §3.2 checked (only train/test split reported; no validation split mentioned)"
+        },
+        "F09": {
+          "status": "ambiguous",
+          "value": "640 x 640 specified under 'training parameters' (§3.2); test/inference input resolution not separately reported",
+          "evidence": "The training parameters were as follows: image input size, 640 × 640; TopK selection, 100; initial learning rate, 0.0001; number of epochs, 500; and batch size, 2.",
+          "location": "§3.2 Experimental Setup"
+        },
+        "F10": {
+          "status": "reported",
+          "value": "500 epochs",
+          "evidence": "The training parameters were as follows: image input size, 640 × 640; TopK selection, 100; initial learning rate, 0.0001; number of epochs, 500; and batch size, 2.",
+          "location": "§3.2 Experimental Setup"
+        },
+        "F11": {
+          "status": "reported",
+          "value": "2",
+          "evidence": "The training parameters were as follows: image input size, 640 × 640; TopK selection, 100; initial learning rate, 0.0001; number of epochs, 500; and batch size, 2.",
+          "location": "§3.2 Experimental Setup"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "No random seed reported for dataset splitting or training",
+          "evidence": "",
+          "location": "§3.2 Experimental Setup and full text checked"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "No repeated runs (n >= 2) or dispersion metrics (SD/CI/range) reported",
+          "evidence": "",
+          "location": "§3.3–§3.5, Tables 2–7, and full text checked"
+        },
+        "F14": {
+          "status": "not_reported_in_paper",
+          "value": "Baseline provenance (rerun vs copied) not reported; Table 3 leaves dashes ('-') for MSFT-YOLO, CABF-FCOS, ES-Net, and DEA_RetinaNet on GC10-DET, suggesting mixed/copied literature figures",
+          "evidence": "",
+          "location": "§3.4, Tables 3–4 checked"
+        },
+        "F15": {
+          "status": "not_applicable",
+          "value": "No inference speed (FPS) or latency reported anywhere in the paper",
+          "evidence": "",
+          "location": "full text and Tables 2–7 checked"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "No author HCT-Det code URL reported (Data Availability provides NEU-DET and GC10-DET dataset links only; [LINKS] also contains third-party ultralytics/yolov5 reference links)",
+          "evidence": "",
+          "location": "Data Availability Statement and [LINKS] checked"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "No author trained model weights URL reported",
+          "evidence": "",
+          "location": "Data Availability Statement and [LINKS] checked"
+        }
+      },
+      "main_result": {
+        "model": "HCT-Det",
+        "map50": 73.3,
+        "map50_95": null,
+        "baseline": null,
+        "baseline_map50": null,
+        "improvement_pp": null,
+        "single_run": null,
+        "evidence": "As shown in Table 2, the HCT-Det model demonstrated robust performance on both the NEU-DET and GC10-DET datasets, achieving mAP@0.5 values of 0.795 on the NEU-DET dataset and 0.733 on the GC10-DET dataset.",
+        "location": "§3.3, Table 2"
+      }
+    }
+  ],
+  "code_links": [
+    "http://faculty.neu.edu.cn/songkechen/zh_CN/zdylm/263270/list/",
+    "https://github.com/lvxiaoming2019/GC10-DET-Metallic-Surface-Defect-Datasets",
+    "https://github.com/ultralytics/ultralytics/tree/main",
+    "https://github.com/ultralytics/yolov5/tree/v7.0"
+  ],
+  "coder_notes": "Re-coded by Gemini (Gemini 4 Hydrogen) on 2026-11-14. Replaced legacy regex errors (wrongly labeled detector as YOLOv8, mixed GC10-DET 3570 split into NEU-DET, wrongly marked GC10-DET dataset link as reported F16, and used fabricated placeholder metrics 75.0/72.5 and 65.0/62.5). Key findings: (1) Paper evaluates a custom CNN-Transformer (HCT-Det) on NEU-DET (0.795 mAP@0.5, 0.550 mAP@0.75 -> 79.5%, map50_95 null) and GC10-DET (0.733 mAP@0.5, 0.448 mAP@0.75 -> 73.3%, map50_95 null); (2) No single designated base detector in §3.4 ('several mainstream steel surface defect detection methods as baselines': Table 3 compares 10 CNN/YOLO detectors up to YOLOv8 75.7/68.3, DCC-CenterNet 79.4/61.9, MSC-Dnet 79.4/71.6; Table 4 compares MVitV2 72.9/69.7, VitDet 74.1/70.2; Soft-IoU-aware ablation in Table 7 gives 77.9/72.1 -> 79.5/73.3), so baseline, baseline_map50, and improvement_pp are null; (3) NEU-DET split arithmetic mismatch: 80%/20% of 1,800 = 1,440/360 vs reported 1,448/352; (4) §3.2 mentions 'three different IoU thresholds' then defines only two (mAP@0.5, mAP@0.75); (5) Listed code_links are dataset URLs and ultralytics reference repos, not author code."
+}

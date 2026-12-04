@@ -1,0 +1,1373 @@
+{
+  "metadata": {
+    "generated_date": "2026-11-16",
+    "note": "Post-T017 rollup across all 135 full-text records after replacing all 39 regex-legacy files; 130 included papers / 181 evaluations.",
+    "source_dir": "docs/coding_v1/out_v2",
+    "total_papers_screened": 135,
+    "included_papers": 130,
+    "excluded_papers": 5,
+    "total_evaluations": 181,
+    "dataset_evaluation_counts": {
+      "NEU-DET": 124,
+      "GC10-DET": 57
+    },
+    "verified_field_quotes_count": 1319
+  },
+  "compliance_score_summary": {
+    "n_evaluations": 181,
+    "mean": 5.39,
+    "sd": 2.09,
+    "median": 5,
+    "q25": 4.0,
+    "q75": 6.0,
+    "min": 0,
+    "max": 13
+  },
+  "f08_reported_value_breakdown": {
+    "same_set": 2,
+    "separate": 6
+  },
+  "evaluation_level_stats": {
+    "F01": {
+      "name": "Dataset Version / Source Link",
+      "reported_count": 169,
+      "reported_pct": 93.37,
+      "reported_ci95": [
+        88.77,
+        96.17
+      ],
+      "ambiguous_count": 6,
+      "ambiguous_pct": 3.31,
+      "not_reported_count": 6,
+      "not_reported_pct": 3.31,
+      "not_reported_ci95": [
+        1.53,
+        7.04
+      ],
+      "not_applicable_count": 0,
+      "not_assessed_count": 0,
+      "non_positive_other_count": 6
+    },
+    "F02": {
+      "name": "Split Ratio / Sample Counts",
+      "reported_count": 133,
+      "reported_pct": 73.48,
+      "reported_ci95": [
+        66.61,
+        79.38
+      ],
+      "ambiguous_count": 6,
+      "ambiguous_pct": 3.31,
+      "not_reported_count": 42,
+      "not_reported_pct": 23.2,
+      "not_reported_ci95": [
+        17.65,
+        29.87
+      ],
+      "not_applicable_count": 0,
+      "not_assessed_count": 0,
+      "non_positive_other_count": 42
+    },
+    "F03": {
+      "name": "Split Manifest / Image List Link",
+      "reported_count": 0,
+      "reported_pct": 0.0,
+      "reported_ci95": [
+        0.0,
+        2.08
+      ],
+      "ambiguous_count": 1,
+      "ambiguous_pct": 0.55,
+      "not_reported_count": 180,
+      "not_reported_pct": 99.45,
+      "not_reported_ci95": [
+        96.94,
+        99.9
+      ],
+      "not_applicable_count": 0,
+      "not_assessed_count": 0,
+      "non_positive_other_count": 180
+    },
+    "F04": {
+      "name": "Duplicate Leakage Audit",
+      "reported_count": 3,
+      "reported_pct": 1.66,
+      "reported_ci95": [
+        0.57,
+        4.76
+      ],
+      "ambiguous_count": 2,
+      "ambiguous_pct": 1.1,
+      "not_reported_count": 176,
+      "not_reported_pct": 97.24,
+      "not_reported_ci95": [
+        93.7,
+        98.81
+      ],
+      "not_applicable_count": 0,
+      "not_assessed_count": 0,
+      "non_positive_other_count": 176
+    },
+    "F05": {
+      "name": "Pretraining Weight Source",
+      "reported_count": 43,
+      "reported_pct": 23.76,
+      "reported_ci95": [
+        18.14,
+        30.46
+      ],
+      "ambiguous_count": 25,
+      "ambiguous_pct": 13.81,
+      "not_reported_count": 113,
+      "not_reported_pct": 62.43,
+      "not_reported_ci95": [
+        55.19,
+        69.16
+      ],
+      "not_applicable_count": 0,
+      "not_assessed_count": 0,
+      "non_positive_other_count": 113
+    },
+    "F06": {
+      "name": "Checkpoint Selection Metric",
+      "reported_count": 9,
+      "reported_pct": 4.97,
+      "reported_ci95": [
+        2.64,
+        9.18
+      ],
+      "ambiguous_count": 15,
+      "ambiguous_pct": 8.29,
+      "not_reported_count": 157,
+      "not_reported_pct": 86.74,
+      "not_reported_ci95": [
+        81.03,
+        90.93
+      ],
+      "not_applicable_count": 0,
+      "not_assessed_count": 0,
+      "non_positive_other_count": 157
+    },
+    "F07": {
+      "name": "Evaluation Set Clarity (Val vs. Test)",
+      "reported_count": 40,
+      "reported_pct": 22.1,
+      "reported_ci95": [
+        16.67,
+        28.69
+      ],
+      "ambiguous_count": 62,
+      "ambiguous_pct": 34.25,
+      "not_reported_count": 79,
+      "not_reported_pct": 43.65,
+      "not_reported_ci95": [
+        36.63,
+        50.93
+      ],
+      "not_applicable_count": 0,
+      "not_assessed_count": 0,
+      "non_positive_other_count": 79
+    },
+    "F08": {
+      "name": "Validation vs. Test Separation",
+      "reported_count": 8,
+      "reported_pct": 4.42,
+      "reported_ci95": [
+        2.26,
+        8.48
+      ],
+      "ambiguous_count": 15,
+      "ambiguous_pct": 8.29,
+      "not_reported_count": 158,
+      "not_reported_pct": 87.29,
+      "not_reported_ci95": [
+        81.65,
+        91.38
+      ],
+      "not_applicable_count": 0,
+      "not_assessed_count": 0,
+      "non_positive_other_count": 158
+    },
+    "F09": {
+      "name": "Train & Test Input Dimensions",
+      "reported_count": 101,
+      "reported_pct": 55.8,
+      "reported_ci95": [
+        48.52,
+        62.84
+      ],
+      "ambiguous_count": 23,
+      "ambiguous_pct": 12.71,
+      "not_reported_count": 56,
+      "not_reported_pct": 30.94,
+      "not_reported_ci95": [
+        24.66,
+        38.01
+      ],
+      "not_applicable_count": 0,
+      "not_assessed_count": 1,
+      "non_positive_other_count": 57
+    },
+    "F10": {
+      "name": "Epoch Budget",
+      "reported_count": 161,
+      "reported_pct": 88.95,
+      "reported_ci95": [
+        83.55,
+        92.73
+      ],
+      "ambiguous_count": 12,
+      "ambiguous_pct": 6.63,
+      "not_reported_count": 8,
+      "not_reported_pct": 4.42,
+      "not_reported_ci95": [
+        2.26,
+        8.48
+      ],
+      "not_applicable_count": 0,
+      "not_assessed_count": 0,
+      "non_positive_other_count": 8
+    },
+    "F11": {
+      "name": "Batch Size",
+      "reported_count": 150,
+      "reported_pct": 82.87,
+      "reported_ci95": [
+        76.72,
+        87.66
+      ],
+      "ambiguous_count": 10,
+      "ambiguous_pct": 5.52,
+      "not_reported_count": 21,
+      "not_reported_pct": 11.6,
+      "not_reported_ci95": [
+        7.71,
+        17.09
+      ],
+      "not_applicable_count": 0,
+      "not_assessed_count": 0,
+      "non_positive_other_count": 21
+    },
+    "F12": {
+      "name": "Explicit Random Seed",
+      "reported_count": 5,
+      "reported_pct": 2.76,
+      "reported_ci95": [
+        1.19,
+        6.3
+      ],
+      "ambiguous_count": 9,
+      "ambiguous_pct": 4.97,
+      "not_reported_count": 167,
+      "not_reported_pct": 92.27,
+      "not_reported_ci95": [
+        87.44,
+        95.34
+      ],
+      "not_applicable_count": 0,
+      "not_assessed_count": 0,
+      "non_positive_other_count": 167
+    },
+    "F13": {
+      "name": "Multiple Runs with Dispersion",
+      "reported_count": 15,
+      "reported_pct": 8.29,
+      "reported_ci95": [
+        5.09,
+        13.22
+      ],
+      "ambiguous_count": 8,
+      "ambiguous_pct": 4.42,
+      "not_reported_count": 158,
+      "not_reported_pct": 87.29,
+      "not_reported_ci95": [
+        81.65,
+        91.38
+      ],
+      "not_applicable_count": 0,
+      "not_assessed_count": 0,
+      "non_positive_other_count": 158
+    },
+    "F14": {
+      "name": "Matched Baseline Retraining",
+      "reported_count": 95,
+      "reported_pct": 52.49,
+      "reported_ci95": [
+        45.24,
+        59.63
+      ],
+      "ambiguous_count": 55,
+      "ambiguous_pct": 30.39,
+      "not_reported_count": 30,
+      "not_reported_pct": 16.57,
+      "not_reported_ci95": [
+        11.86,
+        22.67
+      ],
+      "not_applicable_count": 1,
+      "not_assessed_count": 0,
+      "non_positive_other_count": 31
+    },
+    "F15": {
+      "name": "Inference Hardware & Scope",
+      "reported_count": 28,
+      "reported_pct": 15.47,
+      "reported_ci95": [
+        10.92,
+        21.45
+      ],
+      "ambiguous_count": 74,
+      "ambiguous_pct": 40.88,
+      "not_reported_count": 40,
+      "not_reported_pct": 22.1,
+      "not_reported_ci95": [
+        16.67,
+        28.69
+      ],
+      "not_applicable_count": 39,
+      "not_assessed_count": 0,
+      "non_positive_other_count": 79
+    },
+    "F16": {
+      "name": "Functional Open-Source Code Link",
+      "reported_count": 14,
+      "reported_pct": 7.73,
+      "reported_ci95": [
+        4.66,
+        12.56
+      ],
+      "ambiguous_count": 18,
+      "ambiguous_pct": 9.94,
+      "not_reported_count": 148,
+      "not_reported_pct": 81.77,
+      "not_reported_ci95": [
+        75.5,
+        86.71
+      ],
+      "not_applicable_count": 0,
+      "not_assessed_count": 1,
+      "non_positive_other_count": 149
+    },
+    "F17": {
+      "name": "Trained Weights Accessibility",
+      "reported_count": 1,
+      "reported_pct": 0.55,
+      "reported_ci95": [
+        0.1,
+        3.06
+      ],
+      "ambiguous_count": 3,
+      "ambiguous_pct": 1.66,
+      "not_reported_count": 177,
+      "not_reported_pct": 97.79,
+      "not_reported_ci95": [
+        94.46,
+        99.14
+      ],
+      "not_applicable_count": 0,
+      "not_assessed_count": 0,
+      "non_positive_other_count": 177
+    }
+  },
+  "paper_level_stats": {
+    "F01": {
+      "name": "Dataset Version / Source Link",
+      "reported_count": 122,
+      "reported_pct": 93.85,
+      "reported_ci95": [
+        88.33,
+        96.85
+      ],
+      "ambiguous_count": 4,
+      "ambiguous_pct": 3.08,
+      "not_reported_count": 4,
+      "not_reported_pct": 3.08,
+      "not_reported_ci95": [
+        1.2,
+        7.64
+      ]
+    },
+    "F02": {
+      "name": "Split Ratio / Sample Counts",
+      "reported_count": 97,
+      "reported_pct": 74.62,
+      "reported_ci95": [
+        66.5,
+        81.32
+      ],
+      "ambiguous_count": 3,
+      "ambiguous_pct": 2.31,
+      "not_reported_count": 30,
+      "not_reported_pct": 23.08,
+      "not_reported_ci95": [
+        16.67,
+        31.03
+      ]
+    },
+    "F03": {
+      "name": "Split Manifest / Image List Link",
+      "reported_count": 0,
+      "reported_pct": 0.0,
+      "reported_ci95": [
+        0.0,
+        2.87
+      ],
+      "ambiguous_count": 1,
+      "ambiguous_pct": 0.77,
+      "not_reported_count": 129,
+      "not_reported_pct": 99.23,
+      "not_reported_ci95": [
+        95.77,
+        99.86
+      ]
+    },
+    "F04": {
+      "name": "Duplicate Leakage Audit",
+      "reported_count": 2,
+      "reported_pct": 1.54,
+      "reported_ci95": [
+        0.42,
+        5.44
+      ],
+      "ambiguous_count": 2,
+      "ambiguous_pct": 1.54,
+      "not_reported_count": 126,
+      "not_reported_pct": 96.92,
+      "not_reported_ci95": [
+        92.36,
+        98.8
+      ]
+    },
+    "F05": {
+      "name": "Pretraining Weight Source",
+      "reported_count": 30,
+      "reported_pct": 23.08,
+      "reported_ci95": [
+        16.67,
+        31.03
+      ],
+      "ambiguous_count": 19,
+      "ambiguous_pct": 14.62,
+      "not_reported_count": 81,
+      "not_reported_pct": 62.31,
+      "not_reported_ci95": [
+        53.74,
+        70.17
+      ]
+    },
+    "F06": {
+      "name": "Checkpoint Selection Metric",
+      "reported_count": 6,
+      "reported_pct": 4.62,
+      "reported_ci95": [
+        2.13,
+        9.7
+      ],
+      "ambiguous_count": 12,
+      "ambiguous_pct": 9.23,
+      "not_reported_count": 112,
+      "not_reported_pct": 86.15,
+      "not_reported_ci95": [
+        79.17,
+        91.06
+      ]
+    },
+    "F07": {
+      "name": "Evaluation Set Clarity (Val vs. Test)",
+      "reported_count": 30,
+      "reported_pct": 23.08,
+      "reported_ci95": [
+        16.67,
+        31.03
+      ],
+      "ambiguous_count": 45,
+      "ambiguous_pct": 34.62,
+      "not_reported_count": 55,
+      "not_reported_pct": 42.31,
+      "not_reported_ci95": [
+        34.16,
+        50.9
+      ]
+    },
+    "F08": {
+      "name": "Validation vs. Test Separation",
+      "reported_count": 6,
+      "reported_pct": 4.62,
+      "reported_ci95": [
+        2.13,
+        9.7
+      ],
+      "ambiguous_count": 11,
+      "ambiguous_pct": 8.46,
+      "not_reported_count": 113,
+      "not_reported_pct": 86.92,
+      "not_reported_ci95": [
+        80.05,
+        91.67
+      ]
+    },
+    "F09": {
+      "name": "Train & Test Input Dimensions",
+      "reported_count": 73,
+      "reported_pct": 56.15,
+      "reported_ci95": [
+        47.57,
+        64.39
+      ],
+      "ambiguous_count": 16,
+      "ambiguous_pct": 12.31,
+      "not_reported_count": 41,
+      "not_reported_pct": 31.54,
+      "not_reported_ci95": [
+        24.18,
+        39.96
+      ]
+    },
+    "F10": {
+      "name": "Epoch Budget",
+      "reported_count": 115,
+      "reported_pct": 88.46,
+      "reported_ci95": [
+        81.83,
+        92.88
+      ],
+      "ambiguous_count": 8,
+      "ambiguous_pct": 6.15,
+      "not_reported_count": 7,
+      "not_reported_pct": 5.38,
+      "not_reported_ci95": [
+        2.63,
+        10.7
+      ]
+    },
+    "F11": {
+      "name": "Batch Size",
+      "reported_count": 110,
+      "reported_pct": 84.62,
+      "reported_ci95": [
+        77.43,
+        89.81
+      ],
+      "ambiguous_count": 4,
+      "ambiguous_pct": 3.08,
+      "not_reported_count": 16,
+      "not_reported_pct": 12.31,
+      "not_reported_ci95": [
+        7.72,
+        19.06
+      ]
+    },
+    "F12": {
+      "name": "Explicit Random Seed",
+      "reported_count": 3,
+      "reported_pct": 2.31,
+      "reported_ci95": [
+        0.79,
+        6.57
+      ],
+      "ambiguous_count": 6,
+      "ambiguous_pct": 4.62,
+      "not_reported_count": 121,
+      "not_reported_pct": 93.08,
+      "not_reported_ci95": [
+        87.37,
+        96.32
+      ]
+    },
+    "F13": {
+      "name": "Multiple Runs with Dispersion",
+      "reported_count": 10,
+      "reported_pct": 7.69,
+      "reported_ci95": [
+        4.23,
+        13.58
+      ],
+      "ambiguous_count": 6,
+      "ambiguous_pct": 4.62,
+      "not_reported_count": 114,
+      "not_reported_pct": 87.69,
+      "not_reported_ci95": [
+        80.94,
+        92.28
+      ]
+    },
+    "F14": {
+      "name": "Matched Baseline Retraining",
+      "reported_count": 72,
+      "reported_pct": 55.38,
+      "reported_ci95": [
+        46.81,
+        63.65
+      ],
+      "ambiguous_count": 40,
+      "ambiguous_pct": 30.77,
+      "not_reported_count": 18,
+      "not_reported_pct": 13.85,
+      "not_reported_ci95": [
+        8.94,
+        20.83
+      ]
+    },
+    "F15": {
+      "name": "Inference Hardware & Scope",
+      "reported_count": 21,
+      "reported_pct": 16.15,
+      "reported_ci95": [
+        10.82,
+        23.44
+      ],
+      "ambiguous_count": 56,
+      "ambiguous_pct": 43.08,
+      "not_reported_count": 53,
+      "not_reported_pct": 40.77,
+      "not_reported_ci95": [
+        32.7,
+        49.36
+      ]
+    },
+    "F16": {
+      "name": "Functional Open-Source Code Link",
+      "reported_count": 8,
+      "reported_pct": 6.15,
+      "reported_ci95": [
+        3.15,
+        11.67
+      ],
+      "ambiguous_count": 12,
+      "ambiguous_pct": 9.23,
+      "not_reported_count": 110,
+      "not_reported_pct": 84.62,
+      "not_reported_ci95": [
+        77.43,
+        89.81
+      ]
+    },
+    "F17": {
+      "name": "Trained Weights Accessibility",
+      "reported_count": 1,
+      "reported_pct": 0.77,
+      "reported_ci95": [
+        0.14,
+        4.23
+      ],
+      "ambiguous_count": 2,
+      "ambiguous_pct": 1.54,
+      "not_reported_count": 127,
+      "not_reported_pct": 97.69,
+      "not_reported_ci95": [
+        93.43,
+        99.21
+      ]
+    }
+  },
+  "dataset_breakdown": {
+    "NEU-DET": {
+      "evaluation_count": 124,
+      "fields": {
+        "F01": {
+          "name": "Dataset Version / Source Link",
+          "reported_count": 118,
+          "reported_pct": 95.16,
+          "reported_ci95": [
+            89.84,
+            97.76
+          ],
+          "ambiguous_count": 3,
+          "ambiguous_pct": 2.42,
+          "not_reported_count": 3,
+          "not_reported_pct": 2.42,
+          "not_reported_ci95": [
+            0.83,
+            6.87
+          ],
+          "not_applicable_count": 0,
+          "not_assessed_count": 0,
+          "non_positive_other_count": 3
+        },
+        "F02": {
+          "name": "Split Ratio / Sample Counts",
+          "reported_count": 90,
+          "reported_pct": 72.58,
+          "reported_ci95": [
+            64.14,
+            79.66
+          ],
+          "ambiguous_count": 4,
+          "ambiguous_pct": 3.23,
+          "not_reported_count": 30,
+          "not_reported_pct": 24.19,
+          "not_reported_ci95": [
+            17.5,
+            32.43
+          ],
+          "not_applicable_count": 0,
+          "not_assessed_count": 0,
+          "non_positive_other_count": 30
+        },
+        "F03": {
+          "name": "Split Manifest / Image List Link",
+          "reported_count": 0,
+          "reported_pct": 0.0,
+          "reported_ci95": [
+            0.0,
+            3.0
+          ],
+          "ambiguous_count": 1,
+          "ambiguous_pct": 0.81,
+          "not_reported_count": 123,
+          "not_reported_pct": 99.19,
+          "not_reported_ci95": [
+            95.57,
+            99.86
+          ],
+          "not_applicable_count": 0,
+          "not_assessed_count": 0,
+          "non_positive_other_count": 123
+        },
+        "F04": {
+          "name": "Duplicate Leakage Audit",
+          "reported_count": 2,
+          "reported_pct": 1.61,
+          "reported_ci95": [
+            0.44,
+            5.69
+          ],
+          "ambiguous_count": 2,
+          "ambiguous_pct": 1.61,
+          "not_reported_count": 120,
+          "not_reported_pct": 96.77,
+          "not_reported_ci95": [
+            92.0,
+            98.74
+          ],
+          "not_applicable_count": 0,
+          "not_assessed_count": 0,
+          "non_positive_other_count": 120
+        },
+        "F05": {
+          "name": "Pretraining Weight Source",
+          "reported_count": 27,
+          "reported_pct": 21.77,
+          "reported_ci95": [
+            15.42,
+            29.83
+          ],
+          "ambiguous_count": 19,
+          "ambiguous_pct": 15.32,
+          "not_reported_count": 78,
+          "not_reported_pct": 62.9,
+          "not_reported_ci95": [
+            54.13,
+            70.9
+          ],
+          "not_applicable_count": 0,
+          "not_assessed_count": 0,
+          "non_positive_other_count": 78
+        },
+        "F06": {
+          "name": "Checkpoint Selection Metric",
+          "reported_count": 6,
+          "reported_pct": 4.84,
+          "reported_ci95": [
+            2.24,
+            10.16
+          ],
+          "ambiguous_count": 11,
+          "ambiguous_pct": 8.87,
+          "not_reported_count": 107,
+          "not_reported_pct": 86.29,
+          "not_reported_ci95": [
+            79.14,
+            91.26
+          ],
+          "not_applicable_count": 0,
+          "not_assessed_count": 0,
+          "non_positive_other_count": 107
+        },
+        "F07": {
+          "name": "Evaluation Set Clarity (Val vs. Test)",
+          "reported_count": 29,
+          "reported_pct": 23.39,
+          "reported_ci95": [
+            16.81,
+            31.57
+          ],
+          "ambiguous_count": 43,
+          "ambiguous_pct": 34.68,
+          "not_reported_count": 52,
+          "not_reported_pct": 41.94,
+          "not_reported_ci95": [
+            33.62,
+            50.74
+          ],
+          "not_applicable_count": 0,
+          "not_assessed_count": 0,
+          "non_positive_other_count": 52
+        },
+        "F08": {
+          "name": "Validation vs. Test Separation",
+          "reported_count": 6,
+          "reported_pct": 4.84,
+          "reported_ci95": [
+            2.24,
+            10.16
+          ],
+          "ambiguous_count": 9,
+          "ambiguous_pct": 7.26,
+          "not_reported_count": 109,
+          "not_reported_pct": 87.9,
+          "not_reported_ci95": [
+            81.0,
+            92.53
+          ],
+          "not_applicable_count": 0,
+          "not_assessed_count": 0,
+          "non_positive_other_count": 109
+        },
+        "F09": {
+          "name": "Train & Test Input Dimensions",
+          "reported_count": 70,
+          "reported_pct": 56.45,
+          "reported_ci95": [
+            47.66,
+            64.85
+          ],
+          "ambiguous_count": 16,
+          "ambiguous_pct": 12.9,
+          "not_reported_count": 37,
+          "not_reported_pct": 29.84,
+          "not_reported_ci95": [
+            22.49,
+            38.4
+          ],
+          "not_applicable_count": 0,
+          "not_assessed_count": 1,
+          "non_positive_other_count": 38
+        },
+        "F10": {
+          "name": "Epoch Budget",
+          "reported_count": 110,
+          "reported_pct": 88.71,
+          "reported_ci95": [
+            81.94,
+            93.15
+          ],
+          "ambiguous_count": 8,
+          "ambiguous_pct": 6.45,
+          "not_reported_count": 6,
+          "not_reported_pct": 4.84,
+          "not_reported_ci95": [
+            2.24,
+            10.16
+          ],
+          "not_applicable_count": 0,
+          "not_assessed_count": 0,
+          "non_positive_other_count": 6
+        },
+        "F11": {
+          "name": "Batch Size",
+          "reported_count": 104,
+          "reported_pct": 83.87,
+          "reported_ci95": [
+            76.4,
+            89.31
+          ],
+          "ambiguous_count": 5,
+          "ambiguous_pct": 4.03,
+          "not_reported_count": 15,
+          "not_reported_pct": 12.1,
+          "not_reported_ci95": [
+            7.47,
+            19.0
+          ],
+          "not_applicable_count": 0,
+          "not_assessed_count": 0,
+          "non_positive_other_count": 15
+        },
+        "F12": {
+          "name": "Explicit Random Seed",
+          "reported_count": 3,
+          "reported_pct": 2.42,
+          "reported_ci95": [
+            0.83,
+            6.87
+          ],
+          "ambiguous_count": 6,
+          "ambiguous_pct": 4.84,
+          "not_reported_count": 115,
+          "not_reported_pct": 92.74,
+          "not_reported_ci95": [
+            86.78,
+            96.13
+          ],
+          "not_applicable_count": 0,
+          "not_assessed_count": 0,
+          "non_positive_other_count": 115
+        },
+        "F13": {
+          "name": "Multiple Runs with Dispersion",
+          "reported_count": 10,
+          "reported_pct": 8.06,
+          "reported_ci95": [
+            4.44,
+            14.21
+          ],
+          "ambiguous_count": 6,
+          "ambiguous_pct": 4.84,
+          "not_reported_count": 108,
+          "not_reported_pct": 87.1,
+          "not_reported_ci95": [
+            80.06,
+            91.9
+          ],
+          "not_applicable_count": 0,
+          "not_assessed_count": 0,
+          "non_positive_other_count": 108
+        },
+        "F14": {
+          "name": "Matched Baseline Retraining",
+          "reported_count": 69,
+          "reported_pct": 55.65,
+          "reported_ci95": [
+            46.86,
+            64.09
+          ],
+          "ambiguous_count": 39,
+          "ambiguous_pct": 31.45,
+          "not_reported_count": 16,
+          "not_reported_pct": 12.9,
+          "not_reported_ci95": [
+            8.1,
+            19.94
+          ],
+          "not_applicable_count": 0,
+          "not_assessed_count": 0,
+          "non_positive_other_count": 16
+        },
+        "F15": {
+          "name": "Inference Hardware & Scope",
+          "reported_count": 21,
+          "reported_pct": 16.94,
+          "reported_ci95": [
+            11.35,
+            24.51
+          ],
+          "ambiguous_count": 54,
+          "ambiguous_pct": 43.55,
+          "not_reported_count": 28,
+          "not_reported_pct": 22.58,
+          "not_reported_ci95": [
+            16.11,
+            30.7
+          ],
+          "not_applicable_count": 21,
+          "not_assessed_count": 0,
+          "non_positive_other_count": 49
+        },
+        "F16": {
+          "name": "Functional Open-Source Code Link",
+          "reported_count": 8,
+          "reported_pct": 6.45,
+          "reported_ci95": [
+            3.31,
+            12.22
+          ],
+          "ambiguous_count": 12,
+          "ambiguous_pct": 9.68,
+          "not_reported_count": 103,
+          "not_reported_pct": 83.06,
+          "not_reported_ci95": [
+            75.49,
+            88.65
+          ],
+          "not_applicable_count": 0,
+          "not_assessed_count": 1,
+          "non_positive_other_count": 104
+        },
+        "F17": {
+          "name": "Trained Weights Accessibility",
+          "reported_count": 1,
+          "reported_pct": 0.81,
+          "reported_ci95": [
+            0.14,
+            4.43
+          ],
+          "ambiguous_count": 2,
+          "ambiguous_pct": 1.61,
+          "not_reported_count": 121,
+          "not_reported_pct": 97.58,
+          "not_reported_ci95": [
+            93.13,
+            99.17
+          ],
+          "not_applicable_count": 0,
+          "not_assessed_count": 0,
+          "non_positive_other_count": 121
+        }
+      }
+    },
+    "GC10-DET": {
+      "evaluation_count": 57,
+      "fields": {
+        "F01": {
+          "name": "Dataset Version / Source Link",
+          "reported_count": 51,
+          "reported_pct": 89.47,
+          "reported_ci95": [
+            78.88,
+            95.09
+          ],
+          "ambiguous_count": 3,
+          "ambiguous_pct": 5.26,
+          "not_reported_count": 3,
+          "not_reported_pct": 5.26,
+          "not_reported_ci95": [
+            1.81,
+            14.37
+          ],
+          "not_applicable_count": 0,
+          "not_assessed_count": 0,
+          "non_positive_other_count": 3
+        },
+        "F02": {
+          "name": "Split Ratio / Sample Counts",
+          "reported_count": 43,
+          "reported_pct": 75.44,
+          "reported_ci95": [
+            62.9,
+            84.77
+          ],
+          "ambiguous_count": 2,
+          "ambiguous_pct": 3.51,
+          "not_reported_count": 12,
+          "not_reported_pct": 21.05,
+          "not_reported_ci95": [
+            12.47,
+            33.29
+          ],
+          "not_applicable_count": 0,
+          "not_assessed_count": 0,
+          "non_positive_other_count": 12
+        },
+        "F03": {
+          "name": "Split Manifest / Image List Link",
+          "reported_count": 0,
+          "reported_pct": 0.0,
+          "reported_ci95": [
+            0.0,
+            6.31
+          ],
+          "ambiguous_count": 0,
+          "ambiguous_pct": 0.0,
+          "not_reported_count": 57,
+          "not_reported_pct": 100.0,
+          "not_reported_ci95": [
+            93.69,
+            100.0
+          ],
+          "not_applicable_count": 0,
+          "not_assessed_count": 0,
+          "non_positive_other_count": 57
+        },
+        "F04": {
+          "name": "Duplicate Leakage Audit",
+          "reported_count": 1,
+          "reported_pct": 1.75,
+          "reported_ci95": [
+            0.31,
+            9.29
+          ],
+          "ambiguous_count": 0,
+          "ambiguous_pct": 0.0,
+          "not_reported_count": 56,
+          "not_reported_pct": 98.25,
+          "not_reported_ci95": [
+            90.71,
+            99.69
+          ],
+          "not_applicable_count": 0,
+          "not_assessed_count": 0,
+          "non_positive_other_count": 56
+        },
+        "F05": {
+          "name": "Pretraining Weight Source",
+          "reported_count": 16,
+          "reported_pct": 28.07,
+          "reported_ci95": [
+            18.08,
+            40.83
+          ],
+          "ambiguous_count": 6,
+          "ambiguous_pct": 10.53,
+          "not_reported_count": 35,
+          "not_reported_pct": 61.4,
+          "not_reported_ci95": [
+            48.43,
+            72.94
+          ],
+          "not_applicable_count": 0,
+          "not_assessed_count": 0,
+          "non_positive_other_count": 35
+        },
+        "F06": {
+          "name": "Checkpoint Selection Metric",
+          "reported_count": 3,
+          "reported_pct": 5.26,
+          "reported_ci95": [
+            1.81,
+            14.37
+          ],
+          "ambiguous_count": 4,
+          "ambiguous_pct": 7.02,
+          "not_reported_count": 50,
+          "not_reported_pct": 87.72,
+          "not_reported_ci95": [
+            76.75,
+            93.92
+          ],
+          "not_applicable_count": 0,
+          "not_assessed_count": 0,
+          "non_positive_other_count": 50
+        },
+        "F07": {
+          "name": "Evaluation Set Clarity (Val vs. Test)",
+          "reported_count": 11,
+          "reported_pct": 19.3,
+          "reported_ci95": [
+            11.13,
+            31.34
+          ],
+          "ambiguous_count": 19,
+          "ambiguous_pct": 33.33,
+          "not_reported_count": 27,
+          "not_reported_pct": 47.37,
+          "not_reported_ci95": [
+            34.99,
+            60.08
+          ],
+          "not_applicable_count": 0,
+          "not_assessed_count": 0,
+          "non_positive_other_count": 27
+        },
+        "F08": {
+          "name": "Validation vs. Test Separation",
+          "reported_count": 2,
+          "reported_pct": 3.51,
+          "reported_ci95": [
+            0.97,
+            11.92
+          ],
+          "ambiguous_count": 6,
+          "ambiguous_pct": 10.53,
+          "not_reported_count": 49,
+          "not_reported_pct": 85.96,
+          "not_reported_ci95": [
+            74.68,
+            92.71
+          ],
+          "not_applicable_count": 0,
+          "not_assessed_count": 0,
+          "non_positive_other_count": 49
+        },
+        "F09": {
+          "name": "Train & Test Input Dimensions",
+          "reported_count": 31,
+          "reported_pct": 54.39,
+          "reported_ci95": [
+            41.59,
+            66.63
+          ],
+          "ambiguous_count": 7,
+          "ambiguous_pct": 12.28,
+          "not_reported_count": 19,
+          "not_reported_pct": 33.33,
+          "not_reported_ci95": [
+            22.49,
+            46.28
+          ],
+          "not_applicable_count": 0,
+          "not_assessed_count": 0,
+          "non_positive_other_count": 19
+        },
+        "F10": {
+          "name": "Epoch Budget",
+          "reported_count": 51,
+          "reported_pct": 89.47,
+          "reported_ci95": [
+            78.88,
+            95.09
+          ],
+          "ambiguous_count": 4,
+          "ambiguous_pct": 7.02,
+          "not_reported_count": 2,
+          "not_reported_pct": 3.51,
+          "not_reported_ci95": [
+            0.97,
+            11.92
+          ],
+          "not_applicable_count": 0,
+          "not_assessed_count": 0,
+          "non_positive_other_count": 2
+        },
+        "F11": {
+          "name": "Batch Size",
+          "reported_count": 46,
+          "reported_pct": 80.7,
+          "reported_ci95": [
+            68.66,
+            88.87
+          ],
+          "ambiguous_count": 5,
+          "ambiguous_pct": 8.77,
+          "not_reported_count": 6,
+          "not_reported_pct": 10.53,
+          "not_reported_ci95": [
+            4.91,
+            21.12
+          ],
+          "not_applicable_count": 0,
+          "not_assessed_count": 0,
+          "non_positive_other_count": 6
+        },
+        "F12": {
+          "name": "Explicit Random Seed",
+          "reported_count": 2,
+          "reported_pct": 3.51,
+          "reported_ci95": [
+            0.97,
+            11.92
+          ],
+          "ambiguous_count": 3,
+          "ambiguous_pct": 5.26,
+          "not_reported_count": 52,
+          "not_reported_pct": 91.23,
+          "not_reported_ci95": [
+            81.06,
+            96.19
+          ],
+          "not_applicable_count": 0,
+          "not_assessed_count": 0,
+          "non_positive_other_count": 52
+        },
+        "F13": {
+          "name": "Multiple Runs with Dispersion",
+          "reported_count": 5,
+          "reported_pct": 8.77,
+          "reported_ci95": [
+            3.81,
+            18.94
+          ],
+          "ambiguous_count": 2,
+          "ambiguous_pct": 3.51,
+          "not_reported_count": 50,
+          "not_reported_pct": 87.72,
+          "not_reported_ci95": [
+            76.75,
+            93.92
+          ],
+          "not_applicable_count": 0,
+          "not_assessed_count": 0,
+          "non_positive_other_count": 50
+        },
+        "F14": {
+          "name": "Matched Baseline Retraining",
+          "reported_count": 26,
+          "reported_pct": 45.61,
+          "reported_ci95": [
+            33.37,
+            58.41
+          ],
+          "ambiguous_count": 16,
+          "ambiguous_pct": 28.07,
+          "not_reported_count": 14,
+          "not_reported_pct": 24.56,
+          "not_reported_ci95": [
+            15.23,
+            37.1
+          ],
+          "not_applicable_count": 1,
+          "not_assessed_count": 0,
+          "non_positive_other_count": 15
+        },
+        "F15": {
+          "name": "Inference Hardware & Scope",
+          "reported_count": 7,
+          "reported_pct": 12.28,
+          "reported_ci95": [
+            6.08,
+            23.25
+          ],
+          "ambiguous_count": 20,
+          "ambiguous_pct": 35.09,
+          "not_reported_count": 12,
+          "not_reported_pct": 21.05,
+          "not_reported_ci95": [
+            12.47,
+            33.29
+          ],
+          "not_applicable_count": 18,
+          "not_assessed_count": 0,
+          "non_positive_other_count": 30
+        },
+        "F16": {
+          "name": "Functional Open-Source Code Link",
+          "reported_count": 6,
+          "reported_pct": 10.53,
+          "reported_ci95": [
+            4.91,
+            21.12
+          ],
+          "ambiguous_count": 6,
+          "ambiguous_pct": 10.53,
+          "not_reported_count": 45,
+          "not_reported_pct": 78.95,
+          "not_reported_ci95": [
+            66.71,
+            87.53
+          ],
+          "not_applicable_count": 0,
+          "not_assessed_count": 0,
+          "non_positive_other_count": 45
+        },
+        "F17": {
+          "name": "Trained Weights Accessibility",
+          "reported_count": 0,
+          "reported_pct": 0.0,
+          "reported_ci95": [
+            0.0,
+            6.31
+          ],
+          "ambiguous_count": 1,
+          "ambiguous_pct": 1.75,
+          "not_reported_count": 56,
+          "not_reported_pct": 98.25,
+          "not_reported_ci95": [
+            90.71,
+            99.69
+          ],
+          "not_applicable_count": 0,
+          "not_assessed_count": 0,
+          "non_positive_other_count": 56
+        }
+      }
+    }
+  },
+  "single_run_stats": {
+    "counts": {
+      "single_run": 0,
+      "multiple_runs": 12,
+      "not_specified": 169
+    },
+    "single_run_pct": 0.0
+  },
+  "improvement_pp_distribution": {
+    "count": 172,
+    "mean": 4.22,
+    "sd": 3.22,
+    "min": -1.1,
+    "q25": 2.2,
+    "median": 3.67,
+    "q75": 5.71,
+    "max": 20.9
+  }
+}

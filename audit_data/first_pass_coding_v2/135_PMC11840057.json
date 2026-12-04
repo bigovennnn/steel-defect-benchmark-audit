@@ -1,0 +1,249 @@
+{
+  "idx": 135,
+  "pmcid": "PMC11840057",
+  "eligibility": "include",
+  "exclusion_code": "",
+  "eligibility_reason": "Original research proposing an improved RetinaNet bounding-box detector (ResNetDCN + CA-BiFPN + IA-BCELoss) and evaluating it on NEU-DET and a 7-class subset of GC10-DET.",
+  "detector_family": "RetinaNet",
+  "is_preprint_or_version_note": "",
+  "datasets": [
+    {
+      "dataset": "NEU-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "1800 images, 6 classes (300 per class), Northeastern University",
+          "evidence": "Each type of defect includes 300 images, totaling 1800 images.",
+          "location": "§Results and discussion / Dataset"
+        },
+        "F02": {
+          "status": "ambiguous",
+          "value": "20% test set (360 images) selected per class and remaining 80% (1440 images) allocated jointly to training and validation sets without specifying train/val ratio",
+          "evidence": "the test set, forming a total of 360 test samples. Meanwhile, the remaining 80% of the samples are allocated to the training and validation sets, totaling 1440 images.",
+          "location": "§Results and discussion / Dataset"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (random 20% per-class selection without file list, indices, or split seed)"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no duplicate/near-duplicate check mentioned)"
+        },
+        "F05": {
+          "status": "reported",
+          "value": "ImageNet-1K pretrained backbone weights for all models",
+          "evidence": "The backbone feature extraction network of all models utilized pre-trained weights on ImageNet-1 K to ensure model convergence.",
+          "location": "§Results and discussion / Experimental setup"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (validation set mentioned in §Dataset, checkpoint selection criterion not stated)"
+        },
+        "F07": {
+          "status": "not_reported_in_paper",
+          "value": "separate validation and test sets mentioned in §Dataset, but Tables 2-4 do not specify which split was evaluated",
+          "evidence": "",
+          "location": "§Results and discussion / Comparative analysis of experimental results, Tables 2-4"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "§Dataset, Tables 2-4 (checkpoint selection criterion and evaluation split for Tables 2-4 not reported)"
+        },
+        "F09": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including §Experimental setup and Table 1; no train or test input dimensions stated)"
+        },
+        "F10": {
+          "status": "reported",
+          "value": "50 epochs",
+          "evidence": "All models were trained for 50 epochs using the Adam optimizer with an initial learning rate of 0.0001 and a BatchSize set to 8.",
+          "location": "§Results and discussion / Experimental setup, Table 1"
+        },
+        "F11": {
+          "status": "reported",
+          "value": "8",
+          "evidence": "All models were trained for 50 epochs using the Adam optimizer with an initial learning rate of 0.0001 and a BatchSize set to 8.",
+          "location": "§Results and discussion / Experimental setup, Table 1"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no random seed stated)"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no repeated runs or dispersion metrics reported)"
+        },
+        "F14": {
+          "status": "reported",
+          "value": "rerun",
+          "evidence": "To ensure the fairness of the experiments, all models were subject to the same experimental setup. The backbone feature extraction network of all models utilized pre-trained weights on ImageNet-1 K to ensure model convergence.",
+          "location": "§Results and discussion / Experimental setup, Tables 2-3"
+        },
+        "F15": {
+          "status": "not_applicable",
+          "value": "no inference FPS or latency reported (only GFLOPs and Params reported in Tables 2-4)",
+          "evidence": "",
+          "location": "§Results and discussion, Tables 2-4"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including Data availability)"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including Data availability)"
+        }
+      },
+      "main_result": {
+        "model": "Improved RetinaNet (Ours)",
+        "map50": 81.5,
+        "map50_95": null,
+        "baseline": "RetinaNet",
+        "baseline_map50": 75.5,
+        "improvement_pp": 6.0,
+        "single_run": null,
+        "evidence": "RetinaNet | 0.504 | 0.795 | 0.881 | 0.868 | 0.635 | 0.846 | 129 | 36.43 | 0.755\nOurs | 0.615 | 0.809 | 0.916 | 0.908 | 0.7 | 0.942 | 108 | 32.89 | 0.815",
+        "location": "Table 2, Table 4, Abstract"
+      }
+    },
+    {
+      "dataset": "GC10-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "2046 images (7-class subset of 10-class GC10-DET: Cg, Os, Pu, Ss, Wf, Ws, Wl); no source link",
+          "evidence": "In this paper, we selected 7 of these defect types for experimentation, specifically Cg, Os, Pu, Ss, Wf, Ws, and Wl. The dataset consists of a total of 2046 images",
+          "location": "§Results and discussion / Other fields"
+        },
+        "F02": {
+          "status": "ambiguous",
+          "value": "states 2046 total images and 8:1:1 ratio with 1634 training and 'validation and test sets each contain 412 images' (arithmetically inconsistent: 1634+412=2046, whereas 1634+412+412=2458)",
+          "evidence": "The dataset consists of a total of 2046 images, with a dataset split ratio of 8:1:1, where the training set contains 1634 images, and the validation and test sets each contain 412 images.",
+          "location": "§Results and discussion / Other fields"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no file list, image indices, or split seed)"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no duplicate/near-duplicate check mentioned)"
+        },
+        "F05": {
+          "status": "reported",
+          "value": "ImageNet-1K pretrained backbone weights for all models (general experimental setup)",
+          "evidence": "The backbone feature extraction network of all models utilized pre-trained weights on ImageNet-1 K to ensure model convergence.",
+          "location": "§Results and discussion / Experimental setup"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (validation set mentioned in §Other fields, checkpoint selection criterion not stated)"
+        },
+        "F07": {
+          "status": "not_reported_in_paper",
+          "value": "validation and test sets both mentioned in §Other fields, but Table 5 does not state which split was evaluated",
+          "evidence": "",
+          "location": "§Results and discussion / Other fields, Table 5"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "§Other fields, Table 5 (validation/test counts contradictory; checkpoint selection and Table 5 evaluation split not reported)"
+        },
+        "F09": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no train or test input dimensions stated)"
+        },
+        "F10": {
+          "status": "reported",
+          "value": "50 epochs (general experimental setup: 'All models were trained for 50 epochs')",
+          "evidence": "All models were trained for 50 epochs using the Adam optimizer with an initial learning rate of 0.0001 and a BatchSize set to 8.",
+          "location": "§Results and discussion / Experimental setup, Table 1"
+        },
+        "F11": {
+          "status": "reported",
+          "value": "8 (general experimental setup: 'BatchSize set to 8')",
+          "evidence": "All models were trained for 50 epochs using the Adam optimizer with an initial learning rate of 0.0001 and a BatchSize set to 8.",
+          "location": "§Results and discussion / Experimental setup, Table 1"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no random seed stated)"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no repeated runs or dispersion metrics reported)"
+        },
+        "F14": {
+          "status": "reported",
+          "value": "rerun",
+          "evidence": "To ensure the fairness of the experiments, all models were subject to the same experimental setup. The backbone feature extraction network of all models utilized pre-trained weights on ImageNet-1 K to ensure model convergence.",
+          "location": "§Results and discussion / Experimental setup, Table 5"
+        },
+        "F15": {
+          "status": "not_applicable",
+          "value": "no inference FPS or latency reported for GC10-DET (Table 5 reports GFLOPs and Params only)",
+          "evidence": "",
+          "location": "§Other fields, Table 5"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including Data availability)"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including Data availability)"
+        }
+      },
+      "main_result": {
+        "model": "Improved RetinaNet (Ours)",
+        "map50": 80.3,
+        "map50_95": null,
+        "baseline": "RetinaNet (not reported in Table 5; strongest Table 5 comparator YOLOv7-X = 79.2)",
+        "baseline_map50": null,
+        "improvement_pp": null,
+        "single_run": null,
+        "evidence": "Ours | 0.932 | 0.661 | 0.962 | 0.602 | 0.805 | 0.765 | 0.896 | 108 | 32.89 | 0.803",
+        "location": "Table 5, §Other fields"
+      }
+    }
+  ],
+  "code_links": [],
+  "coder_notes": "Re-coded by Gemini (Gemini 4 Hydrogen) on 2026-11-14. Detector is improved RetinaNet (ResNetDCN + CA-BiFPN + IA-BCELoss), NOT YOLOv7 as previously mislabeled by regex. On NEU-DET, Table 4 reports mAP@0.75 (0.397 -> 0.451) instead of mAP@0.5:0.95 (null); Table 2 & 4 give baseline RetinaNet mAP@0.5=75.5% vs. Ours=81.5% (+6.0 pp). On GC10-DET (7 of 10 classes), Table 5 does not include unimproved RetinaNet (so baseline_map50 and improvement_pp are set to null; Table 5 competitors are YOLOX-S 68.6%, YOLOX-M 69.5%, YOLOX-L 71.5%, YOLOv7-T 77.7%, YOLOv7-L 78.4%, YOLOv7-X 79.2%, Ours 80.3%). Two major reporting inconsistencies found: (1) §Other fields states GC10-DET has 2046 total images with 8:1:1 split, 1634 training, and 'validation and test sets each contain 412 images' (1634+412=2046, impossible if each is 412); (2) prose below Table 5 swaps model names, attributing +11.7% and +8.8% (which are vs. YOLOX-S 68.6% and YOLOX-L 71.5%) to YOLOv7-T/YOLOv7-L, and +2.6% and +1.1% (vs. YOLOv7-T 77.7% and YOLOv7-X 79.2%) to YOLOX-S/YOLOX-L. Paper-wide Experimental setup (§Results and discussion) states 'All models were trained for 50 epochs... BatchSize set to 8' and 'all models utilized pre-trained weights on ImageNet-1 K', applied to both datasets since §Other fields uses the same YOLOX/YOLOv7 models without stating separate settings. Previous regex output had copied GC10-DET split onto NEU-DET, omitted BatchSize=8, wrongly marked F15 reported, and fabricated GC10-DET map50=65.0 / baseline=62.5."
+}

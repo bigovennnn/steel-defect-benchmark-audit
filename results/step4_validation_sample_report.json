@@ -1,0 +1,2223 @@
+{
+  "package_id": "83fcf8ae323d",
+  "corpus_mode": "combined",
+  "seed": 20261122,
+  "population_evaluations": 399,
+  "n_items": 112,
+  "n_random": 60,
+  "n_census": 62,
+  "adjudicated_cells": 0,
+  "fields": {
+    "F03": {
+      "human_human": {
+        "n": 112,
+        "po": 0.8839,
+        "kappa": 0.0,
+        "ac1": 0.8772
+      },
+      "human_disagreements": 13,
+      "unresolved_disagreements": 13,
+      "consensus_vs_model_all": {
+        "n": 99,
+        "po": 1.0,
+        "kappa": null,
+        "ac1": 1.0
+      },
+      "consensus_vs_model_random": {
+        "n": 55,
+        "po": 1.0,
+        "kappa": null,
+        "ac1": 1.0
+      },
+      "random_part": {
+        "n": 55,
+        "human_reported": {
+          "x": 0,
+          "n": 55,
+          "p": 0.0,
+          "wilson95": [
+            0.0,
+            0.0653
+          ],
+          "exact95": [
+            0.0,
+            0.0649
+          ]
+        },
+        "model_reported": {
+          "x": 0,
+          "n": 55,
+          "p": 0.0,
+          "wilson95": [
+            0.0,
+            0.0653
+          ],
+          "exact95": [
+            0.0,
+            0.0649
+          ]
+        },
+        "model_not_reported_but_human_reported": {
+          "x": 0,
+          "n": 55,
+          "p": 0.0,
+          "wilson95": [
+            0.0,
+            0.0653
+          ],
+          "exact95": [
+            0.0,
+            0.0649
+          ]
+        }
+      },
+      "census_part": {
+        "model_positive_checked": 0,
+        "human_same_label": {
+          "x": 0,
+          "n": 0,
+          "p": null,
+          "wilson95": null,
+          "exact95": null
+        },
+        "human_reported": {
+          "x": 0,
+          "n": 0,
+          "p": null,
+          "wilson95": null,
+          "exact95": null
+        }
+      },
+      "corrected_population_reported": {
+        "confirmed_in_census": 0,
+        "projected_misses_point": 0.0,
+        "projected_misses_upper95": 25.8,
+        "note": "census positives are checked exhaustively; misses are projected from the random part"
+      }
+    },
+    "F04": {
+      "human_human": {
+        "n": 112,
+        "po": 0.8839,
+        "kappa": 0.1245,
+        "ac1": 0.8761
+      },
+      "human_disagreements": 13,
+      "unresolved_disagreements": 13,
+      "consensus_vs_model_all": {
+        "n": 99,
+        "po": 0.9899,
+        "kappa": 0.6633,
+        "ac1": 0.9897
+      },
+      "consensus_vs_model_random": {
+        "n": 56,
+        "po": 1.0,
+        "kappa": null,
+        "ac1": 1.0
+      },
+      "random_part": {
+        "n": 56,
+        "human_reported": {
+          "x": 0,
+          "n": 56,
+          "p": 0.0,
+          "wilson95": [
+            0.0,
+            0.0642
+          ],
+          "exact95": [
+            0.0,
+            0.0638
+          ]
+        },
+        "model_reported": {
+          "x": 0,
+          "n": 56,
+          "p": 0.0,
+          "wilson95": [
+            0.0,
+            0.0642
+          ],
+          "exact95": [
+            0.0,
+            0.0638
+          ]
+        },
+        "model_not_reported_but_human_reported": {
+          "x": 0,
+          "n": 56,
+          "p": 0.0,
+          "wilson95": [
+            0.0,
+            0.0642
+          ],
+          "exact95": [
+            0.0,
+            0.0638
+          ]
+        }
+      },
+      "census_part": {
+        "model_positive_checked": 2,
+        "human_same_label": {
+          "x": 1,
+          "n": 2,
+          "p": 0.5,
+          "wilson95": [
+            0.0945,
+            0.9055
+          ],
+          "exact95": [
+            0.0126,
+            0.9874
+          ]
+        },
+        "human_reported": {
+          "x": 1,
+          "n": 2,
+          "p": 0.5,
+          "wilson95": [
+            0.0945,
+            0.9055
+          ],
+          "exact95": [
+            0.0126,
+            0.9874
+          ]
+        }
+      },
+      "corrected_population_reported": {
+        "confirmed_in_census": 1,
+        "projected_misses_point": 0.0,
+        "projected_misses_upper95": 25.1,
+        "note": "census positives are checked exhaustively; misses are projected from the random part"
+      }
+    },
+    "F07": {
+      "human_human": {
+        "n": 112,
+        "po": 0.5714,
+        "kappa": 0.0505,
+        "ac1": 0.4561
+      },
+      "human_disagreements": 48,
+      "unresolved_disagreements": 48,
+      "consensus_vs_model_all": {
+        "n": 64,
+        "po": 0.5625,
+        "kappa": 0.1479,
+        "ac1": 0.4346
+      },
+      "consensus_vs_model_random": {
+        "n": 34,
+        "po": 0.5,
+        "kappa": 0.1475,
+        "ac1": 0.3248
+      },
+      "random_part": {
+        "n": 34,
+        "human_reported": {
+          "x": 29,
+          "n": 34,
+          "p": 0.8529,
+          "wilson95": [
+            0.6987,
+            0.9355
+          ],
+          "exact95": [
+            0.6894,
+            0.9505
+          ]
+        },
+        "model_reported": {
+          "x": 15,
+          "n": 34,
+          "p": 0.4412,
+          "wilson95": [
+            0.2888,
+            0.6055
+          ],
+          "exact95": [
+            0.2719,
+            0.6211
+          ]
+        },
+        "model_not_reported_but_human_reported": {
+          "x": 6,
+          "n": 8,
+          "p": 0.75,
+          "wilson95": [
+            0.4093,
+            0.9285
+          ],
+          "exact95": [
+            0.3491,
+            0.9681
+          ]
+        }
+      }
+    },
+    "F08": {
+      "human_human": {
+        "n": 112,
+        "po": 0.6875,
+        "kappa": 0.1881,
+        "ac1": 0.6176
+      },
+      "human_disagreements": 35,
+      "unresolved_disagreements": 35,
+      "consensus_vs_model_all": {
+        "n": 77,
+        "po": 0.8182,
+        "kappa": 0.4613,
+        "ac1": 0.7831
+      },
+      "consensus_vs_model_random": {
+        "n": 44,
+        "po": 0.8409,
+        "kappa": 0.3778,
+        "ac1": 0.8187
+      },
+      "random_part": {
+        "n": 44,
+        "human_reported": {
+          "x": 3,
+          "n": 44,
+          "p": 0.0682,
+          "wilson95": [
+            0.0235,
+            0.1823
+          ],
+          "exact95": [
+            0.0143,
+            0.1866
+          ]
+        },
+        "model_reported": {
+          "x": 2,
+          "n": 44,
+          "p": 0.0455,
+          "wilson95": [
+            0.0126,
+            0.1513
+          ],
+          "exact95": [
+            0.0056,
+            0.1547
+          ]
+        },
+        "model_not_reported_but_human_reported": {
+          "x": 0,
+          "n": 35,
+          "p": 0.0,
+          "wilson95": [
+            0.0,
+            0.0989
+          ],
+          "exact95": [
+            0.0,
+            0.1
+          ]
+        }
+      }
+    },
+    "F12": {
+      "human_human": {
+        "n": 112,
+        "po": 0.8214,
+        "kappa": 0.6112,
+        "ac1": 0.769
+      },
+      "human_disagreements": 20,
+      "unresolved_disagreements": 20,
+      "consensus_vs_model_all": {
+        "n": 92,
+        "po": 0.9348,
+        "kappa": 0.824,
+        "ac1": 0.92
+      },
+      "consensus_vs_model_random": {
+        "n": 58,
+        "po": 1.0,
+        "kappa": 1.0,
+        "ac1": 1.0
+      },
+      "random_part": {
+        "n": 58,
+        "human_reported": {
+          "x": 2,
+          "n": 58,
+          "p": 0.0345,
+          "wilson95": [
+            0.0095,
+            0.1173
+          ],
+          "exact95": [
+            0.0042,
+            0.1191
+          ]
+        },
+        "model_reported": {
+          "x": 2,
+          "n": 58,
+          "p": 0.0345,
+          "wilson95": [
+            0.0095,
+            0.1173
+          ],
+          "exact95": [
+            0.0042,
+            0.1191
+          ]
+        },
+        "model_not_reported_but_human_reported": {
+          "x": 0,
+          "n": 53,
+          "p": 0.0,
+          "wilson95": [
+            0.0,
+            0.0676
+          ],
+          "exact95": [
+            0.0,
+            0.0672
+          ]
+        }
+      },
+      "census_part": {
+        "model_positive_checked": 20,
+        "human_same_label": {
+          "x": 17,
+          "n": 20,
+          "p": 0.85,
+          "wilson95": [
+            0.6396,
+            0.9476
+          ],
+          "exact95": [
+            0.6211,
+            0.9679
+          ]
+        },
+        "human_reported": {
+          "x": 12,
+          "n": 20,
+          "p": 0.6,
+          "wilson95": [
+            0.3866,
+            0.7812
+          ],
+          "exact95": [
+            0.3605,
+            0.8088
+          ]
+        }
+      },
+      "corrected_population_reported": {
+        "confirmed_in_census": 12,
+        "projected_misses_point": 0.0,
+        "projected_misses_upper95": 24.9,
+        "note": "census positives are checked exhaustively; misses are projected from the random part"
+      }
+    },
+    "F13": {
+      "human_human": {
+        "n": 112,
+        "po": 0.7679,
+        "kappa": 0.529,
+        "ac1": 0.6921
+      },
+      "human_disagreements": 26,
+      "unresolved_disagreements": 26,
+      "consensus_vs_model_all": {
+        "n": 86,
+        "po": 0.907,
+        "kappa": 0.7929,
+        "ac1": 0.8802
+      },
+      "consensus_vs_model_random": {
+        "n": 58,
+        "po": 0.9828,
+        "kappa": 0.9017,
+        "ac1": 0.9811
+      },
+      "random_part": {
+        "n": 58,
+        "human_reported": {
+          "x": 4,
+          "n": 58,
+          "p": 0.069,
+          "wilson95": [
+            0.0271,
+            0.1643
+          ],
+          "exact95": [
+            0.0191,
+            0.1673
+          ]
+        },
+        "model_reported": {
+          "x": 4,
+          "n": 58,
+          "p": 0.069,
+          "wilson95": [
+            0.0271,
+            0.1643
+          ],
+          "exact95": [
+            0.0191,
+            0.1673
+          ]
+        },
+        "model_not_reported_but_human_reported": {
+          "x": 0,
+          "n": 52,
+          "p": 0.0,
+          "wilson95": [
+            0.0,
+            0.0688
+          ],
+          "exact95": [
+            0.0,
+            0.0685
+          ]
+        }
+      },
+      "census_part": {
+        "model_positive_checked": 28,
+        "human_same_label": {
+          "x": 20,
+          "n": 28,
+          "p": 0.7143,
+          "wilson95": [
+            0.5294,
+            0.8475
+          ],
+          "exact95": [
+            0.5133,
+            0.8678
+          ]
+        },
+        "human_reported": {
+          "x": 13,
+          "n": 28,
+          "p": 0.4643,
+          "wilson95": [
+            0.2953,
+            0.6419
+          ],
+          "exact95": [
+            0.2751,
+            0.6613
+          ]
+        }
+      },
+      "corrected_population_reported": {
+        "confirmed_in_census": 13,
+        "projected_misses_point": 0.0,
+        "projected_misses_upper95": 23.8,
+        "note": "census positives are checked exhaustively; misses are projected from the random part"
+      }
+    },
+    "F14": {
+      "human_human": {
+        "n": 112,
+        "po": 0.4286,
+        "kappa": 0.0566,
+        "ac1": 0.2478
+      },
+      "human_disagreements": 64,
+      "unresolved_disagreements": 64,
+      "consensus_vs_model_all": {
+        "n": 48,
+        "po": 0.4792,
+        "kappa": 0.2472,
+        "ac1": 0.257
+      },
+      "consensus_vs_model_random": {
+        "n": 29,
+        "po": 0.4483,
+        "kappa": 0.1773,
+        "ac1": 0.2359
+      },
+      "random_part": {
+        "n": 29,
+        "human_reported": {
+          "x": 4,
+          "n": 29,
+          "p": 0.1379,
+          "wilson95": [
+            0.055,
+            0.3056
+          ],
+          "exact95": [
+            0.0389,
+            0.3166
+          ]
+        },
+        "model_reported": {
+          "x": 13,
+          "n": 29,
+          "p": 0.4483,
+          "wilson95": [
+            0.2841,
+            0.6245
+          ],
+          "exact95": [
+            0.2645,
+            0.6431
+          ]
+        },
+        "model_not_reported_but_human_reported": {
+          "x": 0,
+          "n": 9,
+          "p": 0.0,
+          "wilson95": [
+            0.0,
+            0.2991
+          ],
+          "exact95": [
+            0.0,
+            0.3363
+          ]
+        }
+      }
+    }
+  },
+  "incomplete": [],
+  "page_version": "37454fea",
+  "screening_basis": {
+    "S032": {
+      "coder1": "title_only",
+      "coder2": "title_only"
+    }
+  },
+  "frozen_key_notes": [
+    {
+      "item_id": "V070",
+      "key": "045_PMC9783860|NEU-DET",
+      "field": "F08",
+      "frozen_key_label": {
+        "status": "reported",
+        "value": "same_set"
+      },
+      "harmonized_t021_label": {
+        "status": "ambiguous",
+        "value": "ambiguous"
+      },
+      "impact_on_consensus_metrics": "none (coder1=not_reported_in_paper, coder2=ambiguous; no human consensus)"
+    }
+  ],
+  "values": {
+    "F08": {
+      "human_human": {
+        "n": 8,
+        "po": 0.75,
+        "kappa": 0.5,
+        "ac1": 0.6735
+      },
+      "consensus_vs_model": {
+        "n": 6,
+        "po": 1.0,
+        "kappa": 1.0,
+        "ac1": 1.0
+      },
+      "consensus_counts": {
+        "separate": 4,
+        "same_set": 2
+      },
+      "model_counts_same_items": {
+        "separate": 4,
+        "same_set": 2
+      }
+    },
+    "F14": {
+      "human_human": {
+        "n": 13,
+        "po": 0.9231,
+        "kappa": 0.0,
+        "ac1": 0.9211
+      },
+      "consensus_vs_model": {
+        "n": 12,
+        "po": 0.8333,
+        "kappa": 0.0,
+        "ac1": 0.8244
+      },
+      "consensus_counts": {
+        "rerun": 12
+      },
+      "model_counts_same_items": {
+        "rerun": 10,
+        "mixed": 2
+      }
+    }
+  },
+  "delta_extraction": {
+    "verdicts": {
+      "coder1": {
+        "correct": 100,
+        "no_baseline": 4,
+        "unsure": 3,
+        "wrong_baseline": 5
+      },
+      "coder2": {
+        "correct": 89,
+        "no_baseline": 19,
+        "wrong_number": 4
+      }
+    },
+    "both_coders_say_correct": {
+      "x": 82,
+      "n": 112,
+      "p": 0.7321,
+      "wilson95": [
+        0.6434,
+        0.8055
+      ],
+      "exact95": [
+        0.6402,
+        0.8114
+      ]
+    },
+    "either_coder_flags_error": {
+      "x": 9,
+      "n": 112,
+      "p": 0.0804,
+      "wilson95": [
+        0.0429,
+        0.1457
+      ],
+      "exact95": [
+        0.0374,
+        0.1471
+      ]
+    }
+  },
+  "screening": {
+    "population_excluded": 970,
+    "human_human_binary": {
+      "n": 60,
+      "po": 0.9333,
+      "kappa": 0.8137,
+      "ac1": 0.8962
+    },
+    "excluded_sample_both_humans_would_send_to_full_text": {
+      "x": 2,
+      "n": 50,
+      "p": 0.04,
+      "wilson95": [
+        0.011,
+        0.1346
+      ],
+      "exact95": [
+        0.0049,
+        0.1371
+      ]
+    },
+    "excluded_sample_flagged_by_either_human": [
+      {
+        "id": "S004",
+        "key": "doi:10.3390/s26123912",
+        "coder1": "exclude_E3",
+        "coder2": "unclear_ft",
+        "model_code": "E3"
+      },
+      {
+        "id": "S005",
+        "key": "EXP_SCR|10.1109/cscloud-edgecom54986.2022.00012|2358",
+        "coder1": "exclude_E2",
+        "coder2": "unclear_ft",
+        "model_code": "E2"
+      },
+      {
+        "id": "S006",
+        "key": "doi:10.3390/s25113500",
+        "coder1": "unclear_ft",
+        "coder2": "unclear_ft",
+        "model_code": "E3"
+      },
+      {
+        "id": "S027",
+        "key": "doi:10.3390/s25226978",
+        "coder1": "unclear_ft",
+        "coder2": "unclear_ft",
+        "model_code": "E3"
+      },
+      {
+        "id": "S041",
+        "key": "doi:10.3390/ma18122834",
+        "coder1": "unclear_ft",
+        "coder2": "exclude_E3",
+        "model_code": "E3"
+      },
+      {
+        "id": "S052",
+        "key": "doi:10.1371/journal.pone.0313348",
+        "coder1": "unclear_ft",
+        "coder2": "exclude_E3",
+        "model_code": "E3"
+      }
+    ],
+    "controls_both_humans_would_send_to_full_text": {
+      "x": 10,
+      "n": 10,
+      "p": 1.0,
+      "wilson95": [
+        0.7225,
+        1.0
+      ],
+      "exact95": [
+        0.6915,
+        1.0
+      ]
+    },
+    "note": "flagged records must be opened in full text before any is counted as a false exclusion"
+  },
+  "by_corpus": {
+    "Expanded": {
+      "n_items": 59,
+      "n_random": 30,
+      "n_census": 31,
+      "fields": {
+        "F03": {
+          "human_human": {
+            "n": 59,
+            "po": 0.9492,
+            "kappa": 0.0,
+            "ac1": 0.9479
+          },
+          "human_disagreements": 3,
+          "unresolved_disagreements": 3,
+          "consensus_vs_model_all": {
+            "n": 56,
+            "po": 1.0,
+            "kappa": null,
+            "ac1": 1.0
+          },
+          "consensus_vs_model_random": {
+            "n": 30,
+            "po": 1.0,
+            "kappa": null,
+            "ac1": 1.0
+          },
+          "random_part": {
+            "n": 30,
+            "human_reported": {
+              "x": 0,
+              "n": 30,
+              "p": 0.0,
+              "wilson95": [
+                0.0,
+                0.1135
+              ],
+              "exact95": [
+                0.0,
+                0.1157
+              ]
+            },
+            "model_reported": {
+              "x": 0,
+              "n": 30,
+              "p": 0.0,
+              "wilson95": [
+                0.0,
+                0.1135
+              ],
+              "exact95": [
+                0.0,
+                0.1157
+              ]
+            },
+            "model_not_reported_but_human_reported": {
+              "x": 0,
+              "n": 30,
+              "p": 0.0,
+              "wilson95": [
+                0.0,
+                0.1135
+              ],
+              "exact95": [
+                0.0,
+                0.1157
+              ]
+            }
+          },
+          "census_part": {
+            "model_positive_checked": 0,
+            "human_same_label": {
+              "x": 0,
+              "n": 0,
+              "p": null,
+              "wilson95": null,
+              "exact95": null
+            },
+            "human_reported": {
+              "x": 0,
+              "n": 0,
+              "p": null,
+              "wilson95": null,
+              "exact95": null
+            }
+          },
+          "corrected_population_reported": {
+            "confirmed_in_census": 0,
+            "projected_misses_point": 0.0,
+            "projected_misses_upper95": 25.1,
+            "note": "census positives are checked exhaustively; misses are projected from the random part"
+          }
+        },
+        "F04": {
+          "human_human": {
+            "n": 59,
+            "po": 0.8814,
+            "kappa": 0.0,
+            "ac1": 0.8743
+          },
+          "human_disagreements": 7,
+          "unresolved_disagreements": 7,
+          "consensus_vs_model_all": {
+            "n": 52,
+            "po": 1.0,
+            "kappa": null,
+            "ac1": 1.0
+          },
+          "consensus_vs_model_random": {
+            "n": 28,
+            "po": 1.0,
+            "kappa": null,
+            "ac1": 1.0
+          },
+          "random_part": {
+            "n": 28,
+            "human_reported": {
+              "x": 0,
+              "n": 28,
+              "p": 0.0,
+              "wilson95": [
+                0.0,
+                0.1206
+              ],
+              "exact95": [
+                0.0,
+                0.1234
+              ]
+            },
+            "model_reported": {
+              "x": 0,
+              "n": 28,
+              "p": 0.0,
+              "wilson95": [
+                0.0,
+                0.1206
+              ],
+              "exact95": [
+                0.0,
+                0.1234
+              ]
+            },
+            "model_not_reported_but_human_reported": {
+              "x": 0,
+              "n": 28,
+              "p": 0.0,
+              "wilson95": [
+                0.0,
+                0.1206
+              ],
+              "exact95": [
+                0.0,
+                0.1234
+              ]
+            }
+          },
+          "census_part": {
+            "model_positive_checked": 0,
+            "human_same_label": {
+              "x": 0,
+              "n": 0,
+              "p": null,
+              "wilson95": null,
+              "exact95": null
+            },
+            "human_reported": {
+              "x": 0,
+              "n": 0,
+              "p": null,
+              "wilson95": null,
+              "exact95": null
+            }
+          },
+          "corrected_population_reported": {
+            "confirmed_in_census": 0,
+            "projected_misses_point": 0.0,
+            "projected_misses_upper95": 26.9,
+            "note": "census positives are checked exhaustively; misses are projected from the random part"
+          }
+        },
+        "F07": {
+          "human_human": {
+            "n": 59,
+            "po": 0.5593,
+            "kappa": 0.1133,
+            "ac1": 0.4333
+          },
+          "human_disagreements": 26,
+          "unresolved_disagreements": 26,
+          "consensus_vs_model_all": {
+            "n": 33,
+            "po": 0.697,
+            "kappa": 0.2551,
+            "ac1": 0.6268
+          },
+          "consensus_vs_model_random": {
+            "n": 16,
+            "po": 0.6875,
+            "kappa": 0.2727,
+            "ac1": 0.6078
+          },
+          "random_part": {
+            "n": 16,
+            "human_reported": {
+              "x": 13,
+              "n": 16,
+              "p": 0.8125,
+              "wilson95": [
+                0.5699,
+                0.9341
+              ],
+              "exact95": [
+                0.5435,
+                0.9595
+              ]
+            },
+            "model_reported": {
+              "x": 11,
+              "n": 16,
+              "p": 0.6875,
+              "wilson95": [
+                0.444,
+                0.8584
+              ],
+              "exact95": [
+                0.4134,
+                0.8898
+              ]
+            },
+            "model_not_reported_but_human_reported": {
+              "x": 0,
+              "n": 1,
+              "p": 0.0,
+              "wilson95": [
+                0.0,
+                0.7935
+              ],
+              "exact95": [
+                0.0,
+                0.975
+              ]
+            }
+          }
+        },
+        "F08": {
+          "human_human": {
+            "n": 59,
+            "po": 0.7797,
+            "kappa": 0.2878,
+            "ac1": 0.7407
+          },
+          "human_disagreements": 13,
+          "unresolved_disagreements": 13,
+          "consensus_vs_model_all": {
+            "n": 46,
+            "po": 0.7826,
+            "kappa": 0.3915,
+            "ac1": 0.7391
+          },
+          "consensus_vs_model_random": {
+            "n": 26,
+            "po": 0.7692,
+            "kappa": 0.0,
+            "ac1": 0.743
+          },
+          "random_part": {
+            "n": 26,
+            "human_reported": {
+              "x": 0,
+              "n": 26,
+              "p": 0.0,
+              "wilson95": [
+                0.0,
+                0.1287
+              ],
+              "exact95": [
+                0.0,
+                0.1323
+              ]
+            },
+            "model_reported": {
+              "x": 0,
+              "n": 26,
+              "p": 0.0,
+              "wilson95": [
+                0.0,
+                0.1287
+              ],
+              "exact95": [
+                0.0,
+                0.1323
+              ]
+            },
+            "model_not_reported_but_human_reported": {
+              "x": 0,
+              "n": 20,
+              "p": 0.0,
+              "wilson95": [
+                0.0,
+                0.1611
+              ],
+              "exact95": [
+                0.0,
+                0.1684
+              ]
+            }
+          }
+        },
+        "F12": {
+          "human_human": {
+            "n": 59,
+            "po": 0.8305,
+            "kappa": 0.6584,
+            "ac1": 0.7758
+          },
+          "human_disagreements": 10,
+          "unresolved_disagreements": 10,
+          "consensus_vs_model_all": {
+            "n": 49,
+            "po": 0.9184,
+            "kappa": 0.7924,
+            "ac1": 0.8984
+          },
+          "consensus_vs_model_random": {
+            "n": 29,
+            "po": 1.0,
+            "kappa": 1.0,
+            "ac1": 1.0
+          },
+          "random_part": {
+            "n": 29,
+            "human_reported": {
+              "x": 1,
+              "n": 29,
+              "p": 0.0345,
+              "wilson95": [
+                0.0061,
+                0.1718
+              ],
+              "exact95": [
+                0.0009,
+                0.1776
+              ]
+            },
+            "model_reported": {
+              "x": 1,
+              "n": 29,
+              "p": 0.0345,
+              "wilson95": [
+                0.0061,
+                0.1718
+              ],
+              "exact95": [
+                0.0009,
+                0.1776
+              ]
+            },
+            "model_not_reported_but_human_reported": {
+              "x": 0,
+              "n": 28,
+              "p": 0.0,
+              "wilson95": [
+                0.0,
+                0.1206
+              ],
+              "exact95": [
+                0.0,
+                0.1234
+              ]
+            }
+          },
+          "census_part": {
+            "model_positive_checked": 11,
+            "human_same_label": {
+              "x": 10,
+              "n": 11,
+              "p": 0.9091,
+              "wilson95": [
+                0.6226,
+                0.9838
+              ],
+              "exact95": [
+                0.5872,
+                0.9977
+              ]
+            },
+            "human_reported": {
+              "x": 9,
+              "n": 11,
+              "p": 0.8182,
+              "wilson95": [
+                0.523,
+                0.9486
+              ],
+              "exact95": [
+                0.4822,
+                0.9772
+              ]
+            }
+          },
+          "corrected_population_reported": {
+            "confirmed_in_census": 9,
+            "projected_misses_point": 0.0,
+            "projected_misses_upper95": 25.2,
+            "note": "census positives are checked exhaustively; misses are projected from the random part"
+          }
+        },
+        "F13": {
+          "human_human": {
+            "n": 59,
+            "po": 0.7966,
+            "kappa": 0.5977,
+            "ac1": 0.7279
+          },
+          "human_disagreements": 12,
+          "unresolved_disagreements": 12,
+          "consensus_vs_model_all": {
+            "n": 47,
+            "po": 0.8936,
+            "kappa": 0.782,
+            "ac1": 0.8595
+          },
+          "consensus_vs_model_random": {
+            "n": 29,
+            "po": 0.9655,
+            "kappa": 0.0,
+            "ac1": 0.9649
+          },
+          "random_part": {
+            "n": 29,
+            "human_reported": {
+              "x": 0,
+              "n": 29,
+              "p": 0.0,
+              "wilson95": [
+                0.0,
+                0.117
+              ],
+              "exact95": [
+                0.0,
+                0.1194
+              ]
+            },
+            "model_reported": {
+              "x": 0,
+              "n": 29,
+              "p": 0.0,
+              "wilson95": [
+                0.0,
+                0.117
+              ],
+              "exact95": [
+                0.0,
+                0.1194
+              ]
+            },
+            "model_not_reported_but_human_reported": {
+              "x": 0,
+              "n": 28,
+              "p": 0.0,
+              "wilson95": [
+                0.0,
+                0.1206
+              ],
+              "exact95": [
+                0.0,
+                0.1234
+              ]
+            }
+          },
+          "census_part": {
+            "model_positive_checked": 17,
+            "human_same_label": {
+              "x": 12,
+              "n": 17,
+              "p": 0.7059,
+              "wilson95": [
+                0.4687,
+                0.8672
+              ],
+              "exact95": [
+                0.4404,
+                0.8969
+              ]
+            },
+            "human_reported": {
+              "x": 6,
+              "n": 17,
+              "p": 0.3529,
+              "wilson95": [
+                0.1731,
+                0.587
+              ],
+              "exact95": [
+                0.1421,
+                0.6167
+              ]
+            }
+          },
+          "corrected_population_reported": {
+            "confirmed_in_census": 6,
+            "projected_misses_point": 0.0,
+            "projected_misses_upper95": 23.4,
+            "note": "census positives are checked exhaustively; misses are projected from the random part"
+          }
+        },
+        "F14": {
+          "human_human": {
+            "n": 59,
+            "po": 0.3729,
+            "kappa": 0.0319,
+            "ac1": 0.1792
+          },
+          "human_disagreements": 37,
+          "unresolved_disagreements": 37,
+          "consensus_vs_model_all": {
+            "n": 22,
+            "po": 0.2273,
+            "kappa": 0.0966,
+            "ac1": -0.1291
+          },
+          "consensus_vs_model_random": {
+            "n": 13,
+            "po": 0.0769,
+            "kappa": 0.0,
+            "ac1": -0.3192
+          },
+          "random_part": {
+            "n": 13,
+            "human_reported": {
+              "x": 0,
+              "n": 13,
+              "p": 0.0,
+              "wilson95": [
+                0.0,
+                0.2281
+              ],
+              "exact95": [
+                0.0,
+                0.2471
+              ]
+            },
+            "model_reported": {
+              "x": 7,
+              "n": 13,
+              "p": 0.5385,
+              "wilson95": [
+                0.2914,
+                0.7679
+              ],
+              "exact95": [
+                0.2513,
+                0.8078
+              ]
+            },
+            "model_not_reported_but_human_reported": {
+              "x": 0,
+              "n": 1,
+              "p": 0.0,
+              "wilson95": [
+                0.0,
+                0.7935
+              ],
+              "exact95": [
+                0.0,
+                0.975
+              ]
+            }
+          }
+        }
+      },
+      "values": {
+        "F08": {
+          "human_human": {
+            "n": 4,
+            "po": 1.0,
+            "kappa": 1.0,
+            "ac1": 1.0
+          },
+          "consensus_vs_model": {
+            "n": 4,
+            "po": 1.0,
+            "kappa": 1.0,
+            "ac1": 1.0
+          },
+          "consensus_counts": {
+            "same_set": 2,
+            "separate": 2
+          },
+          "model_counts_same_items": {
+            "same_set": 2,
+            "separate": 2
+          }
+        },
+        "F14": {
+          "human_human": {
+            "n": 4,
+            "po": 1.0,
+            "kappa": null,
+            "ac1": 1.0
+          },
+          "consensus_vs_model": {
+            "n": 4,
+            "po": 0.75,
+            "kappa": 0.0,
+            "ac1": 0.7303
+          },
+          "consensus_counts": {
+            "rerun": 4
+          },
+          "model_counts_same_items": {
+            "rerun": 3,
+            "mixed": 1
+          }
+        }
+      },
+      "delta_extraction": {
+        "verdicts": {
+          "coder1": {
+            "correct": 53,
+            "no_baseline": 4,
+            "unsure": 2
+          },
+          "coder2": {
+            "correct": 43,
+            "no_baseline": 12,
+            "wrong_number": 4
+          }
+        },
+        "both_coders_say_correct": {
+          "x": 41,
+          "n": 59,
+          "p": 0.6949,
+          "wilson95": [
+            0.5685,
+            0.7975
+          ],
+          "exact95": [
+            0.5613,
+            0.8081
+          ]
+        },
+        "either_coder_flags_error": {
+          "x": 4,
+          "n": 59,
+          "p": 0.0678,
+          "wilson95": [
+            0.0267,
+            0.1618
+          ],
+          "exact95": [
+            0.0188,
+            0.1646
+          ]
+        }
+      },
+      "screening": {
+        "human_human_binary": {
+          "n": 30,
+          "po": 0.9667,
+          "kappa": 0.8889,
+          "ac1": 0.9524
+        },
+        "excluded_sample_both_humans_would_send_to_full_text": {
+          "x": 0,
+          "n": 25,
+          "p": 0.0,
+          "wilson95": [
+            0.0,
+            0.1332
+          ],
+          "exact95": [
+            0.0,
+            0.1372
+          ]
+        },
+        "excluded_sample_flagged_by_either_human": [
+          {
+            "id": "S005",
+            "key": "EXP_SCR|10.1109/cscloud-edgecom54986.2022.00012|2358",
+            "coder1": "exclude_E2",
+            "coder2": "unclear_ft",
+            "model_code": "E2"
+          }
+        ],
+        "controls_both_humans_would_send_to_full_text": {
+          "x": 5,
+          "n": 5,
+          "p": 1.0,
+          "wilson95": [
+            0.5655,
+            1.0
+          ],
+          "exact95": [
+            0.4782,
+            1.0
+          ]
+        }
+      },
+      "population": {
+        "evaluations": 218,
+        "papers": 167
+      }
+    },
+    "PMC": {
+      "n_items": 53,
+      "n_random": 30,
+      "n_census": 31,
+      "fields": {
+        "F03": {
+          "human_human": {
+            "n": 53,
+            "po": 0.8113,
+            "kappa": 0.0,
+            "ac1": 0.7937
+          },
+          "human_disagreements": 10,
+          "unresolved_disagreements": 10,
+          "consensus_vs_model_all": {
+            "n": 43,
+            "po": 1.0,
+            "kappa": null,
+            "ac1": 1.0
+          },
+          "consensus_vs_model_random": {
+            "n": 25,
+            "po": 1.0,
+            "kappa": null,
+            "ac1": 1.0
+          },
+          "random_part": {
+            "n": 25,
+            "human_reported": {
+              "x": 0,
+              "n": 25,
+              "p": 0.0,
+              "wilson95": [
+                0.0,
+                0.1332
+              ],
+              "exact95": [
+                0.0,
+                0.1372
+              ]
+            },
+            "model_reported": {
+              "x": 0,
+              "n": 25,
+              "p": 0.0,
+              "wilson95": [
+                0.0,
+                0.1332
+              ],
+              "exact95": [
+                0.0,
+                0.1372
+              ]
+            },
+            "model_not_reported_but_human_reported": {
+              "x": 0,
+              "n": 25,
+              "p": 0.0,
+              "wilson95": [
+                0.0,
+                0.1332
+              ],
+              "exact95": [
+                0.0,
+                0.1372
+              ]
+            }
+          },
+          "census_part": {
+            "model_positive_checked": 0,
+            "human_same_label": {
+              "x": 0,
+              "n": 0,
+              "p": null,
+              "wilson95": null,
+              "exact95": null
+            },
+            "human_reported": {
+              "x": 0,
+              "n": 0,
+              "p": null,
+              "wilson95": null,
+              "exact95": null
+            }
+          },
+          "corrected_population_reported": {
+            "confirmed_in_census": 0,
+            "projected_misses_point": 0.0,
+            "projected_misses_upper95": 24.7,
+            "note": "census positives are checked exhaustively; misses are projected from the random part"
+          }
+        },
+        "F04": {
+          "human_human": {
+            "n": 53,
+            "po": 0.8868,
+            "kappa": 0.2319,
+            "ac1": 0.8781
+          },
+          "human_disagreements": 6,
+          "unresolved_disagreements": 6,
+          "consensus_vs_model_all": {
+            "n": 47,
+            "po": 0.9787,
+            "kappa": 0.6594,
+            "ac1": 0.978
+          },
+          "consensus_vs_model_random": {
+            "n": 28,
+            "po": 1.0,
+            "kappa": null,
+            "ac1": 1.0
+          },
+          "random_part": {
+            "n": 28,
+            "human_reported": {
+              "x": 0,
+              "n": 28,
+              "p": 0.0,
+              "wilson95": [
+                0.0,
+                0.1206
+              ],
+              "exact95": [
+                0.0,
+                0.1234
+              ]
+            },
+            "model_reported": {
+              "x": 0,
+              "n": 28,
+              "p": 0.0,
+              "wilson95": [
+                0.0,
+                0.1206
+              ],
+              "exact95": [
+                0.0,
+                0.1234
+              ]
+            },
+            "model_not_reported_but_human_reported": {
+              "x": 0,
+              "n": 28,
+              "p": 0.0,
+              "wilson95": [
+                0.0,
+                0.1206
+              ],
+              "exact95": [
+                0.0,
+                0.1234
+              ]
+            }
+          },
+          "census_part": {
+            "model_positive_checked": 2,
+            "human_same_label": {
+              "x": 1,
+              "n": 2,
+              "p": 0.5,
+              "wilson95": [
+                0.0945,
+                0.9055
+              ],
+              "exact95": [
+                0.0126,
+                0.9874
+              ]
+            },
+            "human_reported": {
+              "x": 1,
+              "n": 2,
+              "p": 0.5,
+              "wilson95": [
+                0.0945,
+                0.9055
+              ],
+              "exact95": [
+                0.0126,
+                0.9874
+              ]
+            }
+          },
+          "corrected_population_reported": {
+            "confirmed_in_census": 1,
+            "projected_misses_point": 0.0,
+            "projected_misses_upper95": 21.7,
+            "note": "census positives are checked exhaustively; misses are projected from the random part"
+          }
+        },
+        "F07": {
+          "human_human": {
+            "n": 53,
+            "po": 0.5849,
+            "kappa": -0.0175,
+            "ac1": 0.4815
+          },
+          "human_disagreements": 22,
+          "unresolved_disagreements": 22,
+          "consensus_vs_model_all": {
+            "n": 31,
+            "po": 0.4194,
+            "kappa": 0.1029,
+            "ac1": 0.2149
+          },
+          "consensus_vs_model_random": {
+            "n": 18,
+            "po": 0.3333,
+            "kappa": 0.122,
+            "ac1": 0.0526
+          },
+          "random_part": {
+            "n": 18,
+            "human_reported": {
+              "x": 16,
+              "n": 18,
+              "p": 0.8889,
+              "wilson95": [
+                0.672,
+                0.969
+              ],
+              "exact95": [
+                0.6529,
+                0.9862
+              ]
+            },
+            "model_reported": {
+              "x": 4,
+              "n": 18,
+              "p": 0.2222,
+              "wilson95": [
+                0.09,
+                0.4521
+              ],
+              "exact95": [
+                0.0641,
+                0.4764
+              ]
+            },
+            "model_not_reported_but_human_reported": {
+              "x": 6,
+              "n": 7,
+              "p": 0.8571,
+              "wilson95": [
+                0.4869,
+                0.9743
+              ],
+              "exact95": [
+                0.4213,
+                0.9964
+              ]
+            }
+          }
+        },
+        "F08": {
+          "human_human": {
+            "n": 53,
+            "po": 0.5849,
+            "kappa": 0.1051,
+            "ac1": 0.4719
+          },
+          "human_disagreements": 22,
+          "unresolved_disagreements": 22,
+          "consensus_vs_model_all": {
+            "n": 31,
+            "po": 0.871,
+            "kappa": 0.5825,
+            "ac1": 0.8478
+          },
+          "consensus_vs_model_random": {
+            "n": 18,
+            "po": 0.9444,
+            "kappa": 0.8065,
+            "ac1": 0.9352
+          },
+          "random_part": {
+            "n": 18,
+            "human_reported": {
+              "x": 3,
+              "n": 18,
+              "p": 0.1667,
+              "wilson95": [
+                0.0584,
+                0.3922
+              ],
+              "exact95": [
+                0.0358,
+                0.4142
+              ]
+            },
+            "model_reported": {
+              "x": 2,
+              "n": 18,
+              "p": 0.1111,
+              "wilson95": [
+                0.031,
+                0.328
+              ],
+              "exact95": [
+                0.0138,
+                0.3471
+              ]
+            },
+            "model_not_reported_but_human_reported": {
+              "x": 0,
+              "n": 15,
+              "p": 0.0,
+              "wilson95": [
+                0.0,
+                0.2039
+              ],
+              "exact95": [
+                0.0,
+                0.218
+              ]
+            }
+          }
+        },
+        "F12": {
+          "human_human": {
+            "n": 53,
+            "po": 0.8113,
+            "kappa": 0.5447,
+            "ac1": 0.7625
+          },
+          "human_disagreements": 10,
+          "unresolved_disagreements": 10,
+          "consensus_vs_model_all": {
+            "n": 43,
+            "po": 0.9535,
+            "kappa": 0.8613,
+            "ac1": 0.9441
+          },
+          "consensus_vs_model_random": {
+            "n": 29,
+            "po": 1.0,
+            "kappa": 1.0,
+            "ac1": 1.0
+          },
+          "random_part": {
+            "n": 29,
+            "human_reported": {
+              "x": 1,
+              "n": 29,
+              "p": 0.0345,
+              "wilson95": [
+                0.0061,
+                0.1718
+              ],
+              "exact95": [
+                0.0009,
+                0.1776
+              ]
+            },
+            "model_reported": {
+              "x": 1,
+              "n": 29,
+              "p": 0.0345,
+              "wilson95": [
+                0.0061,
+                0.1718
+              ],
+              "exact95": [
+                0.0009,
+                0.1776
+              ]
+            },
+            "model_not_reported_but_human_reported": {
+              "x": 0,
+              "n": 25,
+              "p": 0.0,
+              "wilson95": [
+                0.0,
+                0.1332
+              ],
+              "exact95": [
+                0.0,
+                0.1372
+              ]
+            }
+          },
+          "census_part": {
+            "model_positive_checked": 9,
+            "human_same_label": {
+              "x": 7,
+              "n": 9,
+              "p": 0.7778,
+              "wilson95": [
+                0.4526,
+                0.9368
+              ],
+              "exact95": [
+                0.3999,
+                0.9719
+              ]
+            },
+            "human_reported": {
+              "x": 3,
+              "n": 9,
+              "p": 0.3333,
+              "wilson95": [
+                0.1206,
+                0.6458
+              ],
+              "exact95": [
+                0.0749,
+                0.7007
+              ]
+            }
+          },
+          "corrected_population_reported": {
+            "confirmed_in_census": 3,
+            "projected_misses_point": 0.0,
+            "projected_misses_upper95": 22.9,
+            "note": "census positives are checked exhaustively; misses are projected from the random part"
+          }
+        },
+        "F13": {
+          "human_human": {
+            "n": 53,
+            "po": 0.7358,
+            "kappa": 0.4479,
+            "ac1": 0.6543
+          },
+          "human_disagreements": 14,
+          "unresolved_disagreements": 14,
+          "consensus_vs_model_all": {
+            "n": 39,
+            "po": 0.9231,
+            "kappa": 0.803,
+            "ac1": 0.9045
+          },
+          "consensus_vs_model_random": {
+            "n": 29,
+            "po": 1.0,
+            "kappa": 1.0,
+            "ac1": 1.0
+          },
+          "random_part": {
+            "n": 29,
+            "human_reported": {
+              "x": 4,
+              "n": 29,
+              "p": 0.1379,
+              "wilson95": [
+                0.055,
+                0.3056
+              ],
+              "exact95": [
+                0.0389,
+                0.3166
+              ]
+            },
+            "model_reported": {
+              "x": 4,
+              "n": 29,
+              "p": 0.1379,
+              "wilson95": [
+                0.055,
+                0.3056
+              ],
+              "exact95": [
+                0.0389,
+                0.3166
+              ]
+            },
+            "model_not_reported_but_human_reported": {
+              "x": 0,
+              "n": 24,
+              "p": 0.0,
+              "wilson95": [
+                0.0,
+                0.138
+              ],
+              "exact95": [
+                0.0,
+                0.1425
+              ]
+            }
+          },
+          "census_part": {
+            "model_positive_checked": 11,
+            "human_same_label": {
+              "x": 8,
+              "n": 11,
+              "p": 0.7273,
+              "wilson95": [
+                0.4344,
+                0.9025
+              ],
+              "exact95": [
+                0.3903,
+                0.9398
+              ]
+            },
+            "human_reported": {
+              "x": 7,
+              "n": 11,
+              "p": 0.6364,
+              "wilson95": [
+                0.3538,
+                0.8483
+              ],
+              "exact95": [
+                0.3079,
+                0.8907
+              ]
+            }
+          },
+          "corrected_population_reported": {
+            "confirmed_in_census": 7,
+            "projected_misses_point": 0.0,
+            "projected_misses_upper95": 22.5,
+            "note": "census positives are checked exhaustively; misses are projected from the random part"
+          }
+        },
+        "F14": {
+          "human_human": {
+            "n": 53,
+            "po": 0.4906,
+            "kappa": 0.1017,
+            "ac1": 0.3259
+          },
+          "human_disagreements": 27,
+          "unresolved_disagreements": 27,
+          "consensus_vs_model_all": {
+            "n": 26,
+            "po": 0.6923,
+            "kappa": 0.4774,
+            "ac1": 0.5722
+          },
+          "consensus_vs_model_random": {
+            "n": 16,
+            "po": 0.75,
+            "kappa": 0.5294,
+            "ac1": 0.6649
+          },
+          "random_part": {
+            "n": 16,
+            "human_reported": {
+              "x": 4,
+              "n": 16,
+              "p": 0.25,
+              "wilson95": [
+                0.1018,
+                0.495
+              ],
+              "exact95": [
+                0.0727,
+                0.5238
+              ]
+            },
+            "model_reported": {
+              "x": 6,
+              "n": 16,
+              "p": 0.375,
+              "wilson95": [
+                0.1848,
+                0.6136
+              ],
+              "exact95": [
+                0.152,
+                0.6457
+              ]
+            },
+            "model_not_reported_but_human_reported": {
+              "x": 0,
+              "n": 8,
+              "p": 0.0,
+              "wilson95": [
+                0.0,
+                0.3244
+              ],
+              "exact95": [
+                0.0,
+                0.3694
+              ]
+            }
+          }
+        }
+      },
+      "values": {
+        "F08": {
+          "human_human": {
+            "n": 4,
+            "po": 0.5,
+            "kappa": 0.0,
+            "ac1": 0.3846
+          },
+          "consensus_vs_model": {
+            "n": 2,
+            "po": 1.0,
+            "kappa": null,
+            "ac1": 1.0
+          },
+          "consensus_counts": {
+            "separate": 2
+          },
+          "model_counts_same_items": {
+            "separate": 2
+          }
+        },
+        "F14": {
+          "human_human": {
+            "n": 9,
+            "po": 0.8889,
+            "kappa": 0.0,
+            "ac1": 0.8849
+          },
+          "consensus_vs_model": {
+            "n": 8,
+            "po": 0.875,
+            "kappa": 0.0,
+            "ac1": 0.8699
+          },
+          "consensus_counts": {
+            "rerun": 8
+          },
+          "model_counts_same_items": {
+            "rerun": 7,
+            "mixed": 1
+          }
+        }
+      },
+      "delta_extraction": {
+        "verdicts": {
+          "coder1": {
+            "correct": 47,
+            "unsure": 1,
+            "wrong_baseline": 5
+          },
+          "coder2": {
+            "correct": 46,
+            "no_baseline": 7
+          }
+        },
+        "both_coders_say_correct": {
+          "x": 41,
+          "n": 53,
+          "p": 0.7736,
+          "wilson95": [
+            0.6447,
+            0.8655
+          ],
+          "exact95": [
+            0.6379,
+            0.8772
+          ]
+        },
+        "either_coder_flags_error": {
+          "x": 5,
+          "n": 53,
+          "p": 0.0943,
+          "wilson95": [
+            0.041,
+            0.2025
+          ],
+          "exact95": [
+            0.0313,
+            0.2066
+          ]
+        }
+      },
+      "screening": {
+        "human_human_binary": {
+          "n": 30,
+          "po": 0.9,
+          "kappa": 0.7541,
+          "ac1": 0.8316
+        },
+        "excluded_sample_both_humans_would_send_to_full_text": {
+          "x": 2,
+          "n": 25,
+          "p": 0.08,
+          "wilson95": [
+            0.0222,
+            0.2497
+          ],
+          "exact95": [
+            0.0098,
+            0.2603
+          ]
+        },
+        "excluded_sample_flagged_by_either_human": [
+          {
+            "id": "S004",
+            "key": "doi:10.3390/s26123912",
+            "coder1": "exclude_E3",
+            "coder2": "unclear_ft",
+            "model_code": "E3"
+          },
+          {
+            "id": "S006",
+            "key": "doi:10.3390/s25113500",
+            "coder1": "unclear_ft",
+            "coder2": "unclear_ft",
+            "model_code": "E3"
+          },
+          {
+            "id": "S027",
+            "key": "doi:10.3390/s25226978",
+            "coder1": "unclear_ft",
+            "coder2": "unclear_ft",
+            "model_code": "E3"
+          },
+          {
+            "id": "S041",
+            "key": "doi:10.3390/ma18122834",
+            "coder1": "unclear_ft",
+            "coder2": "exclude_E3",
+            "model_code": "E3"
+          },
+          {
+            "id": "S052",
+            "key": "doi:10.1371/journal.pone.0313348",
+            "coder1": "unclear_ft",
+            "coder2": "exclude_E3",
+            "model_code": "E3"
+          }
+        ],
+        "controls_both_humans_would_send_to_full_text": {
+          "x": 5,
+          "n": 5,
+          "p": 1.0,
+          "wilson95": [
+            0.5655,
+            1.0
+          ],
+          "exact95": [
+            0.4782,
+            1.0
+          ]
+        }
+      },
+      "population": {
+        "evaluations": 181,
+        "papers": 130
+      }
+    }
+  }
+}

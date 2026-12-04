@@ -1,0 +1,61 @@
+{
+  "total_evaluations": 181,
+  "f04_counts": {
+    "not_reported_in_paper": 176,
+    "reported": 3,
+    "ambiguous": 2
+  },
+  "f04_percentages": {
+    "not_reported_in_paper": 97.24,
+    "reported": 1.66,
+    "ambiguous": 1.1
+  },
+  "positive_and_ambiguous_evidence": [
+    {
+      "file": "066_PMC13505926.json",
+      "pmcid": "PMC13505926",
+      "dataset": "NEU-DET",
+      "status": "reported",
+      "value": "Checked near-duplicates between 1800 generated and 1260 real training images and among pairs of real training images using minimum pixelwise and VGG19 conv4_4 feature Euclidean distances",
+      "evidence": "indicating that the generated images are diverse and are not near-duplicates of the real training images.",
+      "location": "4.3"
+    },
+    {
+      "file": "066_PMC13505926.json",
+      "pmcid": "PMC13505926",
+      "dataset": "GC10-DET",
+      "status": "reported",
+      "value": "Removed 6 unlabeled images and 12 duplicate images (exact filenames listed in Sec 6.6) and standardized label typos",
+      "evidence": "Removal of unlabeled and duplicate images: Unlabeled images: img_08_4406743300_00407, img_05_425382900_00002, img_06_425614600_0042, img_06_425614600_00438, img_07_3436814000_00020, and img_07_436164700_01539.",
+      "location": "6.6"
+    },
+    {
+      "file": "079_PMC12891620.json",
+      "pmcid": "PMC12891620",
+      "dataset": "NEU-DET",
+      "status": "reported",
+      "value": "content-hash check found identical patches_101.jpg and patches_105.jpg; removed patches_105.jpg, leaving 1,799 images",
+      "evidence": "During conversion, a content-hash check found that patches_101.jpg and patches_105.jpg in the patches class are identical; to avoid duplicate counting we kept only patches_101.jpg",
+      "location": "\u00a7Methods > Dataset and splits"
+    },
+    {
+      "file": "102_PMC12240343.json",
+      "pmcid": "PMC12240343",
+      "dataset": "NEU-DET",
+      "status": "ambiguous",
+      "value": "vague mention of 'removing redundant data' after random cropping and flipping (expanding to 2450 images) without deduplication criteria; moreover, offline cropping/flipping and SA-GAN expanded the dataset (900 -> 3463) BEFORE the 80:10:10 train/val/test split, creating cross-split leakage risk",
+      "evidence": "The expansion operations included random cropping and flipping. After removing redundant data, the dataset was expanded to 2450 images",
+      "location": "\u00a73.1, \u00a74.1"
+    },
+    {
+      "file": "157_PMC10813068.json",
+      "pmcid": "PMC10813068",
+      "dataset": "NEU-DET",
+      "status": "ambiguous",
+      "value": "offline SSIE preprocessing expands 1,800 images to 18,000 (9 augmented copies per image) before random 8:1:1 partitioning, creating near-duplicate leakage across splits (mAP50 jumps from 60.4% to 97.5%)",
+      "evidence": "The data are processed in seven ways: cropping, panning, changing brightness, adding noise, rotating angle, mirroring, and cutout, and each image is increased by 9 processed images each, and the total number of images in the dataset is increased from 1800 to 18,000.",
+      "location": "3.1.1, 4.3.1"
+    }
+  ],
+  "note": "Computed directly from included out_v2 records. Reported F04 evaluations cover PMC13505926 (NEU-DET and GC10-DET) and PMC12891620 (NEU-DET)."
+}

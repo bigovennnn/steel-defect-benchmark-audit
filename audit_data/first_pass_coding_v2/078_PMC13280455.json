@@ -1,0 +1,131 @@
+{
+  "idx": 78,
+  "pmcid": "PMC13280455",
+  "eligibility": "include",
+  "exclusion_code": "",
+  "eligibility_reason": "Original research proposing PCB-MMF (based on YOLO11n) and training/evaluating bounding-box defect detection on three PCB datasets (HRIPCB, DeepPCB, DsPCBSD+) plus cross-domain generalization on NEU-DET.",
+  "detector_family": "YOLO11 (YOLO11n-based PCB-MMF)",
+  "is_preprint_or_version_note": "",
+  "datasets": [
+    {
+      "dataset": "NEU-DET",
+      "fields": {
+        "F01": {
+          "status": "not_reported_in_paper",
+          "value": "only dataset name (Northeastern University Surface Defect Database) and six defect types listed; total image count, image resolution, and source URL/citation not reported",
+          "evidence": "",
+          "location": "§Experiment > Generalization evaluation"
+        },
+        "F02": {
+          "status": "not_reported_in_paper",
+          "value": "NEU-DET split ratio/counts not reported (7:2:1 train/val/test is described only in §Datasets for the three PCB datasets HRIPCB, DeepPCB, and DsPCBSD+)",
+          "evidence": "",
+          "location": "full text checked (§Experiment > Datasets and Generalization evaluation)"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including Data availability)"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F05": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "checkpoint selection metric/criterion not reported for NEU-DET (early stopping is mentioned only in §Datasets when justifying 7:2:1 split for HRIPCB/PCB datasets)",
+          "evidence": "",
+          "location": "full text checked (§Experiment > Datasets, Table 3, and Generalization evaluation)"
+        },
+        "F07": {
+          "status": "not_reported_in_paper",
+          "value": "evaluation split (val vs test) not specified for Table 10 on NEU-DET",
+          "evidence": "",
+          "location": "full text checked (§Experiment > Generalization evaluation, Table 10)"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F09": {
+          "status": "not_assessed",
+          "value": "Table 3 includes an 'Input Image Size (imgsz)' row for the unified training recipe applied to NEU-DET, but in PMC13280455.xml the value cell is an un-fetched image (<inline-graphic d33e1262.gif>) without alt-text; check publisher HTML/PDF",
+          "evidence": "",
+          "location": "Table 3; §Experiment > Generalization evaluation"
+        },
+        "F10": {
+          "status": "reported",
+          "value": "300 epochs (with 3-epoch warmup; unified Table 3 recipe explicitly applied to NEU-DET)",
+          "evidence": "We trained and evaluated the PCB-MMF model on the NEU-DET dataset using the exact same unified training recipe and hyperparameter configurations detailed in Table 3.",
+          "location": "§Experiment > Generalization evaluation; Table 3 (Total Epochs: 300)"
+        },
+        "F11": {
+          "status": "reported",
+          "value": "32 (unified Table 3 recipe explicitly applied to NEU-DET)",
+          "evidence": "Batch Size (batch) | 32",
+          "location": "Table 3; §Experiment > Generalization evaluation"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including Table 3)"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "no multiple-run dispersion reported (§Conclusion states: 'statistical variance analysis across multiple independent runs was not conducted')",
+          "evidence": "",
+          "location": "full text checked; §Conclusion"
+        },
+        "F14": {
+          "status": "reported",
+          "value": "rerun (all compared baseline models were re-trained/reproduced using official codebases under the unified Table 3 recipe)",
+          "evidence": "Crucially, all baseline models—including MMDetection-based classical detectors (Faster R-CNN, SSD, and RetinaNet)—were re-trained or reproduced using their official codebases under the unified hyperparameter recipe detailed in Table 3.",
+          "location": "§Experiment > Comparative experiment; §Experiment > Generalization evaluation; Table 10"
+        },
+        "F15": {
+          "status": "ambiguous",
+          "value": "NVIDIA RTX 3090 GPU, Intel Xeon(R) Platinum 8352V CPU, conf 0.001, NMS IoU 0.7, and multi-scale testing disabled reported; inference batch size, precision, warmup, and pre/post-processing scope for FPS not stated",
+          "evidence": "The experimental platform for this study was built on an Ubuntu 22.04 operating system, equipped with an Intel Xeon(R) Platinum 8352V CPU and an NVIDIA RTX 3090 GPU.",
+          "location": "§Experiment > Experimental environment and settings; Table 3; Table 10"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "no code repository link reported (Data availability states datasets available upon reasonable request)",
+          "evidence": "",
+          "location": "full text checked; Data availability"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked; Data availability"
+        }
+      },
+      "main_result": {
+        "model": "PCB-MMF",
+        "map50": 76.69,
+        "map50_95": 43.66,
+        "baseline": "YOLO11n",
+        "baseline_map50": 75.1,
+        "improvement_pp": 1.59,
+        "single_run": null,
+        "evidence": "PCB-MMF | 74.93 | 68.69 | 76.69 | 42.86 | 43.66 | 5.5 | 2.35 | 69.79 | 4.8",
+        "location": "Table 10; §Experiment > Generalization evaluation; Abstract"
+      }
+    }
+  ],
+  "code_links": [],
+  "coder_notes": "Re-coded by Gemini (Gemini 4 Hydrogen) on 2026-11-14. Fixed major regex errors: prior draft extracted HRIPCB's 93.43% mAP50 (instead of NEU-DET Table 10's 76.69% vs YOLO11n 75.10%, +1.59 pp), extrapolated PCB 7:2:1 split / early stopping to NEU-DET, fabricated 1,800 images for NEU-DET F01 (image count and NEU-DET citation are absent), and matched GroupNorm's 'mean and standard deviation' formula text for F13. In Table 3, 'Input Image Size (imgsz)' is an un-fetched XML <inline-graphic d33e1262.gif> without alt-text, so F09 is marked not_assessed pending HTML/PDF check. Conclusion explicitly states 'statistical variance analysis across multiple independent runs was not conducted', strongly implying single runs, though single_run is kept null per strict v1.2 wording (no explicit single-run statement for Table 10). Note also an internal copy-paste anomaly in Table 5 (DeepPCB) where SSD repeats Faster R-CNN accuracy and Mamba-YOLO-T FLOPs/Params (not affecting Table 10 NEU-DET)."
+}

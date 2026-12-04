@@ -1,0 +1,133 @@
+{
+  "idx": 253,
+  "pmcid": "PMC10810471",
+  "eligibility": "include",
+  "exclusion_code": "",
+  "eligibility_reason": "Original research proposing Swin-Transformer-YOLOv5 (based on YOLOv5s) and evaluating bounding-box object detection on NEU-DET.",
+  "detector_family": "YOLOv5s (Swin-Transformer-YOLOv5)",
+  "is_preprint_or_version_note": "",
+  "datasets": [
+    {
+      "dataset": "NEU-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "1800 grayscale images, 6 classes (300/class), Northeastern University hot-rolled strip surface defects (ref [37]); Data Availability also cites GitHub repo",
+          "evidence": "the dataset includes six typical hot-rolled strip surface defects, which are rolled-in scale, patches, crazing, pitted surface, inclusion, and scratches [37]. The database contains a total of 1800 grayscale images, with 300 images per category.",
+          "location": "§4.1"
+        },
+        "F02": {
+          "status": "reported",
+          "value": "train/val/test 7:2:1 (of 1800 images; LabelImg used in division)",
+          "evidence": "Using LabelImg software, the dataset was divided into training datasets, validation datasets, and test datasets according to 7:2:1.",
+          "location": "§4.1"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "no split manifest or split seed in paper (Data Availability lists https://github.com/donghaibing2005001481/YOLOv5s as hosting the dataset, unverified offline)",
+          "evidence": "",
+          "location": "full text checked (including Data Availability)"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F05": {
+          "status": "ambiguous",
+          "value": "states migration learning on 'the YOLOv5s pre-trained model [30]' and 'loading pre-trained weight parameters', without naming exact weight source (e.g., COCO/ImageNet) or pretraining status for Table 3 comparators",
+          "evidence": "The algorithm for detecting surface imperfections in hot-rolled steel strips is developed using migration learning on the YOLOv5s pre-trained model [30].",
+          "location": "§3, §4.2"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "validation split defined in §4.1 (7:2:1), but checkpoint selection metric/criterion is not stated",
+          "evidence": "",
+          "location": "full text checked (§4.1, §4.2, Tables 1-3)"
+        },
+        "F07": {
+          "status": "ambiguous",
+          "value": "7:2:1 train/val/test split defined in §4.1; §5.2 says 'test results were derived from the same dataset' and §6 says 'when tested on the dataset', without explicitly confirming whether Tables 1-3 report on the 10% test split or 20% val split",
+          "evidence": "In this paper, SSD, Faster R-CNN, YOLOv3, YOLOv4, Retina-Net, and Swin-Transformer-YOLOv5 were selected for performance comparison, and the test results were derived from the same dataset.",
+          "location": "§5.2, §6, §4.1, Tables 1-3"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "§4.1, §4.2, §5.2"
+        },
+        "F09": {
+          "status": "reported",
+          "value": "640x640 (training input size; inference input size not separately stated)",
+          "evidence": "The input image size is 640 × 640, the Batch_size is set to 16",
+          "location": "§4.2, §3"
+        },
+        "F10": {
+          "status": "reported",
+          "value": "300 epochs",
+          "evidence": "the weight decay is set to 0.0005, and the Epoch is set to 300.",
+          "location": "§4.2"
+        },
+        "F11": {
+          "status": "reported",
+          "value": "16",
+          "evidence": "The input image size is 640 × 640, the Batch_size is set to 16",
+          "location": "§4.2"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F14": {
+          "status": "ambiguous",
+          "value": "rerun (implied by 'test results were derived from the same dataset' and consistent FPS column in Table 3, but retraining conditions/splits for external comparators not explicitly stated)",
+          "evidence": "In this paper, SSD, Faster R-CNN, YOLOv3, YOLOv4, Retina-Net, and Swin-Transformer-YOLOv5 were selected for performance comparison, and the test results were derived from the same dataset.",
+          "location": "§5.2, Tables 1-3"
+        },
+        "F15": {
+          "status": "ambiguous",
+          "value": "FPS reported (43.2 for Swin-Transformer-YOLOv5, Tables 1 & 3); hardware reported (NVIDIA GeForce RTX2060 6GB GPU, AMD R7 4800H CPU), but inference batch size, precision, and pre/post-processing scope not stated",
+          "evidence": "with AMD R7 4800H CPU, NVIDIA GeForce RTX2060 GPU with 6 GB video memory, 16 GB RAM, PyTorch 1.12.1 as the deep learning framework",
+          "location": "§4.2, Tables 1 & 3"
+        },
+        "F16": {
+          "status": "ambiguous",
+          "value": "https://github.com/donghaibing2005001481/YOLOv5s (Data Availability states 'dataset, code and models are publicly available'; accessibility and training code unverified offline per v1.4)",
+          "evidence": "Data AvailabilityThe dataset, code and models are publicly available at https://github.com/donghaibing2005001481/YOLOv5s.",
+          "location": "Data Availability"
+        },
+        "F17": {
+          "status": "ambiguous",
+          "value": "https://github.com/donghaibing2005001481/YOLOv5s (Data Availability states 'dataset, code and models are publicly available'; presence of trained weights and accessibility unverified offline per v1.4)",
+          "evidence": "Data AvailabilityThe dataset, code and models are publicly available at https://github.com/donghaibing2005001481/YOLOv5s.",
+          "location": "Data Availability"
+        }
+      },
+      "main_result": {
+        "model": "Swin-Transformer-YOLOv5",
+        "map50": 74.9,
+        "map50_95": null,
+        "baseline": "YOLOv5s",
+        "baseline_map50": 69.1,
+        "improvement_pp": 5.8,
+        "single_run": null,
+        "evidence": "mAP | 51.0 | 62.4 | 58.2 | 61.7 | 69.1 | 70.2 | 74.9",
+        "location": "Table 3, Table 1, §5.1, §6"
+      }
+    }
+  ],
+  "code_links": [
+    "https://github.com/donghaibing2005001481/YOLOv5s"
+  ],
+  "coder_notes": "Re-coded by Gemini (Gemini 4 Hydrogen) on 2026-11-14. Replaced bogus regex defaults (75.0/73.0) with Table 1 & Table 3 results: Swin-Transformer-YOLOv5 mAP=74.9% vs YOLOv5s baseline mAP=69.1%, absolute improvement=+5.8 pp (Abstract/§5.1/§6 report '8.39%', which is the relative gain (74.9-69.1)/69.1 = 8.39%; similarly Table 2 prose reports relative gains per class). Table headers state 'mAP(%)' without explicitly specifying IoU@0.50. Data Availability explicitly claims dataset, code, and models are available at https://github.com/donghaibing2005001481/YOLOv5s; per PROMPT.md L39 and v1.4, both F16 and F17 are coded ambiguous pending offline/online verification of accessibility and contents. Note also minor internal citation oddity: ref [37] cited for NEU dataset is He et al. 2019 (Optics and Lasers in Engineering) rather than Song & Yan 2013, and ref [30] cited for YOLOv5s pretrained model is Wen-ping & Zhen-cun 2021."
+}

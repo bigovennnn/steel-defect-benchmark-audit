@@ -1,0 +1,131 @@
+{
+  "idx": 201,
+  "pmcid": "PMC8007367",
+  "eligibility": "include",
+  "exclusion_code": "",
+  "eligibility_reason": "Original research proposing an improved Faster R-CNN bounding-box detector (deformable ResNet-50, FPN, soft NMS) trained and evaluated on NEU-DET.",
+  "detector_family": "Faster R-CNN (deformable ResNet-50 + FPN + soft NMS)",
+  "is_preprint_or_version_note": "",
+  "datasets": [
+    {
+      "dataset": "NEU-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "1800 images, 6 classes (300 each)",
+          "evidence": "The test dataset is NEU-DET, which is the open dataset of Northeast University. There are 1800 pictures in total. Among them, there are 300 pictures of six kinds of defects.",
+          "location": "§2.7"
+        },
+        "F02": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F05": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including Table 2 and back matter)"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F07": {
+          "status": "ambiguous",
+          "value": "refers to NEU-DET as 'test dataset' (§2.7) and ablation metrics as 'test results' (§2.8), but no train/val/test split is defined anywhere in the paper",
+          "evidence": "The specific test results are shown in Table 5.",
+          "location": "§2.7, §2.8, Table 5"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "§2.7, §2.8, full text checked"
+        },
+        "F09": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including Table 2 and back matter)"
+        },
+        "F10": {
+          "status": "reported",
+          "value": "20 epochs",
+          "evidence": "Parameters | Learning rate | Weight decay | Momentum | Epochs | Pictures/GPU | Threads/GPU Settings | 0.02 | 0.0001 | 0.9 | 20 | 2 | 2",
+          "location": "Table 2, §2.6.1"
+        },
+        "F11": {
+          "status": "reported",
+          "value": "2 per GPU (Pictures/GPU = 2; Table 1 lists NVIDIA GTX 1080Ti GPU)",
+          "evidence": "Parameters | Learning rate | Weight decay | Momentum | Epochs | Pictures/GPU | Threads/GPU Settings | 0.02 | 0.0001 | 0.9 | 20 | 2 | 2",
+          "location": "Table 2, Table 1"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including Table 2 and back matter)"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F14": {
+          "status": "ambiguous",
+          "value": "ablation baseline Scheme 1 (original Faster R-CNN) is rerun on the same dataset (§2.8, Tables 4-5, Fig. 11); provenance of SSD, RetinaNet, and Cascade R-CNN in Table 6 (rerun vs copied) is not stated",
+          "evidence": "The proposed scheme is compared with different improved schemes on the same dataset in order to verify the effectiveness of it.",
+          "location": "§2.8, §2.9, Tables 4-6"
+        },
+        "F15": {
+          "status": "not_applicable",
+          "value": "no FPS or inference latency reported (only qualitative note in §3 that detection time is long); Table 1 only gives experimental hardware",
+          "evidence": "",
+          "location": "full text checked (Tables 1-6, §2.6-§3)"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "Data Availability states program and image data are available from corresponding author upon request",
+          "evidence": "",
+          "location": "Data Availability, Associated Data"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "Data Availability, full text checked"
+        }
+      },
+      "main_result": {
+        "model": "Improved Faster R-CNN (Scheme 5: deformable ResNet-50 + FPN + soft NMS)",
+        "map50": 75.2,
+        "map50_95": null,
+        "baseline": "Faster R-CNN (Scheme 1)",
+        "baseline_map50": 62.4,
+        "improvement_pp": 12.8,
+        "single_run": null,
+        "evidence": "the mean average precision is 0.752, which is 0.128 higher than the original algorithm.",
+        "location": "Abstract, Table 3, Table 5"
+      }
+    }
+  ],
+  "code_links": [],
+  "coder_notes": "Re-coded by Gemini (Gemini 4 Hydrogen) on 2026-11-14. Corrections vs old regex extraction: (1) main_result fixed from fabricated 50.1 (which was crazing AP) and 47.6 to actual 75.2% vs original Faster R-CNN 62.4% (+12.8 pp, Abstract/Table 3/Table 5); (2) F10 (20 epochs) and F11 (Pictures/GPU=2) extracted from Table 2; (3) F15 changed from reported to not_applicable because no FPS or latency is reported anywhere (only §3 notes qualitatively that detection time is long); (4) F07 changed to ambiguous due to undefined dataset split. Author text/table glitches noted in source: §2.8 writes 'Scheme 4 adds the feature pyramid network on the basis of Scheme 5' (typo for Scheme 3), §2.8 says 'four schemes' for five in Fig. 11, 'crashing' is used for 'crazing', and Table 6 prints '0601' for 0.601 and '+0146' for +0.146. Tables 3/5/6 report VOC-style mAP without explicitly stating IoU=0.5 (mapped to map50)."
+}

@@ -1,0 +1,131 @@
+{
+  "idx": 205,
+  "pmcid": "PMC7146140",
+  "eligibility": "include",
+  "exclusion_code": "",
+  "eligibility_reason": "Original research training and evaluating an active-learning YOLOv2 bounding-box object detector (USC+AMS) on a 4-class, 1200-image subset of NEU-DET.",
+  "detector_family": "YOLOv2",
+  "is_preprint_or_version_note": "",
+  "datasets": [
+    {
+      "dataset": "NEU-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "4-class subset (1200 images: Pa, Ps, In, Sc, 300/class) from NEU-DET (1800 grayscale images, 6 classes, ref [14])",
+          "evidence": "Due to image quality, we merely utilized a subset of NEU-DET, which includes: Patches (Pa), pitted surface (Ps), inclusion (In), and scratches (Sc). This subset has 1200 samples.",
+          "location": "§4.1"
+        },
+        "F02": {
+          "status": "not_reported_in_paper",
+          "value": "train/val/test split ratio and counts for the 1200-image subset are not reported (only active-learning annotation percentages 21.7%-100% of unlabeled pool are given in Tables 1-3)",
+          "evidence": "",
+          "location": "full text checked (including Tables 1-4; Algorithm 1 in XML is image-only and summarized in §3.3.3)"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F05": {
+          "status": "ambiguous",
+          "value": "pre-trained weights stated in §4 and §3.1 (Fig 2 caption mentions ImageNet 224x224 pretraining in YOLOv2 overview), without specifying exact checkpoint/source; §3.1 also states model is updated from scratch each active-learning iteration",
+          "evidence": "At the same time, the pre-trained weights are used for the training, and the initialized learning rate was set at 0.005.",
+          "location": "§4 (see also §3.1, §3.2 Fig 2)"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including Tables 1-4)"
+        },
+        "F07": {
+          "status": "ambiguous",
+          "value": "mentions 'all testing images' in §4.3 and 'the testing set' in §3.3.2-3.3.3, but §4.1 defines no train/val/test split and §3.3.3 computes Maginavg on unlabeled candidate samples in 'the testing set'",
+          "evidence": "Recall represents the ratio of correctly detected images and all testing images for each defect category.",
+          "location": "§4.3, §3.3.2-3.3.3, Tables 1-3"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "§3.3.2-3.3.3, §4.1, §4.3"
+        },
+        "F09": {
+          "status": "ambiguous",
+          "value": "§3.2 mentions a 448x448 high-resolution classifier and Fig 2 caption states doubling 224x224 resolution for detection when describing YOLOv2 architecture, but §4 does not state actual NEU-DET train/test input dimensions",
+          "evidence": "We pretrain the convolutional layers on the ImageNet classification task at half of the resolution (224×224 input image) and then double the resolution for detection.",
+          "location": "§3.2, Fig 2 (not explicitly stated in §4)"
+        },
+        "F10": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including Tables 1-4)"
+        },
+        "F11": {
+          "status": "not_reported_in_paper",
+          "value": "§4 states 'small-batch gradient descent' qualitatively without a numeric batch size",
+          "evidence": "",
+          "location": "full text checked (§4)"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F14": {
+          "status": "reported",
+          "value": "rerun",
+          "evidence": "To demonstrate the effectiveness of the proposed method, a series of comparison experiments with Full, MS, EN, and random selection were conducted.",
+          "location": "§4.4, §4.2-4.3, Tables 1-3"
+        },
+        "F15": {
+          "status": "not_applicable",
+          "value": "no inference speed (FPS or latency) reported",
+          "evidence": "",
+          "location": "full text checked (Tables 1-4)"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "no author code link in paper or back matter",
+          "evidence": "",
+          "location": "full text checked (no code/data availability section)"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        }
+      },
+      "main_result": {
+        "model": "Ours (USC+AMS active learning YOLOv2)",
+        "map50": 64.5,
+        "map50_95": null,
+        "baseline": "Full (100% labeled YOLOv2)",
+        "baseline_map50": 58.2,
+        "improvement_pp": 6.3,
+        "single_run": null,
+        "evidence": "Full | 0.6183 | 0.7284 | 0.2103 | 0.7720 | 0.582 | 100%\nOurs | 0.6390 | 0.8269 | 0.3277 | 0.7874 | 0.645 | 21.7%",
+        "location": "Table 3, §4.4"
+      }
+    }
+  ],
+  "code_links": [],
+  "coder_notes": "Re-coded by Gemini (Gemini 4 Hydrogen) on 2026-11-14. Replaced regex-extracted values (previous regex misread 21.6% annotation percentage as mAP=21.6 and invented baseline_map50=19.1). Only a 4-class subset (1200 images: Pa, Ps, In, Sc) of NEU-DET was used; Crazing and Rolled-in scale were excluded due to image quality. Table 3 reports mAP=0.645 (64.5%) for Ours (21.7% labeled data) vs Full YOLOv2 baseline 0.582 (58.2%, +6.3 pp); other active learning baselines in Table 3 are Random (54.2%), EN (62.9%), and MS (64.2%). IoU threshold for mAP is not explicitly stated in §4.3. Note: in XML, Algorithm 1 (<table-wrap id='array1'>) is an image (sensors-20-01650-i001.jpg) not OCR'd into txt_v2, though its steps are summarized in §3.3.3. §3.3.2-3.3.3 also ambiguously refer to unlabeled candidate samples as being in 'the testing set'."
+}

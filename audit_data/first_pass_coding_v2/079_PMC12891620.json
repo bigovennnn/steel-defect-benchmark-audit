@@ -1,0 +1,254 @@
+{
+  "idx": 79,
+  "pmcid": "PMC12891620",
+  "eligibility": "include",
+  "exclusion_code": "",
+  "eligibility_reason": "Original research proposing GRACE (built on YOLO11s) and training/evaluating bounding-box defect detection on NEU-DET, GC10-DET, and X-SDD.",
+  "detector_family": "YOLO11 (YOLO11s-based GRACE)",
+  "is_preprint_or_version_note": "",
+  "datasets": [
+    {
+      "dataset": "NEU-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "1,800 grayscale images (1,799 kept after removing 1 duplicate), 6 classes, Zenodo link https://zenodo.org/records/16882077 (and ref 44)",
+          "evidence": "The NEU-DET steel-surface defect dataset analysed in this study is publicly available; accessible download link: https://zenodo.org/records/16882077.",
+          "location": "Data availability; §Methods > Dataset and splits"
+        },
+        "F02": {
+          "status": "reported",
+          "value": "train/val 8:2 (1,439 training / 360 validation images after removing duplicate patches_105.jpg; no test set)",
+          "evidence": "to avoid duplicate counting we kept only patches_101.jpg, yielding 1,439 training images and 360 validation images.",
+          "location": "§Methods > Dataset and splits"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "train/val splits stated as available from the corresponding author on reasonable request; no public split manifest or split seed",
+          "evidence": "",
+          "location": "full text checked; Data availability"
+        },
+        "F04": {
+          "status": "reported",
+          "value": "content-hash check found identical patches_101.jpg and patches_105.jpg; removed patches_105.jpg, leaving 1,799 images",
+          "evidence": "During conversion, a content-hash check found that patches_101.jpg and patches_105.jpg in the patches class are identical; to avoid duplicate counting we kept only patches_101.jpg",
+          "location": "§Methods > Dataset and splits"
+        },
+        "F05": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F07": {
+          "status": "reported",
+          "value": "val (8:2 split creates only 1,439 training and 360 validation images; no separate test split defined)",
+          "evidence": "to avoid duplicate counting we kept only patches_101.jpg, yielding 1,439 training images and 360 validation images.",
+          "location": "§Methods > Dataset and splits; §Results and analysis > Overall performance on NEU-DET"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear (only a 2-way 1,439 train / 360 val split is defined with no held-out test split and no explicit checkpoint-selection protocol)",
+          "evidence": "",
+          "location": "full text checked (2-way split without explicit checkpoint-selection protocol; coded unclear per Manual v1.0 / PROMPT.md line 36; harmonized with out_expanded_300 on 2026-11-22)"
+        },
+        "F09": {
+          "status": "reported",
+          "value": "640 (640x640; input size = 640 in §Experiment setting; §Methods training-scaling formula token is an un-fetched GIF in XML)",
+          "evidence": "Training hyperparameters are set as follows: 200 total epochs; batch size = 16; input size = 640; initial learning rate = 0.001; and an SGD optimizer for stable convergence.",
+          "location": "§Results and analysis > Experiment setting; §Results and analysis > Overall performance on NEU-DET"
+        },
+        "F10": {
+          "status": "reported",
+          "value": "200 epochs",
+          "evidence": "Training hyperparameters are set as follows: 200 total epochs; batch size = 16; input size = 640; initial learning rate = 0.001; and an SGD optimizer for stable convergence.",
+          "location": "§Results and analysis > Experiment setting"
+        },
+        "F11": {
+          "status": "reported",
+          "value": "16",
+          "evidence": "Training hyperparameters are set as follows: 200 total epochs; batch size = 16; input size = 640; initial learning rate = 0.001; and an SGD optimizer for stable convergence.",
+          "location": "§Results and analysis > Experiment setting"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables)"
+        },
+        "F14": {
+          "status": "reported",
+          "value": "rerun",
+          "evidence": "Under the same split, training strategy, and input size on NEU-DET, we compare YOLOv5s, YOLOv8s, YOLO11s, RT-DETR-L, and Faster R-CNN (R50-FPN).",
+          "location": "§Results and analysis > Overall performance on NEU-DET; Table 1"
+        },
+        "F15": {
+          "status": "ambiguous",
+          "value": "NVIDIA GeForce RTX 3070 Ti GPU (8 GB VRAM) and Windows 11 reported; inference batch size, precision, warmup, and pre/post-processing/NMS scope for latency/FPS not reported",
+          "evidence": "The hardware configuration includes an NVIDIA GeForce RTX 3070 Ti GPU with 8 GB of VRAM and the Windows 11 operating system.",
+          "location": "§Results and analysis > Experiment setting; Table 1"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "no code URL provided (Code availability states code 'will be made publicly available upon publication; the repository link/DOI will be added to the final article')",
+          "evidence": "",
+          "location": "full text checked; Code availability"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked; Code availability; Data availability"
+        }
+      },
+      "main_result": {
+        "model": "GRACE",
+        "map50": 75.88,
+        "map50_95": 43.66,
+        "baseline": "YOLO11s",
+        "baseline_map50": 74.69,
+        "improvement_pp": 1.19,
+        "single_run": null,
+        "evidence": "the baseline YOLO11s achieves an mAP@0.5:0.95 of 42.66% and an mAP@0.5 of 74.69%. GRACE achieves 43.66% and 75.88%, respectively, improving over the baseline by 1.00 percentage points and 1.19 percentage points",
+        "location": "Abstract; Table 1; Table 2; §Results and analysis > Overall performance on NEU-DET"
+      }
+    },
+    {
+      "dataset": "GC10-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "about 2,300 color images, 10 defect categories, https://github.com/lvxiaoming2019/GC10-DET-Metallic-Surface-Defect-Datasets",
+          "evidence": "GC10-DET contains about 2,300 color images of hot-rolled steel strips annotated with ten typical surface defect categories; we follow the original 8/1/1 train/validation/test split and convert the annotations into the YOLO format.",
+          "location": "§Methods > Dataset and splits; Data availability"
+        },
+        "F02": {
+          "status": "reported",
+          "value": "train/val/test 8:1:1 (original split)",
+          "evidence": "we follow the original 8/1/1 train/validation/test split and convert the annotations into the YOLO format.",
+          "location": "§Methods > Dataset and splits"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "processed train/val/test splits stated as available from the corresponding author on reasonable request; no split manifest provided",
+          "evidence": "",
+          "location": "full text checked; §Methods > Dataset and splits; Data availability"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "content-hash duplicate check is reported only for NEU-DET, not for GC10-DET",
+          "evidence": "",
+          "location": "full text checked (§Methods > Dataset and splits)"
+        },
+        "F05": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F07": {
+          "status": "not_reported_in_paper",
+          "value": "8/1/1 train/val/test split defined, but §Cross-dataset generalization does not state whether reported GC10-DET metrics are on val or test",
+          "evidence": "",
+          "location": "full text checked (§Results and analysis > Cross-dataset generalization on GC10-DET and X-SDD)"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F09": {
+          "status": "reported",
+          "value": "640 (640x640; reused from NEU-DET hyperparameters per §Cross-dataset generalization; separate inference size not explicitly stated)",
+          "evidence": "Training hyperparameters are set as follows: 200 total epochs; batch size = 16; input size = 640; initial learning rate = 0.001; and an SGD optimizer for stable convergence.",
+          "location": "§Results and analysis > Cross-dataset generalization on GC10-DET and X-SDD ('reusing the same training schedule and hyperparameters as on NEU-DET'); §Results and analysis > Experiment setting"
+        },
+        "F10": {
+          "status": "reported",
+          "value": "200 epochs (reused from NEU-DET)",
+          "evidence": "reusing the same training schedule and hyperparameters as on NEU-DET without any dataset-specific tuning, so as to isolate the effect of the proposed architectural changes.",
+          "location": "§Results and analysis > Cross-dataset generalization on GC10-DET and X-SDD; §Results and analysis > Experiment setting"
+        },
+        "F11": {
+          "status": "reported",
+          "value": "16 (reused from NEU-DET)",
+          "evidence": "Training hyperparameters are set as follows: 200 total epochs; batch size = 16; input size = 640; initial learning rate = 0.001; and an SGD optimizer for stable convergence.",
+          "location": "§Results and analysis > Cross-dataset generalization on GC10-DET and X-SDD; §Results and analysis > Experiment setting"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F14": {
+          "status": "reported",
+          "value": "rerun",
+          "evidence": "In both cases, we compare only the baseline YOLO11s and our GRACE, reusing the same training schedule and hyperparameters as on NEU-DET without any dataset-specific tuning",
+          "location": "§Results and analysis > Cross-dataset generalization on GC10-DET and X-SDD"
+        },
+        "F15": {
+          "status": "not_applicable",
+          "value": "no inference speed (FPS or latency) reported for GC10-DET",
+          "evidence": "",
+          "location": "§Results and analysis > Cross-dataset generalization on GC10-DET and X-SDD"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "no code URL provided (Code availability states code 'will be made publicly available upon publication; the repository link/DOI will be added to the final article')",
+          "evidence": "",
+          "location": "full text checked; Code availability"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked; Code availability; Data availability"
+        }
+      },
+      "main_result": {
+        "model": "GRACE",
+        "map50": 61.14,
+        "map50_95": 32.38,
+        "baseline": "YOLO11s",
+        "baseline_map50": 58.66,
+        "improvement_pp": 2.48,
+        "single_run": null,
+        "evidence": "On GC10-DET, mAP@0.5:0.95 increases from 29.02% to 32.38% (up 3.36 percentage points), and mAP@0.5 from 58.66% to 61.14% (up 2.48 percentage points)",
+        "location": "§Results and analysis > Cross-dataset generalization on GC10-DET and X-SDD"
+      }
+    }
+  ],
+  "code_links": [
+    "https://zenodo.org/records/16882077",
+    "https://github.com/lvxiaoming2019/GC10-DET-Metallic-Surface-Defect-Datasets",
+    "https://universe.roboflow.com/yolov5-dh3rz/x-sdd",
+    "https://github.com/ultralytics/ultralytics"
+  ],
+  "coder_notes": "Re-coded by Gemini (Gemini 4 Hydrogen) on 2026-11-14. Fixed major regex extraction errors: NEU-DET main_result is GRACE 75.88% vs YOLO11s 74.69% (+1.19 pp, not 74.69 vs 72.19); GC10-DET main_result is GRACE 61.14% vs YOLO11s 58.66% (+2.48 pp, not 65.0 vs 62.5); GC10-DET dataset link was wrongly coded as F16 (Code availability explicitly says repository link will be added upon publication); F04 on NEU-DET is explicitly reported (content-hash check removed duplicate patches_105.jpg, leaving 1,439 train + 360 val = 1,799 images, no test set -> F07=val, F08=same_set); GC10-DET has no FPS reported (F15=not_applicable). Code_links lists dataset/framework URLs present in the paper only. Several <inline-graphic .gif> equation images in XML (e.g. raw 200x200 and training resize dimensions in §Dataset and splits) are missing in txt_v2, but input size = 640 is explicitly stated in §Experiment setting. Supplementary PDF (41598_2026_36543_MOESM1_ESM.pdf, stated to contain Eigen-CAM Fig. S1) is not archived locally."
+}

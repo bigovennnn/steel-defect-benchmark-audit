@@ -1,0 +1,254 @@
+{
+  "idx": 99,
+  "pmcid": "PMC12335564",
+  "eligibility": "include",
+  "exclusion_code": "",
+  "eligibility_reason": "Original research training and evaluating a dynamic sparse attention transformer bounding-box detector (DSAT) on NEU-DET and GC10-DET (alongside a Welding Defect dataset).",
+  "detector_family": "DETR / Transformer (DSAT)",
+  "is_preprint_or_version_note": "",
+  "datasets": [
+    {
+      "dataset": "NEU-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "1,800 images (200x200 pixels), 6 classes, Kaggle link (kaustubhdikshit/neu-surface-defect-database)",
+          "evidence": "It comprises 1,800 normalized industrial images (200 × 200 pixels) representing six typical defect types: cracks, inclusions, patches, pitted surfaces, crazing, and scratches (Fig. 4).",
+          "location": "Experiment > Dataset; Data availability"
+        },
+        "F02": {
+          "status": "not_reported_in_paper",
+          "value": "split ratio and sample counts not stated for NEU-DET (4:1 train/val split is reported only for GC10-DET)",
+          "evidence": "",
+          "location": "full text checked (Experiment > Training equipment and evaluation indicators, Dataset, Result)"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F05": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F07": {
+          "status": "ambiguous",
+          "value": "setup states 'validation on an independent test set', but NEU-DET split is not defined and Tables 1, 2, 5, 6, 8, 10, 11 do not state the evaluated split",
+          "evidence": "Parameter optimization was initially conducted on the training set, followed by validation on an independent test set to ensure robustness and generalizability.",
+          "location": "Experiment > Training equipment and evaluation indicators; Result; Tables 1, 2, 5, 6, 8, 10, 11"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "Experiment > Training equipment and evaluation indicators; Result"
+        },
+        "F09": {
+          "status": "reported",
+          "value": "640x640 (Size column for Ours in Table 6; training vs inference resolution not separately distinguished)",
+          "evidence": "ours | 640 × 640 | 92.55% | 0.795 | 83.14% | 47.37%",
+          "location": "Result > Comparison experiment; Table 6"
+        },
+        "F10": {
+          "status": "reported",
+          "value": "250 iterations (stated for DSAT on NEU-DET; baseline epochs/iterations not stated)",
+          "evidence": "We conducted 250 iterations of model training, observing typical convergence behavior.",
+          "location": "Result > Model performance on the NEU-DET dataset"
+        },
+        "F11": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F14": {
+          "status": "not_reported_in_paper",
+          "value": "not stated whether comparative methods in Tables 5, 6, 8 (many carrying citations and '–' entries, plus YOLOv8 Size 512x250) were rerun or copied from literature",
+          "evidence": "",
+          "location": "full text checked (Comparison experiment; Tables 5, 6, 8, 10)"
+        },
+        "F15": {
+          "status": "not_reported_in_paper",
+          "value": "FPS reported (85.47 in Tables 2 and 10; 85.4 in Table 11), but hardware, batch size, precision, and pre/post-processing conditions are not reported",
+          "evidence": "",
+          "location": "full text checked (Tables 2, 10, 11; Experiment > Training equipment and evaluation indicators)"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "no author code URL (only third-party Ultralytics link in References and Kaggle dataset links in Data availability)",
+          "evidence": "",
+          "location": "full text checked (Data availability, References)"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including back matter)"
+        }
+      },
+      "main_result": {
+        "model": "DSAT",
+        "map50": 83.14,
+        "map50_95": 47.37,
+        "baseline": "Model A (Resnet18 + DETR)",
+        "baseline_map50": 79.4,
+        "improvement_pp": 3.74,
+        "single_run": null,
+        "evidence": "E | B + SPPF-GhostConv(ours) | 20.56 | 60.9 | 83.14% | 47.37% | 85.47",
+        "location": "Table 10, Table 2, Table 5, Table 6, Table 8, Abstract"
+      }
+    },
+    {
+      "dataset": "GC10-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "3,570 images (2048x1000 pixels; expanded variant vs original 2,294), 10 classes, Kaggle link (alex000kim/gc10det)",
+          "evidence": "We evaluated our model using the GC10-DET steel defect dataset, which comprises 3,570 high-resolution industrial images (2048 × 1000 pixels) divided into training and validation sets in a 4:1 ratio.",
+          "location": "Result > Model performance on the GC10-DE dataset; Experiment > Dataset; Data availability"
+        },
+        "F02": {
+          "status": "reported",
+          "value": "train/val 4:1 (3,570 total; 2,856/714 implied; no test set defined)",
+          "evidence": "We evaluated our model using the GC10-DET steel defect dataset, which comprises 3,570 high-resolution industrial images (2048 × 1000 pixels) divided into training and validation sets in a 4:1 ratio.",
+          "location": "Result > Model performance on the GC10-DE dataset"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F05": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F07": {
+          "status": "ambiguous",
+          "value": "setup mentions 'validation on an independent test set', whereas GC10-DET is divided into training and validation sets (4:1) only; Tables 2, 3, 7, 9 do not name evaluated split",
+          "evidence": "We evaluated our model using the GC10-DET steel defect dataset, which comprises 3,570 high-resolution industrial images (2048 × 1000 pixels) divided into training and validation sets in a 4:1 ratio.",
+          "location": "Result > Model performance on the GC10-DE dataset; Experiment > Training equipment and evaluation indicators; Tables 2, 3, 7, 9"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "Result > Model performance on the GC10-DE dataset; Experiment > Training equipment and evaluation indicators"
+        },
+        "F09": {
+          "status": "reported",
+          "value": "640x640 (Size column for Ours in Table 7; training vs inference resolution not separately distinguished)",
+          "evidence": "Ours | RESNET18 | 640 × 640 | 79.61% | 0.6459 | 67.27% | 34.09%",
+          "location": "Result > Comparison experiment; Table 7"
+        },
+        "F10": {
+          "status": "reported",
+          "value": "300 training cycles (stated for DSAT on GC10-DET; baseline epochs not stated)",
+          "evidence": "After 300 training cycles, the model achieved a detection precision of 79.61% and a recall rate of 0.6459, with GIoU loss and L1 loss converging to 0.5542 and 0.3359, respectively (see Fig. 8 and Tables 2, 3).",
+          "location": "Result > Model performance on the GC10-DE dataset"
+        },
+        "F11": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F14": {
+          "status": "not_reported_in_paper",
+          "value": "not stated whether comparative methods in Tables 7 and 9 (carrying citations and Mask-R-CNN Size 512x250) were rerun or copied from literature",
+          "evidence": "",
+          "location": "full text checked (Comparison experiment; Tables 7 and 9)"
+        },
+        "F15": {
+          "status": "not_reported_in_paper",
+          "value": "FPS reported (142.86 in Table 2), but hardware, batch size, precision, and pre/post-processing conditions are not reported",
+          "evidence": "",
+          "location": "full text checked (Table 2; Experiment > Training equipment and evaluation indicators)"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "no author code URL (only third-party Ultralytics link in References and Kaggle dataset links in Data availability)",
+          "evidence": "",
+          "location": "full text checked (Data availability, References)"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including back matter)"
+        }
+      },
+      "main_result": {
+        "model": "DSAT",
+        "map50": 67.27,
+        "map50_95": 34.09,
+        "baseline": null,
+        "baseline_map50": null,
+        "improvement_pp": null,
+        "single_run": null,
+        "evidence": "Ours | RESNET18 | 640 × 640 | 79.61% | 0.6459 | 67.27% | 34.09%",
+        "location": "Table 7, Table 2, Table 9, Abstract"
+      }
+    }
+  ],
+  "code_links": [
+    "https://www.kaggle.com/datasets/alex000kim/gc10det",
+    "https://www.kaggle.com/datasets/kaustubhdikshit/neu-surface-defect-database",
+    "https://www.kaggle.com/datasets/sukmaadhiwijaya/welding-defect-object-detection",
+    "https://github.com/ultralytics/ultralytics"
+  ],
+  "coder_notes": "Re-coded by Gemini (Gemini 4 Hydrogen) on 2026-11-14. Numerous internal errors/inconsistencies in paper: (1) GC10-DET is frequently misspelled 'GC10-DE' and DSA is misspelled 'DAS'; (2) Table 2 precedes Table 1, Table 3 caption erroneously says 'six categories in the GC10-DE dataset' (table has 10), Table 4 caption erroneously says 'six categories in the NEU-DET dataset' (table shows Welding Defect: Bad Weld, Good Weld, Defect), and Table 1 reports Rolled-in_scale mAP@0.5:0.95 as 316% (likely typo for 31.6%); (3) Text before Table 9 claims Ours achieves the highest mAP@0.5 on GC10-DET at 65.27% and compares to CABF-YOLO (absent from Table 9), contradicting 67.27% in Table 9/Table 7/Table 2/Abstract and 72.0% for WSS-YOLO45 in Table 9; (4) Abstract calls Precision (92.55% / 79.61%) 'accuracy'; (5) Despite §'Training equipment and evaluation indicators', no GPU/CPU hardware, batch size, pretraining, seeds, or NEU-DET split are given; (6) On NEU-DET, Table 5 also lists RT-DETR (66.6%, +16.54 pp) called 'the baseline DETR model' in prose, whereas Table 10 uses Model A (Resnet18 + DETR, 79.40%, +3.74 pp) as the architectural base; on GC10-DET no single baseline is designated (Table 7 includes YOLOv5-S/M/L/X and Mask-R-CNN 65.3%; Table 9 includes WSS-YOLO 72.0%, PMSA-DETR 65.0%, YOLOv9 64.4%); (7) Closely related to parallel study PMC12604762 (idx 91, SH-DETR) sharing the same Kaggle links and Model A baseline, but distinct model architecture and results; (8) Kaggle and Ultralytics links are dataset/framework links only, not author code."
+}

@@ -1,0 +1,131 @@
+{
+  "idx": 379,
+  "pmcid": "PMC9785184",
+  "eligibility": "include",
+  "exclusion_code": "",
+  "eligibility_reason": "Original peer-reviewed study proposing a YOLOv5s-based multi-task object detection + semantic segmentation network evaluated on NEU-Seg bounding-box defect detection (mAP@0.5 in Table 6 & Fig. 6).",
+  "detector_family": "YOLOv5 (YOLOv5s multi-task detector + segmentation decoder)",
+  "is_preprint_or_version_note": "",
+  "datasets": [
+    {
+      "dataset": "NEU-DET",
+      "fields": {
+        "F01": {
+          "status": "ambiguous",
+          "value": "called NEU-Seg defect dataset [16] (K. Song and Y. Yan), 6 classes (Pa, In, Sc, Cr, Ri, Pt); total image count, image resolution, and dataset URL not reported",
+          "evidence": "The NEU-Seg defect dataset is a standardized, high-quality database collected by K. Song and Y. Yan [16] to solve the problem of automatic identification of hot-rolled steel strips.",
+          "location": "§5.1 Dataset"
+        },
+        "F02": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (§5.4 mentions 'same dataset partition' without split ratios or train/val/test image counts)"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no split random seed or sample partition files provided)"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no duplicate or near-duplicate check reported)"
+        },
+        "F05": {
+          "status": "reported",
+          "value": "backbone initialization parameters directly converted from well-pretrained YOLOv5",
+          "evidence": "the initialization parameters of the backbone are directly converted from yolov5, which has been well-pre-trained",
+          "location": "§5.2 Training Environment Parameters"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no checkpoint selection, early stopping, or threshold tuning criterion reported)"
+        },
+        "F07": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (evaluation split test vs val not specified)"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear (no validation split or checkpoint/threshold selection set reported)",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F09": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no input image resolution, resizing, or data augmentation pipeline reported)"
+        },
+        "F10": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (SGD optimizer, cosine annealing, and learning rate 1e-4 stated in §5.2, but total training epochs/iterations not reported)"
+        },
+        "F11": {
+          "status": "reported",
+          "value": "32",
+          "evidence": "All networks were trained using the SGD optimizer and cosine annealing method with a learning rate of 10−4 and a batch of 32 samples.",
+          "location": "§5.2 Training Environment Parameters"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no training random seed reported)"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no multiple runs, dispersion, SD, CI, or range reported)"
+        },
+        "F14": {
+          "status": "ambiguous",
+          "value": "mixed: Yolov5s and Faster-RCNN [64] appear rerun/visualized in Fig. 6 with Table 6 FPS on the authors' hardware, while He [64] and Hao [35] appear from prior publications",
+          "evidence": "As shown in Table 6, we compare our model with yolov5s, Faster-RCNN, DIN of Hao et al. [35], and DDN of He et al. [64]",
+          "location": "§5.5.1, Table 6 & Fig. 6"
+        },
+        "F15": {
+          "status": "ambiguous",
+          "value": "85.6 FPS (Yolov5s 160.5 FPS) in Table 6 & §6; §5.2 specifies Tesla-P100 16 GB GPU, but inference batch size, FP16/FP32 precision, input resolution, and NMS timing not specified",
+          "evidence": "The model achieved mIOU: 79.37%, mAP@0.5: 78.38%, and the detection speed reached 85.6 FPS on a single GPU.",
+          "location": "§6 Conclusions, Table 6 & §5.2"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "Data Availability Statement (states 'All data, models, and code generated or used during the study appear in the submitted article', no repo/URL)"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no weights, environment export, or repo)"
+        }
+      },
+      "main_result": {
+        "model": "Ours (YOLOv5s multi-task)",
+        "map50": 78.38,
+        "map50_95": null,
+        "baseline": "Yolov5s",
+        "baseline_map50": 77.69,
+        "improvement_pp": 0.69,
+        "single_run": null,
+        "evidence": "Our model benefits from the advantages of multi-task networks; the mAP metric is 0.69% higher than the original yolov5s.",
+        "location": "Table 6 & §5.5.1"
+      }
+    }
+  ],
+  "code_links": [],
+  "coder_notes": "Re-coded in full by Gemini 4 Hydrogen (2026-11-14) per Coding Manual v1.4. Prior regex extraction inserted placeholder baseline_map50=76.38 (+2.0 pp) and missed F01/F05/F14/F15. Paper evaluates bounding-box detection (mAP@0.5, Table 6 & Fig. 6) on NEU-Seg [16] (public NEU derivative; coded under NEU-DET per v1.0). Table 6 & §5.5.1 report Ours mAP@0.5=78.38% vs original Yolov5s 77.69% (+0.69 pp; note Introduction typo 78.97% conflicts with Table 6/Table 2 omega=0.6/§6 all reporting 78.38%). Single_run=null per v1.2."
+}

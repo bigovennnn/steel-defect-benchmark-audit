@@ -1,0 +1,2822 @@
+{
+  "description": "Per-run scalar micro-AP@0.5, instance recall@0.5 (conf>=0.25), and fixed-FPPI miss/escape rates extracted from raw per_image_test_{leaked,clean}.json (219 MB raw detections excluded from git).",
+  "n_runs": 127,
+  "runs": {
+    "k00_s0_C": {
+      "leak_micro": 84.14418859166209,
+      "leak_inst_rec": 80.0,
+      "clean_micro": 79.03818173500649,
+      "clean_inst_rec": 75.29411764705883,
+      "n_leak_img": 29,
+      "n_clean_img": 151,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.562981,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 38.18181818181819,
+          "leak_img_escape": 17.24137931034483,
+          "clean_inst_miss": 42.94117647058824,
+          "clean_img_escape": 23.841059602649008
+        },
+        "fppi_0.25": {
+          "tau": 0.4523895,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 36.36363636363637,
+          "leak_img_escape": 13.793103448275861,
+          "clean_inst_miss": 34.11764705882353,
+          "clean_img_escape": 17.880794701986755
+        }
+      }
+    },
+    "k00_s0_D25": {
+      "leak_micro": 82.159433301429,
+      "leak_inst_rec": 78.18181818181819,
+      "clean_micro": 80.39220643663572,
+      "clean_inst_rec": 74.70588235294117,
+      "n_leak_img": 29,
+      "n_clean_img": 151
+    },
+    "k00_s0_D50": {
+      "leak_micro": 83.41404772601207,
+      "leak_inst_rec": 76.36363636363637,
+      "clean_micro": 78.47463043438917,
+      "clean_inst_rec": 77.05882352941177,
+      "n_leak_img": 29,
+      "n_clean_img": 151
+    },
+    "k00_s0_D75": {
+      "leak_micro": 81.60637172548351,
+      "leak_inst_rec": 74.54545454545455,
+      "clean_micro": 77.50119374855254,
+      "clean_inst_rec": 75.88235294117646,
+      "n_leak_img": 29,
+      "n_clean_img": 151
+    },
+    "k00_s0_L": {
+      "leak_micro": 83.23604571169031,
+      "leak_inst_rec": 74.54545454545455,
+      "clean_micro": 76.62550037790984,
+      "clean_inst_rec": 73.82352941176471,
+      "n_leak_img": 29,
+      "n_clean_img": 151,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.488597,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 40.0,
+          "leak_img_escape": 17.24137931034483,
+          "clean_inst_miss": 48.82352941176471,
+          "clean_img_escape": 31.125827814569533
+        },
+        "fppi_0.25": {
+          "tau": 0.409333,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 30.909090909090907,
+          "leak_img_escape": 13.793103448275861,
+          "clean_inst_miss": 40.88235294117647,
+          "clean_img_escape": 23.841059602649008
+        }
+      }
+    },
+    "k00_s1_C": {
+      "leak_micro": 83.50489588900214,
+      "leak_inst_rec": 74.54545454545455,
+      "clean_micro": 80.59797456804192,
+      "clean_inst_rec": 76.76470588235294,
+      "n_leak_img": 29,
+      "n_clean_img": 151,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.532003,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 30.909090909090907,
+          "leak_img_escape": 10.344827586206897,
+          "clean_inst_miss": 42.64705882352941,
+          "clean_img_escape": 23.841059602649008
+        },
+        "fppi_0.25": {
+          "tau": 0.4444855,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 29.09090909090909,
+          "leak_img_escape": 10.344827586206897,
+          "clean_inst_miss": 35.588235294117645,
+          "clean_img_escape": 17.880794701986755
+        }
+      }
+    },
+    "k00_s1_D25": {
+      "leak_micro": 86.02098803308284,
+      "leak_inst_rec": 80.0,
+      "clean_micro": 79.74516759912112,
+      "clean_inst_rec": 77.05882352941177,
+      "n_leak_img": 29,
+      "n_clean_img": 151
+    },
+    "k00_s1_D50": {
+      "leak_micro": 83.3964723698366,
+      "leak_inst_rec": 76.36363636363637,
+      "clean_micro": 79.57566268145744,
+      "clean_inst_rec": 77.05882352941177,
+      "n_leak_img": 29,
+      "n_clean_img": 151
+    },
+    "k00_s1_D75": {
+      "leak_micro": 86.65332804898546,
+      "leak_inst_rec": 80.0,
+      "clean_micro": 79.67070097485842,
+      "clean_inst_rec": 79.70588235294119,
+      "n_leak_img": 29,
+      "n_clean_img": 151
+    },
+    "k00_s1_L": {
+      "leak_micro": 85.01171537402561,
+      "leak_inst_rec": 78.18181818181819,
+      "clean_micro": 81.30091096528912,
+      "clean_inst_rec": 78.52941176470588,
+      "n_leak_img": 29,
+      "n_clean_img": 151,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5304335,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 34.54545454545455,
+          "leak_img_escape": 17.24137931034483,
+          "clean_inst_miss": 40.588235294117645,
+          "clean_img_escape": 23.841059602649008
+        },
+        "fppi_0.25": {
+          "tau": 0.46518499999999996,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 27.27272727272727,
+          "leak_img_escape": 10.344827586206897,
+          "clean_inst_miss": 36.76470588235294,
+          "clean_img_escape": 19.867549668874172
+        }
+      }
+    },
+    "k00_s2_C": {
+      "leak_micro": 84.63123466050722,
+      "leak_inst_rec": 78.18181818181819,
+      "clean_micro": 79.3533610980399,
+      "clean_inst_rec": 76.17647058823529,
+      "n_leak_img": 29,
+      "n_clean_img": 151,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5223685,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 30.909090909090907,
+          "leak_img_escape": 13.793103448275861,
+          "clean_inst_miss": 41.470588235294116,
+          "clean_img_escape": 23.841059602649008
+        },
+        "fppi_0.25": {
+          "tau": 0.43770149999999997,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 27.27272727272727,
+          "leak_img_escape": 13.793103448275861,
+          "clean_inst_miss": 35.29411764705882,
+          "clean_img_escape": 18.543046357615893
+        }
+      }
+    },
+    "k00_s2_D25": {
+      "leak_micro": 82.26096055477899,
+      "leak_inst_rec": 74.54545454545455,
+      "clean_micro": 80.3188637362063,
+      "clean_inst_rec": 75.58823529411765,
+      "n_leak_img": 29,
+      "n_clean_img": 151
+    },
+    "k00_s2_D50": {
+      "leak_micro": 81.78663389624344,
+      "leak_inst_rec": 74.54545454545455,
+      "clean_micro": 80.09331726809216,
+      "clean_inst_rec": 77.64705882352942,
+      "n_leak_img": 29,
+      "n_clean_img": 151
+    },
+    "k00_s2_D75": {
+      "leak_micro": 85.21192137956673,
+      "leak_inst_rec": 76.36363636363637,
+      "clean_micro": 79.54779089872262,
+      "clean_inst_rec": 75.58823529411765,
+      "n_leak_img": 29,
+      "n_clean_img": 151
+    },
+    "k00_s2_L": {
+      "leak_micro": 87.08286352389892,
+      "leak_inst_rec": 81.81818181818183,
+      "clean_micro": 78.99335841035769,
+      "clean_inst_rec": 77.3529411764706,
+      "n_leak_img": 29,
+      "n_clean_img": 151,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.518968,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 25.454545454545453,
+          "leak_img_escape": 6.896551724137931,
+          "clean_inst_miss": 40.88235294117647,
+          "clean_img_escape": 18.543046357615893
+        },
+        "fppi_0.25": {
+          "tau": 0.444315,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 23.636363636363633,
+          "leak_img_escape": 6.896551724137931,
+          "clean_inst_miss": 35.588235294117645,
+          "clean_img_escape": 16.55629139072848
+        }
+      }
+    },
+    "k00_s3_C": {
+      "leak_micro": 81.96935289252228,
+      "leak_inst_rec": 76.36363636363637,
+      "clean_micro": 78.84484055660833,
+      "clean_inst_rec": 76.76470588235294,
+      "n_leak_img": 29,
+      "n_clean_img": 151,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5479995,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 38.18181818181819,
+          "leak_img_escape": 13.793103448275861,
+          "clean_inst_miss": 42.352941176470594,
+          "clean_img_escape": 24.503311258278146
+        },
+        "fppi_0.25": {
+          "tau": 0.48499950000000003,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 36.36363636363637,
+          "leak_img_escape": 10.344827586206897,
+          "clean_inst_miss": 38.23529411764706,
+          "clean_img_escape": 21.192052980132452
+        }
+      }
+    },
+    "k00_s3_L": {
+      "leak_micro": 81.0244952832844,
+      "leak_inst_rec": 70.9090909090909,
+      "clean_micro": 77.08019745836862,
+      "clean_inst_rec": 70.0,
+      "n_leak_img": 29,
+      "n_clean_img": 151,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.486476,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 38.18181818181819,
+          "leak_img_escape": 17.24137931034483,
+          "clean_inst_miss": 44.11764705882353,
+          "clean_img_escape": 29.13907284768212
+        },
+        "fppi_0.25": {
+          "tau": 0.427736,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 36.36363636363637,
+          "leak_img_escape": 17.24137931034483,
+          "clean_inst_miss": 41.17647058823529,
+          "clean_img_escape": 25.165562913907287
+        }
+      }
+    },
+    "k00_s4_C": {
+      "leak_micro": 85.66984324613297,
+      "leak_inst_rec": 78.18181818181819,
+      "clean_micro": 78.72821165608221,
+      "clean_inst_rec": 75.29411764705883,
+      "n_leak_img": 29,
+      "n_clean_img": 151,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5389775,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 29.09090909090909,
+          "leak_img_escape": 6.896551724137931,
+          "clean_inst_miss": 43.23529411764706,
+          "clean_img_escape": 25.82781456953642
+        },
+        "fppi_0.25": {
+          "tau": 0.4464285,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 25.454545454545453,
+          "leak_img_escape": 6.896551724137931,
+          "clean_inst_miss": 37.35294117647059,
+          "clean_img_escape": 20.52980132450331
+        }
+      }
+    },
+    "k00_s4_L": {
+      "leak_micro": 87.22833645664923,
+      "leak_inst_rec": 81.81818181818183,
+      "clean_micro": 79.11318682484631,
+      "clean_inst_rec": 75.58823529411765,
+      "n_leak_img": 29,
+      "n_clean_img": 151,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.519826,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 29.09090909090909,
+          "leak_img_escape": 10.344827586206897,
+          "clean_inst_miss": 42.05882352941176,
+          "clean_img_escape": 21.85430463576159
+        },
+        "fppi_0.25": {
+          "tau": 0.451169,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 25.454545454545453,
+          "leak_img_escape": 10.344827586206897,
+          "clean_inst_miss": 38.23529411764706,
+          "clean_img_escape": 19.205298013245034
+        }
+      }
+    },
+    "k01_s0_C": {
+      "leak_micro": 77.01616528384349,
+      "leak_inst_rec": 75.75757575757575,
+      "clean_micro": 72.31692829236457,
+      "clean_inst_rec": 68.34733893557423,
+      "n_leak_img": 31,
+      "n_clean_img": 149,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5986835,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 42.42424242424242,
+          "leak_img_escape": 16.129032258064516,
+          "clean_inst_miss": 53.221288515406165,
+          "clean_img_escape": 32.21476510067114
+        },
+        "fppi_0.25": {
+          "tau": 0.5282344999999999,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 37.878787878787875,
+          "leak_img_escape": 16.129032258064516,
+          "clean_inst_miss": 46.21848739495798,
+          "clean_img_escape": 26.174496644295303
+        }
+      }
+    },
+    "k01_s0_D25": {
+      "leak_micro": 85.10327070112311,
+      "leak_inst_rec": 78.78787878787878,
+      "clean_micro": 73.25489980463219,
+      "clean_inst_rec": 65.82633053221288,
+      "n_leak_img": 31,
+      "n_clean_img": 149
+    },
+    "k01_s0_D50": {
+      "leak_micro": 81.67059369861012,
+      "leak_inst_rec": 75.75757575757575,
+      "clean_micro": 71.00831003230907,
+      "clean_inst_rec": 64.14565826330532,
+      "n_leak_img": 31,
+      "n_clean_img": 149
+    },
+    "k01_s0_D75": {
+      "leak_micro": 84.6355614763726,
+      "leak_inst_rec": 83.33333333333334,
+      "clean_micro": 73.3756876642366,
+      "clean_inst_rec": 68.0672268907563,
+      "n_leak_img": 31,
+      "n_clean_img": 149
+    },
+    "k01_s0_L": {
+      "leak_micro": 81.1083795278417,
+      "leak_inst_rec": 81.81818181818183,
+      "clean_micro": 70.27687211551239,
+      "clean_inst_rec": 62.18487394957983,
+      "n_leak_img": 31,
+      "n_clean_img": 149,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.542724,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 36.36363636363637,
+          "leak_img_escape": 16.129032258064516,
+          "clean_inst_miss": 52.38095238095239,
+          "clean_img_escape": 31.543624161073826
+        },
+        "fppi_0.25": {
+          "tau": 0.467907,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 33.333333333333336,
+          "leak_img_escape": 12.903225806451612,
+          "clean_inst_miss": 47.33893557422969,
+          "clean_img_escape": 28.187919463087248
+        }
+      }
+    },
+    "k01_s1_C": {
+      "leak_micro": 85.30254762096041,
+      "leak_inst_rec": 75.75757575757575,
+      "clean_micro": 73.02145712418418,
+      "clean_inst_rec": 66.66666666666666,
+      "n_leak_img": 31,
+      "n_clean_img": 149,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5555695,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 36.36363636363637,
+          "leak_img_escape": 9.67741935483871,
+          "clean_inst_miss": 50.42016806722689,
+          "clean_img_escape": 32.88590604026846
+        },
+        "fppi_0.25": {
+          "tau": 0.5059104999999999,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 31.818181818181824,
+          "leak_img_escape": 9.67741935483871,
+          "clean_inst_miss": 47.61904761904761,
+          "clean_img_escape": 29.53020134228188
+        }
+      }
+    },
+    "k01_s1_D25": {
+      "leak_micro": 83.22855283752108,
+      "leak_inst_rec": 80.3030303030303,
+      "clean_micro": 72.78634887403356,
+      "clean_inst_rec": 67.50700280112045,
+      "n_leak_img": 31,
+      "n_clean_img": 149
+    },
+    "k01_s1_D50": {
+      "leak_micro": 80.61643468869445,
+      "leak_inst_rec": 74.24242424242425,
+      "clean_micro": 70.02482730154375,
+      "clean_inst_rec": 62.745098039215684,
+      "n_leak_img": 31,
+      "n_clean_img": 149
+    },
+    "k01_s1_D75": {
+      "leak_micro": 83.5379034191509,
+      "leak_inst_rec": 78.78787878787878,
+      "clean_micro": 73.24302586506563,
+      "clean_inst_rec": 65.82633053221288,
+      "n_leak_img": 31,
+      "n_clean_img": 149
+    },
+    "k01_s1_L": {
+      "leak_micro": 85.17589781733417,
+      "leak_inst_rec": 78.78787878787878,
+      "clean_micro": 72.91827796891127,
+      "clean_inst_rec": 68.34733893557423,
+      "n_leak_img": 31,
+      "n_clean_img": 149,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5893915000000001,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 37.878787878787875,
+          "leak_img_escape": 16.129032258064516,
+          "clean_inst_miss": 53.221288515406165,
+          "clean_img_escape": 32.21476510067114
+        },
+        "fppi_0.25": {
+          "tau": 0.481099,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 33.333333333333336,
+          "leak_img_escape": 6.451612903225806,
+          "clean_inst_miss": 45.09803921568627,
+          "clean_img_escape": 25.503355704697988
+        }
+      }
+    },
+    "k01_s2_C": {
+      "leak_micro": 84.16115460095574,
+      "leak_inst_rec": 77.27272727272727,
+      "clean_micro": 71.37751474612108,
+      "clean_inst_rec": 66.1064425770308,
+      "n_leak_img": 31,
+      "n_clean_img": 149,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5533764999999999,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 36.36363636363637,
+          "leak_img_escape": 9.67741935483871,
+          "clean_inst_miss": 52.100840336134446,
+          "clean_img_escape": 30.87248322147651
+        },
+        "fppi_0.25": {
+          "tau": 0.4756455,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 31.818181818181824,
+          "leak_img_escape": 3.225806451612903,
+          "clean_inst_miss": 47.05882352941176,
+          "clean_img_escape": 26.845637583892618
+        }
+      }
+    },
+    "k01_s2_D25": {
+      "leak_micro": 80.37006803533733,
+      "leak_inst_rec": 75.75757575757575,
+      "clean_micro": 69.53960497027954,
+      "clean_inst_rec": 60.78431372549019,
+      "n_leak_img": 31,
+      "n_clean_img": 149
+    },
+    "k01_s2_D50": {
+      "leak_micro": 83.45079512810274,
+      "leak_inst_rec": 77.27272727272727,
+      "clean_micro": 70.06670567957144,
+      "clean_inst_rec": 64.42577030812325,
+      "n_leak_img": 31,
+      "n_clean_img": 149
+    },
+    "k01_s2_D75": {
+      "leak_micro": 83.11118276364698,
+      "leak_inst_rec": 78.78787878787878,
+      "clean_micro": 74.08059270700453,
+      "clean_inst_rec": 69.187675070028,
+      "n_leak_img": 31,
+      "n_clean_img": 149
+    },
+    "k01_s2_L": {
+      "leak_micro": 84.5779633345807,
+      "leak_inst_rec": 78.78787878787878,
+      "clean_micro": 73.44064220844753,
+      "clean_inst_rec": 66.66666666666666,
+      "n_leak_img": 31,
+      "n_clean_img": 149,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5577345,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 34.84848484848485,
+          "leak_img_escape": 9.67741935483871,
+          "clean_inst_miss": 51.540616246498594,
+          "clean_img_escape": 32.21476510067114
+        },
+        "fppi_0.25": {
+          "tau": 0.473239,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 31.818181818181824,
+          "leak_img_escape": 9.67741935483871,
+          "clean_inst_miss": 44.817927170868344,
+          "clean_img_escape": 27.516778523489933
+        }
+      }
+    },
+    "k01_s3_C": {
+      "leak_micro": 82.18579116275895,
+      "leak_inst_rec": 77.27272727272727,
+      "clean_micro": 74.73714366719982,
+      "clean_inst_rec": 67.22689075630252,
+      "n_leak_img": 31,
+      "n_clean_img": 149,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5207545,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 39.39393939393939,
+          "leak_img_escape": 19.35483870967742,
+          "clean_inst_miss": 49.299719887955185,
+          "clean_img_escape": 31.543624161073826
+        },
+        "fppi_0.25": {
+          "tau": 0.4325365,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 31.818181818181824,
+          "leak_img_escape": 6.451612903225806,
+          "clean_inst_miss": 43.417366946778714,
+          "clean_img_escape": 24.161073825503358
+        }
+      }
+    },
+    "k01_s3_L": {
+      "leak_micro": 85.35803023711554,
+      "leak_inst_rec": 78.78787878787878,
+      "clean_micro": 70.41408994730743,
+      "clean_inst_rec": 61.62464985994398,
+      "n_leak_img": 31,
+      "n_clean_img": 149,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.489441,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 36.36363636363637,
+          "leak_img_escape": 9.67741935483871,
+          "clean_inst_miss": 53.50140056022409,
+          "clean_img_escape": 36.241610738255034
+        },
+        "fppi_0.25": {
+          "tau": 0.417824,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 30.303030303030297,
+          "leak_img_escape": 6.451612903225806,
+          "clean_inst_miss": 48.179271708683466,
+          "clean_img_escape": 28.859060402684566
+        }
+      }
+    },
+    "k01_s4_C": {
+      "leak_micro": 81.24262139420283,
+      "leak_inst_rec": 77.27272727272727,
+      "clean_micro": 72.0210162130625,
+      "clean_inst_rec": 66.38655462184873,
+      "n_leak_img": 31,
+      "n_clean_img": 149,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5196354999999999,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 37.878787878787875,
+          "leak_img_escape": 6.451612903225806,
+          "clean_inst_miss": 53.50140056022409,
+          "clean_img_escape": 34.899328859060404
+        },
+        "fppi_0.25": {
+          "tau": 0.44092699999999996,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 33.333333333333336,
+          "leak_img_escape": 6.451612903225806,
+          "clean_inst_miss": 45.378151260504204,
+          "clean_img_escape": 26.174496644295303
+        }
+      }
+    },
+    "k01_s4_L": {
+      "leak_micro": 82.19781185705268,
+      "leak_inst_rec": 78.78787878787878,
+      "clean_micro": 71.65191796939247,
+      "clean_inst_rec": 63.58543417366946,
+      "n_leak_img": 31,
+      "n_clean_img": 149,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.49665349999999997,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 33.333333333333336,
+          "leak_img_escape": 6.451612903225806,
+          "clean_inst_miss": 51.26050420168067,
+          "clean_img_escape": 32.88590604026846
+        },
+        "fppi_0.25": {
+          "tau": 0.431489,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 30.303030303030297,
+          "leak_img_escape": 6.451612903225806,
+          "clean_inst_miss": 46.778711484593835,
+          "clean_img_escape": 28.187919463087248
+        }
+      }
+    },
+    "k02_s0_C": {
+      "leak_micro": 70.71759509122012,
+      "leak_inst_rec": 60.65573770491803,
+      "clean_micro": 75.04272079123923,
+      "clean_inst_rec": 71.42857142857143,
+      "n_leak_img": 29,
+      "n_clean_img": 151,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.55846,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 50.81967213114754,
+          "leak_img_escape": 20.689655172413794,
+          "clean_inst_miss": 48.24797843665768,
+          "clean_img_escape": 27.81456953642384
+        },
+        "fppi_0.25": {
+          "tau": 0.48568100000000003,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 44.26229508196722,
+          "leak_img_escape": 13.793103448275861,
+          "clean_inst_miss": 42.31805929919138,
+          "clean_img_escape": 23.841059602649008
+        }
+      }
+    },
+    "k02_s0_D25": {
+      "leak_micro": 71.95169467244355,
+      "leak_inst_rec": 70.49180327868852,
+      "clean_micro": 73.71668446099102,
+      "clean_inst_rec": 71.15902964959568,
+      "n_leak_img": 29,
+      "n_clean_img": 151
+    },
+    "k02_s0_D50": {
+      "leak_micro": 77.25951176689996,
+      "leak_inst_rec": 68.85245901639344,
+      "clean_micro": 74.0233834655186,
+      "clean_inst_rec": 70.88948787061994,
+      "n_leak_img": 29,
+      "n_clean_img": 151
+    },
+    "k02_s0_D75": {
+      "leak_micro": 81.24304904810705,
+      "leak_inst_rec": 70.49180327868852,
+      "clean_micro": 75.79048366697694,
+      "clean_inst_rec": 74.12398921832884,
+      "n_leak_img": 29,
+      "n_clean_img": 151
+    },
+    "k02_s0_L": {
+      "leak_micro": 77.53972017148989,
+      "leak_inst_rec": 72.1311475409836,
+      "clean_micro": 74.67618665514931,
+      "clean_inst_rec": 70.35040431266847,
+      "n_leak_img": 29,
+      "n_clean_img": 151,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5343565,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 47.540983606557376,
+          "leak_img_escape": 20.689655172413794,
+          "clean_inst_miss": 47.97843665768195,
+          "clean_img_escape": 29.13907284768212
+        },
+        "fppi_0.25": {
+          "tau": 0.439905,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 37.704918032786885,
+          "leak_img_escape": 10.344827586206897,
+          "clean_inst_miss": 42.04851752021563,
+          "clean_img_escape": 24.503311258278146
+        }
+      }
+    },
+    "k02_s1_C": {
+      "leak_micro": 74.630839050054,
+      "leak_inst_rec": 68.85245901639344,
+      "clean_micro": 72.46910503206851,
+      "clean_inst_rec": 70.08086253369272,
+      "n_leak_img": 29,
+      "n_clean_img": 151,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5366435,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 44.26229508196722,
+          "leak_img_escape": 17.24137931034483,
+          "clean_inst_miss": 50.13477088948788,
+          "clean_img_escape": 28.47682119205298
+        },
+        "fppi_0.25": {
+          "tau": 0.45545599999999997,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 44.26229508196722,
+          "leak_img_escape": 17.24137931034483,
+          "clean_inst_miss": 43.39622641509434,
+          "clean_img_escape": 23.841059602649008
+        }
+      }
+    },
+    "k02_s1_D25": {
+      "leak_micro": 71.55106610008278,
+      "leak_inst_rec": 65.57377049180327,
+      "clean_micro": 76.08425429050222,
+      "clean_inst_rec": 74.12398921832884,
+      "n_leak_img": 29,
+      "n_clean_img": 151
+    },
+    "k02_s1_D50": {
+      "leak_micro": 78.53449592250725,
+      "leak_inst_rec": 72.1311475409836,
+      "clean_micro": 74.57065708271465,
+      "clean_inst_rec": 73.58490566037736,
+      "n_leak_img": 29,
+      "n_clean_img": 151
+    },
+    "k02_s1_D75": {
+      "leak_micro": 77.23291080979978,
+      "leak_inst_rec": 68.85245901639344,
+      "clean_micro": 73.56812585296744,
+      "clean_inst_rec": 71.15902964959568,
+      "n_leak_img": 29,
+      "n_clean_img": 151
+    },
+    "k02_s1_L": {
+      "leak_micro": 80.23917404601923,
+      "leak_inst_rec": 70.49180327868852,
+      "clean_micro": 75.17923491023771,
+      "clean_inst_rec": 71.96765498652292,
+      "n_leak_img": 29,
+      "n_clean_img": 151,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5215825000000001,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 40.98360655737705,
+          "leak_img_escape": 10.344827586206897,
+          "clean_inst_miss": 48.24797843665768,
+          "clean_img_escape": 25.82781456953642
+        },
+        "fppi_0.25": {
+          "tau": 0.446137,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 37.704918032786885,
+          "leak_img_escape": 10.344827586206897,
+          "clean_inst_miss": 41.77897574123989,
+          "clean_img_escape": 21.192052980132452
+        }
+      }
+    },
+    "k02_s2_C": {
+      "leak_micro": 70.17040961645516,
+      "leak_inst_rec": 62.295081967213115,
+      "clean_micro": 73.63420445682098,
+      "clean_inst_rec": 70.61994609164421,
+      "n_leak_img": 29,
+      "n_clean_img": 151,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5340865,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 49.18032786885246,
+          "leak_img_escape": 20.689655172413794,
+          "clean_inst_miss": 50.13477088948788,
+          "clean_img_escape": 25.82781456953642
+        },
+        "fppi_0.25": {
+          "tau": 0.44884650000000004,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 44.26229508196722,
+          "leak_img_escape": 13.793103448275861,
+          "clean_inst_miss": 41.77897574123989,
+          "clean_img_escape": 21.192052980132452
+        }
+      }
+    },
+    "k02_s2_D25": {
+      "leak_micro": 70.35012022388804,
+      "leak_inst_rec": 63.934426229508205,
+      "clean_micro": 76.82968296219863,
+      "clean_inst_rec": 73.58490566037736,
+      "n_leak_img": 29,
+      "n_clean_img": 151
+    },
+    "k02_s2_D50": {
+      "leak_micro": 76.93875674393279,
+      "leak_inst_rec": 68.85245901639344,
+      "clean_micro": 78.32356887955882,
+      "clean_inst_rec": 75.47169811320755,
+      "n_leak_img": 29,
+      "n_clean_img": 151
+    },
+    "k02_s2_D75": {
+      "leak_micro": 75.0435169978481,
+      "leak_inst_rec": 68.85245901639344,
+      "clean_micro": 76.07198893801372,
+      "clean_inst_rec": 71.69811320754717,
+      "n_leak_img": 29,
+      "n_clean_img": 151
+    },
+    "k02_s2_L": {
+      "leak_micro": 77.14730635006421,
+      "leak_inst_rec": 68.85245901639344,
+      "clean_micro": 74.60862216108019,
+      "clean_inst_rec": 72.50673854447439,
+      "n_leak_img": 29,
+      "n_clean_img": 151,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5821825,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 47.540983606557376,
+          "leak_img_escape": 13.793103448275861,
+          "clean_inst_miss": 51.482479784366575,
+          "clean_img_escape": 28.47682119205298
+        },
+        "fppi_0.25": {
+          "tau": 0.4885935,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 37.704918032786885,
+          "leak_img_escape": 6.896551724137931,
+          "clean_inst_miss": 40.700808625336926,
+          "clean_img_escape": 20.52980132450331
+        }
+      }
+    },
+    "k02_s3_C": {
+      "leak_micro": 69.76558358806356,
+      "leak_inst_rec": 60.65573770491803,
+      "clean_micro": 71.91044289773691,
+      "clean_inst_rec": 67.9245283018868,
+      "n_leak_img": 29,
+      "n_clean_img": 151,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5511820000000001,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 54.0983606557377,
+          "leak_img_escape": 24.137931034482758,
+          "clean_inst_miss": 56.06469002695418,
+          "clean_img_escape": 35.76158940397351
+        },
+        "fppi_0.25": {
+          "tau": 0.44146450000000004,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 49.18032786885246,
+          "leak_img_escape": 17.24137931034483,
+          "clean_inst_miss": 45.82210242587601,
+          "clean_img_escape": 29.80132450331126
+        }
+      }
+    },
+    "k02_s3_L": {
+      "leak_micro": 74.52377340696482,
+      "leak_inst_rec": 63.934426229508205,
+      "clean_micro": 69.49099692187319,
+      "clean_inst_rec": 66.0377358490566,
+      "n_leak_img": 29,
+      "n_clean_img": 151,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.4905585,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 44.26229508196722,
+          "leak_img_escape": 17.24137931034483,
+          "clean_inst_miss": 53.09973045822103,
+          "clean_img_escape": 31.125827814569533
+        },
+        "fppi_0.25": {
+          "tau": 0.402641,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 39.34426229508197,
+          "leak_img_escape": 10.344827586206897,
+          "clean_inst_miss": 43.93530997304582,
+          "clean_img_escape": 24.503311258278146
+        }
+      }
+    },
+    "k02_s4_C": {
+      "leak_micro": 74.00799813021132,
+      "leak_inst_rec": 63.934426229508205,
+      "clean_micro": 75.00594527882282,
+      "clean_inst_rec": 73.31536388140162,
+      "n_leak_img": 29,
+      "n_clean_img": 151,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.525157,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 47.540983606557376,
+          "leak_img_escape": 17.24137931034483,
+          "clean_inst_miss": 46.36118598382749,
+          "clean_img_escape": 25.165562913907287
+        },
+        "fppi_0.25": {
+          "tau": 0.435489,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 42.622950819672134,
+          "leak_img_escape": 13.793103448275861,
+          "clean_inst_miss": 39.8921832884097,
+          "clean_img_escape": 17.880794701986755
+        }
+      }
+    },
+    "k02_s4_L": {
+      "leak_micro": 77.13771771721781,
+      "leak_inst_rec": 67.21311475409836,
+      "clean_micro": 74.25180273357115,
+      "clean_inst_rec": 72.77628032345014,
+      "n_leak_img": 29,
+      "n_clean_img": 151,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5570714999999999,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 44.26229508196722,
+          "leak_img_escape": 13.793103448275861,
+          "clean_inst_miss": 47.97843665768195,
+          "clean_img_escape": 27.81456953642384
+        },
+        "fppi_0.25": {
+          "tau": 0.481889,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 42.622950819672134,
+          "leak_img_escape": 10.344827586206897,
+          "clean_inst_miss": 40.700808625336926,
+          "clean_img_escape": 19.867549668874172
+        }
+      }
+    },
+    "k03_s0_C": {
+      "leak_micro": 85.1083671247562,
+      "leak_inst_rec": 80.26315789473685,
+      "clean_micro": 74.0696547126393,
+      "clean_inst_rec": 70.05649717514125,
+      "n_leak_img": 30,
+      "n_clean_img": 150,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5852919999999999,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 34.210526315789465,
+          "leak_img_escape": 16.666666666666664,
+          "clean_inst_miss": 47.740112994350284,
+          "clean_img_escape": 33.33333333333333
+        },
+        "fppi_0.25": {
+          "tau": 0.5263065,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 32.89473684210527,
+          "leak_img_escape": 13.333333333333334,
+          "clean_inst_miss": 44.91525423728814,
+          "clean_img_escape": 30.0
+        }
+      }
+    },
+    "k03_s0_L": {
+      "leak_micro": 84.4874444442579,
+      "leak_inst_rec": 77.63157894736842,
+      "clean_micro": 71.60294828804622,
+      "clean_inst_rec": 67.51412429378531,
+      "n_leak_img": 30,
+      "n_clean_img": 150,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.516071,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 30.263157894736846,
+          "leak_img_escape": 10.0,
+          "clean_inst_miss": 50.28248587570621,
+          "clean_img_escape": 34.0
+        },
+        "fppi_0.25": {
+          "tau": 0.4431045,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 26.315789473684216,
+          "leak_img_escape": 10.0,
+          "clean_inst_miss": 45.76271186440678,
+          "clean_img_escape": 29.333333333333332
+        }
+      }
+    },
+    "k03_s1_C": {
+      "leak_micro": 81.78257989726113,
+      "leak_inst_rec": 76.31578947368422,
+      "clean_micro": 72.43810878800525,
+      "clean_inst_rec": 69.77401129943502,
+      "n_leak_img": 30,
+      "n_clean_img": 150,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5044335,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 36.8421052631579,
+          "leak_img_escape": 13.333333333333334,
+          "clean_inst_miss": 49.43502824858758,
+          "clean_img_escape": 32.666666666666664
+        },
+        "fppi_0.25": {
+          "tau": 0.43266550000000004,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 28.947368421052634,
+          "leak_img_escape": 13.333333333333334,
+          "clean_inst_miss": 43.78531073446328,
+          "clean_img_escape": 26.666666666666668
+        }
+      }
+    },
+    "k03_s1_L": {
+      "leak_micro": 87.15088078894432,
+      "leak_inst_rec": 81.57894736842105,
+      "clean_micro": 74.36762218319204,
+      "clean_inst_rec": 70.05649717514125,
+      "n_leak_img": 30,
+      "n_clean_img": 150,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.556249,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 25.0,
+          "leak_img_escape": 10.0,
+          "clean_inst_miss": 46.045197740113,
+          "clean_img_escape": 30.0
+        },
+        "fppi_0.25": {
+          "tau": 0.48231,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 22.368421052631582,
+          "leak_img_escape": 6.666666666666667,
+          "clean_inst_miss": 40.67796610169492,
+          "clean_img_escape": 24.0
+        }
+      }
+    },
+    "k03_s2_C": {
+      "leak_micro": 86.5609089379997,
+      "leak_inst_rec": 84.21052631578947,
+      "clean_micro": 72.28907015641813,
+      "clean_inst_rec": 67.2316384180791,
+      "n_leak_img": 30,
+      "n_clean_img": 150,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5805545,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 32.89473684210527,
+          "leak_img_escape": 10.0,
+          "clean_inst_miss": 52.542372881355924,
+          "clean_img_escape": 37.333333333333336
+        },
+        "fppi_0.25": {
+          "tau": 0.49097199999999996,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 26.315789473684216,
+          "leak_img_escape": 6.666666666666667,
+          "clean_inst_miss": 47.45762711864406,
+          "clean_img_escape": 32.0
+        }
+      }
+    },
+    "k03_s2_L": {
+      "leak_micro": 87.92895916610115,
+      "leak_inst_rec": 82.89473684210526,
+      "clean_micro": 73.5812354502544,
+      "clean_inst_rec": 71.1864406779661,
+      "n_leak_img": 30,
+      "n_clean_img": 150,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.59398,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 26.315789473684216,
+          "leak_img_escape": 10.0,
+          "clean_inst_miss": 49.43502824858758,
+          "clean_img_escape": 32.666666666666664
+        },
+        "fppi_0.25": {
+          "tau": 0.49508399999999997,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 23.684210526315784,
+          "leak_img_escape": 10.0,
+          "clean_inst_miss": 43.220338983050844,
+          "clean_img_escape": 27.333333333333332
+        }
+      }
+    },
+    "k03_s3_C": {
+      "leak_micro": 84.02428300681551,
+      "leak_inst_rec": 77.63157894736842,
+      "clean_micro": 73.71053126385259,
+      "clean_inst_rec": 69.77401129943502,
+      "n_leak_img": 30,
+      "n_clean_img": 150,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.590568,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 35.526315789473685,
+          "leak_img_escape": 13.333333333333334,
+          "clean_inst_miss": 48.0225988700565,
+          "clean_img_escape": 30.0
+        },
+        "fppi_0.25": {
+          "tau": 0.4557595,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 25.0,
+          "leak_img_escape": 6.666666666666667,
+          "clean_inst_miss": 40.112994350282484,
+          "clean_img_escape": 23.333333333333332
+        }
+      }
+    },
+    "k03_s3_L": {
+      "leak_micro": 87.07757940826242,
+      "leak_inst_rec": 80.26315789473685,
+      "clean_micro": 73.18969999834326,
+      "clean_inst_rec": 70.62146892655367,
+      "n_leak_img": 30,
+      "n_clean_img": 150,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5930625,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 31.57894736842105,
+          "leak_img_escape": 10.0,
+          "clean_inst_miss": 49.152542372881356,
+          "clean_img_escape": 33.33333333333333
+        },
+        "fppi_0.25": {
+          "tau": 0.485256,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 27.631578947368418,
+          "leak_img_escape": 10.0,
+          "clean_inst_miss": 42.93785310734464,
+          "clean_img_escape": 28.000000000000004
+        }
+      }
+    },
+    "k03_s4_C": {
+      "leak_micro": 84.36298638599693,
+      "leak_inst_rec": 80.26315789473685,
+      "clean_micro": 73.57486219675205,
+      "clean_inst_rec": 68.92655367231639,
+      "n_leak_img": 30,
+      "n_clean_img": 150,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.561851,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 30.263157894736846,
+          "leak_img_escape": 6.666666666666667,
+          "clean_inst_miss": 48.0225988700565,
+          "clean_img_escape": 34.0
+        },
+        "fppi_0.25": {
+          "tau": 0.496193,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 28.947368421052634,
+          "leak_img_escape": 6.666666666666667,
+          "clean_inst_miss": 43.220338983050844,
+          "clean_img_escape": 28.666666666666668
+        }
+      }
+    },
+    "k03_s4_L": {
+      "leak_micro": 85.79256982876674,
+      "leak_inst_rec": 81.57894736842105,
+      "clean_micro": 74.60078370693407,
+      "clean_inst_rec": 69.2090395480226,
+      "n_leak_img": 30,
+      "n_clean_img": 150,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5747635,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 27.631578947368418,
+          "leak_img_escape": 10.0,
+          "clean_inst_miss": 48.58757062146892,
+          "clean_img_escape": 32.666666666666664
+        },
+        "fppi_0.25": {
+          "tau": 0.4903225,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 22.368421052631582,
+          "leak_img_escape": 6.666666666666667,
+          "clean_inst_miss": 44.067796610169495,
+          "clean_img_escape": 29.333333333333332
+        }
+      }
+    },
+    "k04_s0_C": {
+      "leak_micro": 83.44389373529515,
+      "leak_inst_rec": 80.0,
+      "clean_micro": 74.21432692902368,
+      "clean_inst_rec": 71.09144542772862,
+      "n_leak_img": 31,
+      "n_clean_img": 149,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5917185,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 42.85714285714286,
+          "leak_img_escape": 16.129032258064516,
+          "clean_inst_miss": 53.392330383480825,
+          "clean_img_escape": 32.88590604026846
+        },
+        "fppi_0.25": {
+          "tau": 0.4876875,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 28.57142857142857,
+          "leak_img_escape": 9.67741935483871,
+          "clean_inst_miss": 43.36283185840708,
+          "clean_img_escape": 24.161073825503358
+        }
+      }
+    },
+    "k04_s0_L": {
+      "leak_micro": 87.03836721265529,
+      "leak_inst_rec": 82.85714285714286,
+      "clean_micro": 75.30011960141859,
+      "clean_inst_rec": 71.38643067846607,
+      "n_leak_img": 31,
+      "n_clean_img": 149,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.572918,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 30.000000000000004,
+          "leak_img_escape": 6.451612903225806,
+          "clean_inst_miss": 48.37758112094396,
+          "clean_img_escape": 29.53020134228188
+        },
+        "fppi_0.25": {
+          "tau": 0.473708,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 24.28571428571429,
+          "leak_img_escape": 3.225806451612903,
+          "clean_inst_miss": 41.5929203539823,
+          "clean_img_escape": 22.818791946308725
+        }
+      }
+    },
+    "k04_s1_C": {
+      "leak_micro": 85.59250019264847,
+      "leak_inst_rec": 78.57142857142857,
+      "clean_micro": 77.77152590328849,
+      "clean_inst_rec": 73.15634218289085,
+      "n_leak_img": 31,
+      "n_clean_img": 149,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5495545,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 35.71428571428571,
+          "leak_img_escape": 16.129032258064516,
+          "clean_inst_miss": 46.607669616519175,
+          "clean_img_escape": 21.476510067114095
+        },
+        "fppi_0.25": {
+          "tau": 0.4403635,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 25.71428571428571,
+          "leak_img_escape": 12.903225806451612,
+          "clean_inst_miss": 36.87315634218289,
+          "clean_img_escape": 14.76510067114094
+        }
+      }
+    },
+    "k04_s1_L": {
+      "leak_micro": 86.9011747238517,
+      "leak_inst_rec": 81.42857142857143,
+      "clean_micro": 76.045664765137,
+      "clean_inst_rec": 74.33628318584071,
+      "n_leak_img": 31,
+      "n_clean_img": 149,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.6152955,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 40.0,
+          "leak_img_escape": 12.903225806451612,
+          "clean_inst_miss": 55.16224188790561,
+          "clean_img_escape": 38.92617449664429
+        },
+        "fppi_0.25": {
+          "tau": 0.450074,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 22.857142857142854,
+          "leak_img_escape": 6.451612903225806,
+          "clean_inst_miss": 37.16814159292036,
+          "clean_img_escape": 18.79194630872483
+        }
+      }
+    },
+    "k04_s2_C": {
+      "leak_micro": 81.99011100207582,
+      "leak_inst_rec": 75.71428571428571,
+      "clean_micro": 75.4057696239267,
+      "clean_inst_rec": 72.56637168141593,
+      "n_leak_img": 31,
+      "n_clean_img": 149,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.564969,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 37.142857142857146,
+          "leak_img_escape": 12.903225806451612,
+          "clean_inst_miss": 49.557522123893804,
+          "clean_img_escape": 26.845637583892618
+        },
+        "fppi_0.25": {
+          "tau": 0.4943905,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 31.428571428571427,
+          "leak_img_escape": 12.903225806451612,
+          "clean_inst_miss": 44.83775811209439,
+          "clean_img_escape": 22.818791946308725
+        }
+      }
+    },
+    "k04_s2_L": {
+      "leak_micro": 89.14847880530981,
+      "leak_inst_rec": 87.14285714285714,
+      "clean_micro": 77.2884574936092,
+      "clean_inst_rec": 72.86135693215338,
+      "n_leak_img": 31,
+      "n_clean_img": 149,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5797255,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 38.57142857142857,
+          "leak_img_escape": 12.903225806451612,
+          "clean_inst_miss": 49.262536873156336,
+          "clean_img_escape": 32.21476510067114
+        },
+        "fppi_0.25": {
+          "tau": 0.4439965,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 21.42857142857143,
+          "leak_img_escape": 6.451612903225806,
+          "clean_inst_miss": 38.05309734513275,
+          "clean_img_escape": 22.14765100671141
+        }
+      }
+    },
+    "k04_s3_C": {
+      "leak_micro": 83.10547791670406,
+      "leak_inst_rec": 78.57142857142857,
+      "clean_micro": 79.09524344205178,
+      "clean_inst_rec": 73.45132743362832,
+      "n_leak_img": 31,
+      "n_clean_img": 149,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5569345,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 35.71428571428571,
+          "leak_img_escape": 16.129032258064516,
+          "clean_inst_miss": 44.24778761061947,
+          "clean_img_escape": 25.503355704697988
+        },
+        "fppi_0.25": {
+          "tau": 0.49448250000000005,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 28.57142857142857,
+          "leak_img_escape": 12.903225806451612,
+          "clean_inst_miss": 38.64306784660767,
+          "clean_img_escape": 20.80536912751678
+        }
+      }
+    },
+    "k04_s3_L": {
+      "leak_micro": 86.36524792296825,
+      "leak_inst_rec": 78.57142857142857,
+      "clean_micro": 75.53092693564672,
+      "clean_inst_rec": 73.74631268436578,
+      "n_leak_img": 31,
+      "n_clean_img": 149,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5495490000000001,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 38.57142857142857,
+          "leak_img_escape": 9.67741935483871,
+          "clean_inst_miss": 47.1976401179941,
+          "clean_img_escape": 28.187919463087248
+        },
+        "fppi_0.25": {
+          "tau": 0.4649315,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 28.57142857142857,
+          "leak_img_escape": 9.67741935483871,
+          "clean_inst_miss": 42.772861356932154,
+          "clean_img_escape": 21.476510067114095
+        }
+      }
+    },
+    "k04_s4_C": {
+      "leak_micro": 83.29507482246427,
+      "leak_inst_rec": 80.0,
+      "clean_micro": 78.41418399680921,
+      "clean_inst_rec": 75.81120943952803,
+      "n_leak_img": 31,
+      "n_clean_img": 149,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5520665,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 40.0,
+          "leak_img_escape": 16.129032258064516,
+          "clean_inst_miss": 43.95280235988201,
+          "clean_img_escape": 26.174496644295303
+        },
+        "fppi_0.25": {
+          "tau": 0.492603,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 30.000000000000004,
+          "leak_img_escape": 16.129032258064516,
+          "clean_inst_miss": 39.233038348082594,
+          "clean_img_escape": 22.14765100671141
+        }
+      }
+    },
+    "k04_s4_L": {
+      "leak_micro": 86.77117362822557,
+      "leak_inst_rec": 82.85714285714286,
+      "clean_micro": 75.926026947748,
+      "clean_inst_rec": 73.45132743362832,
+      "n_leak_img": 31,
+      "n_clean_img": 149,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5879285000000001,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 34.285714285714285,
+          "leak_img_escape": 12.903225806451612,
+          "clean_inst_miss": 48.37758112094396,
+          "clean_img_escape": 28.859060402684566
+        },
+        "fppi_0.25": {
+          "tau": 0.5026765,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 21.42857142857143,
+          "leak_img_escape": 6.451612903225806,
+          "clean_inst_miss": 41.00294985250738,
+          "clean_img_escape": 22.818791946308725
+        }
+      }
+    },
+    "k05_s0_C": {
+      "leak_micro": 78.27755125235268,
+      "leak_inst_rec": 73.5632183908046,
+      "clean_micro": 80.07040423098513,
+      "clean_inst_rec": 76.35782747603834,
+      "n_leak_img": 33,
+      "n_clean_img": 147,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5460704999999999,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 43.67816091954023,
+          "leak_img_escape": 18.181818181818183,
+          "clean_inst_miss": 45.0479233226837,
+          "clean_img_escape": 30.612244897959183
+        },
+        "fppi_0.25": {
+          "tau": 0.434746,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 36.7816091954023,
+          "leak_img_escape": 9.090909090909092,
+          "clean_inst_miss": 37.060702875399365,
+          "clean_img_escape": 22.448979591836736
+        }
+      }
+    },
+    "k05_s0_L": {
+      "leak_micro": 78.89725193196351,
+      "leak_inst_rec": 66.66666666666666,
+      "clean_micro": 73.97825205407742,
+      "clean_inst_rec": 67.41214057507987,
+      "n_leak_img": 33,
+      "n_clean_img": 147,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.45521999999999996,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 41.379310344827594,
+          "leak_img_escape": 12.121212121212121,
+          "clean_inst_miss": 46.325878594249204,
+          "clean_img_escape": 29.931972789115648
+        },
+        "fppi_0.25": {
+          "tau": 0.37806700000000004,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 39.08045977011494,
+          "leak_img_escape": 12.121212121212121,
+          "clean_inst_miss": 41.853035143769965,
+          "clean_img_escape": 26.53061224489796
+        }
+      }
+    },
+    "k05_s1_C": {
+      "leak_micro": 79.2483816304159,
+      "leak_inst_rec": 67.81609195402298,
+      "clean_micro": 72.41513606167642,
+      "clean_inst_rec": 66.13418530351439,
+      "n_leak_img": 33,
+      "n_clean_img": 147,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.477028,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 43.67816091954023,
+          "leak_img_escape": 15.151515151515152,
+          "clean_inst_miss": 49.201277955271564,
+          "clean_img_escape": 29.931972789115648
+        },
+        "fppi_0.25": {
+          "tau": 0.39079949999999997,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 39.08045977011494,
+          "leak_img_escape": 12.121212121212121,
+          "clean_inst_miss": 43.45047923322684,
+          "clean_img_escape": 24.489795918367346
+        }
+      }
+    },
+    "k05_s1_L": {
+      "leak_micro": 81.51942080312263,
+      "leak_inst_rec": 77.01149425287356,
+      "clean_micro": 78.23552904972756,
+      "clean_inst_rec": 73.80191693290735,
+      "n_leak_img": 33,
+      "n_clean_img": 147,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5477945,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 36.7816091954023,
+          "leak_img_escape": 15.151515151515152,
+          "clean_inst_miss": 43.45047923322684,
+          "clean_img_escape": 29.25170068027211
+        },
+        "fppi_0.25": {
+          "tau": 0.48276600000000003,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 31.034482758620683,
+          "leak_img_escape": 9.090909090909092,
+          "clean_inst_miss": 39.936102236421725,
+          "clean_img_escape": 23.809523809523807
+        }
+      }
+    },
+    "k05_s2_C": {
+      "leak_micro": 79.34035354442585,
+      "leak_inst_rec": 71.26436781609196,
+      "clean_micro": 75.47420491674698,
+      "clean_inst_rec": 73.1629392971246,
+      "n_leak_img": 33,
+      "n_clean_img": 147,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.529346,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 47.12643678160919,
+          "leak_img_escape": 18.181818181818183,
+          "clean_inst_miss": 46.00638977635783,
+          "clean_img_escape": 29.25170068027211
+        },
+        "fppi_0.25": {
+          "tau": 0.448965,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 40.22988505747126,
+          "leak_img_escape": 15.151515151515152,
+          "clean_inst_miss": 38.9776357827476,
+          "clean_img_escape": 22.448979591836736
+        }
+      }
+    },
+    "k05_s2_L": {
+      "leak_micro": 80.77764482809076,
+      "leak_inst_rec": 77.01149425287356,
+      "clean_micro": 77.83861278244348,
+      "clean_inst_rec": 74.4408945686901,
+      "n_leak_img": 33,
+      "n_clean_img": 147,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5345645,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 36.7816091954023,
+          "leak_img_escape": 9.090909090909092,
+          "clean_inst_miss": 41.53354632587859,
+          "clean_img_escape": 26.53061224489796
+        },
+        "fppi_0.25": {
+          "tau": 0.48121800000000003,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 34.48275862068966,
+          "leak_img_escape": 9.090909090909092,
+          "clean_inst_miss": 37.38019169329073,
+          "clean_img_escape": 23.12925170068027
+        }
+      }
+    },
+    "k05_s3_C": {
+      "leak_micro": 77.41885339783519,
+      "leak_inst_rec": 71.26436781609196,
+      "clean_micro": 77.58901894589926,
+      "clean_inst_rec": 70.6070287539936,
+      "n_leak_img": 33,
+      "n_clean_img": 147,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.45568949999999997,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 40.22988505747126,
+          "leak_img_escape": 21.21212121212121,
+          "clean_inst_miss": 41.53354632587859,
+          "clean_img_escape": 23.12925170068027
+        },
+        "fppi_0.25": {
+          "tau": 0.40262600000000004,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 39.08045977011494,
+          "leak_img_escape": 18.181818181818183,
+          "clean_inst_miss": 38.019169329073485,
+          "clean_img_escape": 19.727891156462583
+        }
+      }
+    },
+    "k05_s3_L": {
+      "leak_micro": 71.21352155340274,
+      "leak_inst_rec": 62.06896551724138,
+      "clean_micro": 72.68342386467533,
+      "clean_inst_rec": 68.05111821086261,
+      "n_leak_img": 33,
+      "n_clean_img": 147,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5105295000000001,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 48.275862068965516,
+          "leak_img_escape": 18.181818181818183,
+          "clean_inst_miss": 48.56230031948881,
+          "clean_img_escape": 31.97278911564626
+        },
+        "fppi_0.25": {
+          "tau": 0.4359865,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 44.827586206896555,
+          "leak_img_escape": 15.151515151515152,
+          "clean_inst_miss": 45.0479233226837,
+          "clean_img_escape": 28.57142857142857
+        }
+      }
+    },
+    "k05_s4_C": {
+      "leak_micro": 80.61656559887123,
+      "leak_inst_rec": 70.11494252873564,
+      "clean_micro": 75.06629465730504,
+      "clean_inst_rec": 70.28753993610223,
+      "n_leak_img": 33,
+      "n_clean_img": 147,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5159739999999999,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 41.379310344827594,
+          "leak_img_escape": 18.181818181818183,
+          "clean_inst_miss": 44.72843450479233,
+          "clean_img_escape": 29.25170068027211
+        },
+        "fppi_0.25": {
+          "tau": 0.42667900000000003,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 37.93103448275862,
+          "leak_img_escape": 18.181818181818183,
+          "clean_inst_miss": 41.21405750798722,
+          "clean_img_escape": 27.2108843537415
+        }
+      }
+    },
+    "k05_s4_L": {
+      "leak_micro": 80.14507247018882,
+      "leak_inst_rec": 78.16091954022988,
+      "clean_micro": 76.26719818590605,
+      "clean_inst_rec": 72.20447284345049,
+      "n_leak_img": 33,
+      "n_clean_img": 147,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5556435,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 42.52873563218391,
+          "leak_img_escape": 21.21212121212121,
+          "clean_inst_miss": 42.81150159744409,
+          "clean_img_escape": 28.57142857142857
+        },
+        "fppi_0.25": {
+          "tau": 0.471966,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 35.63218390804598,
+          "leak_img_escape": 12.121212121212121,
+          "clean_inst_miss": 37.69968051118211,
+          "clean_img_escape": 24.489795918367346
+        }
+      }
+    },
+    "k06_s0_C": {
+      "leak_micro": 79.20138982055877,
+      "leak_inst_rec": 76.81159420289855,
+      "clean_micro": 76.37108807950037,
+      "clean_inst_rec": 70.80745341614907,
+      "n_leak_img": 29,
+      "n_clean_img": 151,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5124854999999999,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 40.57971014492754,
+          "leak_img_escape": 17.24137931034483,
+          "clean_inst_miss": 43.47826086956522,
+          "clean_img_escape": 25.82781456953642
+        },
+        "fppi_0.25": {
+          "tau": 0.429864,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 36.23188405797102,
+          "leak_img_escape": 10.344827586206897,
+          "clean_inst_miss": 38.19875776397515,
+          "clean_img_escape": 19.867549668874172
+        }
+      }
+    },
+    "k06_s0_L": {
+      "leak_micro": 86.02834025372982,
+      "leak_inst_rec": 85.5072463768116,
+      "clean_micro": 74.75413309245823,
+      "clean_inst_rec": 72.36024844720497,
+      "n_leak_img": 29,
+      "n_clean_img": 151,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5337755,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 33.333333333333336,
+          "leak_img_escape": 6.896551724137931,
+          "clean_inst_miss": 45.03105590062112,
+          "clean_img_escape": 25.82781456953642
+        },
+        "fppi_0.25": {
+          "tau": 0.467982,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 21.739130434782606,
+          "leak_img_escape": 0.0,
+          "clean_inst_miss": 40.06211180124224,
+          "clean_img_escape": 18.543046357615893
+        }
+      }
+    },
+    "k06_s1_C": {
+      "leak_micro": 77.31340954142773,
+      "leak_inst_rec": 76.81159420289855,
+      "clean_micro": 73.23708753964411,
+      "clean_inst_rec": 68.32298136645963,
+      "n_leak_img": 29,
+      "n_clean_img": 151,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.495071,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 44.927536231884055,
+          "leak_img_escape": 17.24137931034483,
+          "clean_inst_miss": 45.652173913043484,
+          "clean_img_escape": 27.1523178807947
+        },
+        "fppi_0.25": {
+          "tau": 0.42281599999999997,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 36.23188405797102,
+          "leak_img_escape": 13.793103448275861,
+          "clean_inst_miss": 40.6832298136646,
+          "clean_img_escape": 22.516556291390728
+        }
+      }
+    },
+    "k06_s1_L": {
+      "leak_micro": 81.38980372290425,
+      "leak_inst_rec": 81.15942028985508,
+      "clean_micro": 71.9745306034706,
+      "clean_inst_rec": 68.01242236024845,
+      "n_leak_img": 29,
+      "n_clean_img": 151,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.530341,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 40.57971014492754,
+          "leak_img_escape": 13.793103448275861,
+          "clean_inst_miss": 47.82608695652174,
+          "clean_img_escape": 30.4635761589404
+        },
+        "fppi_0.25": {
+          "tau": 0.4313995,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 34.78260869565217,
+          "leak_img_escape": 6.896551724137931,
+          "clean_inst_miss": 42.2360248447205,
+          "clean_img_escape": 22.516556291390728
+        }
+      }
+    },
+    "k06_s2_C": {
+      "leak_micro": 77.43370400262677,
+      "leak_inst_rec": 78.26086956521739,
+      "clean_micro": 71.10892248467628,
+      "clean_inst_rec": 66.45962732919256,
+      "n_leak_img": 29,
+      "n_clean_img": 151,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5650895,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 49.27536231884058,
+          "leak_img_escape": 20.689655172413794,
+          "clean_inst_miss": 52.484472049689444,
+          "clean_img_escape": 33.77483443708609
+        },
+        "fppi_0.25": {
+          "tau": 0.477282,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 37.68115942028986,
+          "leak_img_escape": 13.793103448275861,
+          "clean_inst_miss": 46.58385093167702,
+          "clean_img_escape": 29.13907284768212
+        }
+      }
+    },
+    "k06_s2_L": {
+      "leak_micro": 83.85284921204243,
+      "leak_inst_rec": 75.36231884057972,
+      "clean_micro": 73.10788225719968,
+      "clean_inst_rec": 69.56521739130434,
+      "n_leak_img": 29,
+      "n_clean_img": 151,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.4798985,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 39.13043478260869,
+          "leak_img_escape": 13.793103448275861,
+          "clean_inst_miss": 46.894409937888206,
+          "clean_img_escape": 27.1523178807947
+        },
+        "fppi_0.25": {
+          "tau": 0.3856465,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 33.333333333333336,
+          "leak_img_escape": 10.344827586206897,
+          "clean_inst_miss": 40.6832298136646,
+          "clean_img_escape": 19.867549668874172
+        }
+      }
+    },
+    "k06_s3_C": {
+      "leak_micro": 85.39675802983825,
+      "leak_inst_rec": 84.05797101449275,
+      "clean_micro": 75.69297047385444,
+      "clean_inst_rec": 71.42857142857143,
+      "n_leak_img": 29,
+      "n_clean_img": 151,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.544097,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 39.13043478260869,
+          "leak_img_escape": 13.793103448275861,
+          "clean_inst_miss": 46.27329192546584,
+          "clean_img_escape": 27.1523178807947
+        },
+        "fppi_0.25": {
+          "tau": 0.4691105,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 26.086956521739136,
+          "leak_img_escape": 3.4482758620689653,
+          "clean_inst_miss": 41.30434782608695,
+          "clean_img_escape": 22.516556291390728
+        }
+      }
+    },
+    "k06_s3_L": {
+      "leak_micro": 83.08651175970839,
+      "leak_inst_rec": 72.46376811594203,
+      "clean_micro": 73.77795312669409,
+      "clean_inst_rec": 67.08074534161491,
+      "n_leak_img": 29,
+      "n_clean_img": 151,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.48030300000000004,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 40.57971014492754,
+          "leak_img_escape": 13.793103448275861,
+          "clean_inst_miss": 46.27329192546584,
+          "clean_img_escape": 27.1523178807947
+        },
+        "fppi_0.25": {
+          "tau": 0.395056,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 34.78260869565217,
+          "leak_img_escape": 6.896551724137931,
+          "clean_inst_miss": 41.92546583850931,
+          "clean_img_escape": 23.841059602649008
+        }
+      }
+    },
+    "k06_s4_C": {
+      "leak_micro": 81.10409099703948,
+      "leak_inst_rec": 79.71014492753623,
+      "clean_micro": 72.5066713091461,
+      "clean_inst_rec": 68.01242236024845,
+      "n_leak_img": 29,
+      "n_clean_img": 151,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5019819999999999,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 47.82608695652174,
+          "leak_img_escape": 17.24137931034483,
+          "clean_inst_miss": 47.20496894409938,
+          "clean_img_escape": 27.1523178807947
+        },
+        "fppi_0.25": {
+          "tau": 0.417743,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 39.13043478260869,
+          "leak_img_escape": 6.896551724137931,
+          "clean_inst_miss": 40.993788819875775,
+          "clean_img_escape": 21.85430463576159
+        }
+      }
+    },
+    "k06_s4_L": {
+      "leak_micro": 82.45880543568792,
+      "leak_inst_rec": 78.26086956521739,
+      "clean_micro": 71.1761126241555,
+      "clean_inst_rec": 68.01242236024845,
+      "n_leak_img": 29,
+      "n_clean_img": 151,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.566737,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 43.47826086956522,
+          "leak_img_escape": 13.793103448275861,
+          "clean_inst_miss": 50.621118012422365,
+          "clean_img_escape": 32.450331125827816
+        },
+        "fppi_0.25": {
+          "tau": 0.4654435,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 31.88405797101449,
+          "leak_img_escape": 6.896551724137931,
+          "clean_inst_miss": 45.652173913043484,
+          "clean_img_escape": 26.490066225165563
+        }
+      }
+    },
+    "k07_s0_C": {
+      "leak_micro": 77.12736283931964,
+      "leak_inst_rec": 76.31578947368422,
+      "clean_micro": 77.64965007367925,
+      "clean_inst_rec": 72.1875,
+      "n_leak_img": 31,
+      "n_clean_img": 149,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.517774,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 36.8421052631579,
+          "leak_img_escape": 6.451612903225806,
+          "clean_inst_miss": 47.5,
+          "clean_img_escape": 31.543624161073826
+        },
+        "fppi_0.25": {
+          "tau": 0.4349135,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 28.947368421052634,
+          "leak_img_escape": 6.451612903225806,
+          "clean_inst_miss": 41.5625,
+          "clean_img_escape": 26.845637583892618
+        }
+      }
+    },
+    "k07_s0_L": {
+      "leak_micro": 88.84732520420894,
+      "leak_inst_rec": 85.52631578947368,
+      "clean_micro": 76.69688595203436,
+      "clean_inst_rec": 71.5625,
+      "n_leak_img": 31,
+      "n_clean_img": 149,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5288265,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 22.368421052631582,
+          "leak_img_escape": 6.451612903225806,
+          "clean_inst_miss": 43.75,
+          "clean_img_escape": 28.187919463087248
+        },
+        "fppi_0.25": {
+          "tau": 0.44115150000000003,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 17.105263157894733,
+          "leak_img_escape": 0.0,
+          "clean_inst_miss": 39.37500000000001,
+          "clean_img_escape": 24.161073825503358
+        }
+      }
+    },
+    "k07_s1_C": {
+      "leak_micro": 75.54587788558158,
+      "leak_inst_rec": 77.63157894736842,
+      "clean_micro": 78.91410050723157,
+      "clean_inst_rec": 75.3125,
+      "n_leak_img": 31,
+      "n_clean_img": 149,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.585449,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 38.1578947368421,
+          "leak_img_escape": 12.903225806451612,
+          "clean_inst_miss": 44.375,
+          "clean_img_escape": 28.187919463087248
+        },
+        "fppi_0.25": {
+          "tau": 0.475394,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 31.57894736842105,
+          "leak_img_escape": 6.451612903225806,
+          "clean_inst_miss": 38.125,
+          "clean_img_escape": 22.818791946308725
+        }
+      }
+    },
+    "k07_s1_L": {
+      "leak_micro": 88.14899265682658,
+      "leak_inst_rec": 85.52631578947368,
+      "clean_micro": 78.0863306660671,
+      "clean_inst_rec": 74.375,
+      "n_leak_img": 31,
+      "n_clean_img": 149,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.548747,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 31.57894736842105,
+          "leak_img_escape": 9.67741935483871,
+          "clean_inst_miss": 43.75,
+          "clean_img_escape": 27.516778523489933
+        },
+        "fppi_0.25": {
+          "tau": 0.44401599999999997,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 26.315789473684216,
+          "leak_img_escape": 9.67741935483871,
+          "clean_inst_miss": 37.18749999999999,
+          "clean_img_escape": 18.120805369127517
+        }
+      }
+    },
+    "k07_s2_C": {
+      "leak_micro": 81.65607887908892,
+      "leak_inst_rec": 81.57894736842105,
+      "clean_micro": 76.37797993537933,
+      "clean_inst_rec": 72.1875,
+      "n_leak_img": 31,
+      "n_clean_img": 149,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5363495,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 38.1578947368421,
+          "leak_img_escape": 9.67741935483871,
+          "clean_inst_miss": 45.62500000000001,
+          "clean_img_escape": 28.187919463087248
+        },
+        "fppi_0.25": {
+          "tau": 0.46976450000000003,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 32.89473684210527,
+          "leak_img_escape": 6.451612903225806,
+          "clean_inst_miss": 42.50000000000001,
+          "clean_img_escape": 24.832214765100673
+        }
+      }
+    },
+    "k07_s2_L": {
+      "leak_micro": 87.62397122686215,
+      "leak_inst_rec": 86.8421052631579,
+      "clean_micro": 78.18668415225909,
+      "clean_inst_rec": 72.5,
+      "n_leak_img": 31,
+      "n_clean_img": 149,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5473525,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 34.210526315789465,
+          "leak_img_escape": 3.225806451612903,
+          "clean_inst_miss": 46.56249999999999,
+          "clean_img_escape": 30.201342281879196
+        },
+        "fppi_0.25": {
+          "tau": 0.441913,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 26.315789473684216,
+          "leak_img_escape": 3.225806451612903,
+          "clean_inst_miss": 39.0625,
+          "clean_img_escape": 20.80536912751678
+        }
+      }
+    },
+    "k07_s3_C": {
+      "leak_micro": 74.6203601683384,
+      "leak_inst_rec": 69.73684210526315,
+      "clean_micro": 72.59666686464583,
+      "clean_inst_rec": 69.0625,
+      "n_leak_img": 31,
+      "n_clean_img": 149,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5364625000000001,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 51.315789473684205,
+          "leak_img_escape": 16.129032258064516,
+          "clean_inst_miss": 53.75,
+          "clean_img_escape": 35.57046979865772
+        },
+        "fppi_0.25": {
+          "tau": 0.42599549999999997,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 42.10526315789473,
+          "leak_img_escape": 9.67741935483871,
+          "clean_inst_miss": 47.18750000000001,
+          "clean_img_escape": 31.543624161073826
+        }
+      }
+    },
+    "k07_s3_L": {
+      "leak_micro": 88.36810596958897,
+      "leak_inst_rec": 81.57894736842105,
+      "clean_micro": 77.87511106029416,
+      "clean_inst_rec": 71.5625,
+      "n_leak_img": 31,
+      "n_clean_img": 149,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.567007,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 35.526315789473685,
+          "leak_img_escape": 6.451612903225806,
+          "clean_inst_miss": 49.0625,
+          "clean_img_escape": 32.21476510067114
+        },
+        "fppi_0.25": {
+          "tau": 0.4055085,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 23.684210526315784,
+          "leak_img_escape": 3.225806451612903,
+          "clean_inst_miss": 37.81250000000001,
+          "clean_img_escape": 22.818791946308725
+        }
+      }
+    },
+    "k07_s4_C": {
+      "leak_micro": 75.46248544259991,
+      "leak_inst_rec": 73.68421052631578,
+      "clean_micro": 74.6568450157442,
+      "clean_inst_rec": 67.8125,
+      "n_leak_img": 31,
+      "n_clean_img": 149,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.4794555,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 43.42105263157895,
+          "leak_img_escape": 16.129032258064516,
+          "clean_inst_miss": 50.9375,
+          "clean_img_escape": 34.899328859060404
+        },
+        "fppi_0.25": {
+          "tau": 0.396588,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 42.10526315789473,
+          "leak_img_escape": 16.129032258064516,
+          "clean_inst_miss": 44.375,
+          "clean_img_escape": 28.187919463087248
+        }
+      }
+    },
+    "k07_s4_L": {
+      "leak_micro": 86.14723482599483,
+      "leak_inst_rec": 82.89473684210526,
+      "clean_micro": 77.02274285657124,
+      "clean_inst_rec": 73.125,
+      "n_leak_img": 31,
+      "n_clean_img": 149,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.4852475,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 28.947368421052634,
+          "leak_img_escape": 3.225806451612903,
+          "clean_inst_miss": 44.375,
+          "clean_img_escape": 24.161073825503358
+        },
+        "fppi_0.25": {
+          "tau": 0.4161905,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 25.0,
+          "leak_img_escape": 3.225806451612903,
+          "clean_inst_miss": 37.5,
+          "clean_img_escape": 19.463087248322147
+        }
+      }
+    },
+    "k08_s0_C": {
+      "leak_micro": 85.94813036403526,
+      "leak_inst_rec": 82.14285714285714,
+      "clean_micro": 77.63565921968153,
+      "clean_inst_rec": 71.26099706744868,
+      "n_leak_img": 24,
+      "n_clean_img": 156,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5321830000000001,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 33.92857142857143,
+          "leak_img_escape": 12.5,
+          "clean_inst_miss": 44.86803519061584,
+          "clean_img_escape": 26.282051282051285
+        },
+        "fppi_0.25": {
+          "tau": 0.4725005,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 28.57142857142857,
+          "leak_img_escape": 8.333333333333332,
+          "clean_inst_miss": 39.882697947214076,
+          "clean_img_escape": 23.076923076923077
+        }
+      }
+    },
+    "k08_s0_L": {
+      "leak_micro": 89.52700457498368,
+      "leak_inst_rec": 82.14285714285714,
+      "clean_micro": 77.25788559966354,
+      "clean_inst_rec": 74.7800586510264,
+      "n_leak_img": 24,
+      "n_clean_img": 156,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.553804,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 35.71428571428571,
+          "leak_img_escape": 12.5,
+          "clean_inst_miss": 45.16129032258065,
+          "clean_img_escape": 28.846153846153843
+        },
+        "fppi_0.25": {
+          "tau": 0.458569,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 25.0,
+          "leak_img_escape": 8.333333333333332,
+          "clean_inst_miss": 39.589442815249264,
+          "clean_img_escape": 23.717948717948715
+        }
+      }
+    },
+    "k08_s1_C": {
+      "leak_micro": 85.89268189098836,
+      "leak_inst_rec": 78.57142857142857,
+      "clean_micro": 77.72369761000174,
+      "clean_inst_rec": 72.72727272727273,
+      "n_leak_img": 24,
+      "n_clean_img": 156,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.537066,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 32.14285714285714,
+          "leak_img_escape": 8.333333333333332,
+          "clean_inst_miss": 46.334310850439884,
+          "clean_img_escape": 27.564102564102566
+        },
+        "fppi_0.25": {
+          "tau": 0.44886649999999995,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 28.57142857142857,
+          "leak_img_escape": 8.333333333333332,
+          "clean_inst_miss": 40.469208211143695,
+          "clean_img_escape": 22.435897435897438
+        }
+      }
+    },
+    "k08_s1_L": {
+      "leak_micro": 89.96725185859984,
+      "leak_inst_rec": 85.71428571428571,
+      "clean_micro": 77.46546500063187,
+      "clean_inst_rec": 72.14076246334311,
+      "n_leak_img": 24,
+      "n_clean_img": 156,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5406515000000001,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 28.57142857142857,
+          "leak_img_escape": 8.333333333333332,
+          "clean_inst_miss": 45.45454545454546,
+          "clean_img_escape": 27.564102564102566
+        },
+        "fppi_0.25": {
+          "tau": 0.43838,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 21.42857142857143,
+          "leak_img_escape": 4.166666666666666,
+          "clean_inst_miss": 38.41642228739003,
+          "clean_img_escape": 22.435897435897438
+        }
+      }
+    },
+    "k08_s2_C": {
+      "leak_micro": 84.35267371776007,
+      "leak_inst_rec": 78.57142857142857,
+      "clean_micro": 76.56895456784491,
+      "clean_inst_rec": 70.67448680351906,
+      "n_leak_img": 24,
+      "n_clean_img": 156,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.522616,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 32.14285714285714,
+          "leak_img_escape": 8.333333333333332,
+          "clean_inst_miss": 46.334310850439884,
+          "clean_img_escape": 28.205128205128204
+        },
+        "fppi_0.25": {
+          "tau": 0.4226725,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 28.57142857142857,
+          "leak_img_escape": 8.333333333333332,
+          "clean_inst_miss": 40.469208211143695,
+          "clean_img_escape": 19.230769230769234
+        }
+      }
+    },
+    "k08_s2_L": {
+      "leak_micro": 89.01232524817794,
+      "leak_inst_rec": 83.92857142857143,
+      "clean_micro": 75.82254845868867,
+      "clean_inst_rec": 69.79472140762464,
+      "n_leak_img": 24,
+      "n_clean_img": 156,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.4871805,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 28.57142857142857,
+          "leak_img_escape": 8.333333333333332,
+          "clean_inst_miss": 44.57478005865103,
+          "clean_img_escape": 28.205128205128204
+        },
+        "fppi_0.25": {
+          "tau": 0.410271,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 23.214285714285708,
+          "leak_img_escape": 8.333333333333332,
+          "clean_inst_miss": 40.469208211143695,
+          "clean_img_escape": 25.64102564102564
+        }
+      }
+    },
+    "k08_s3_C": {
+      "leak_micro": 85.22999228070188,
+      "leak_inst_rec": 82.14285714285714,
+      "clean_micro": 76.30427678060381,
+      "clean_inst_rec": 73.02052785923753,
+      "n_leak_img": 24,
+      "n_clean_img": 156,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.573071,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 30.35714285714286,
+          "leak_img_escape": 8.333333333333332,
+          "clean_inst_miss": 48.68035190615836,
+          "clean_img_escape": 32.05128205128205
+        },
+        "fppi_0.25": {
+          "tau": 0.481719,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 26.785714285714292,
+          "leak_img_escape": 8.333333333333332,
+          "clean_inst_miss": 42.521994134897355,
+          "clean_img_escape": 25.64102564102564
+        }
+      }
+    },
+    "k08_s3_L": {
+      "leak_micro": 88.49512004864151,
+      "leak_inst_rec": 83.92857142857143,
+      "clean_micro": 75.69428552144444,
+      "clean_inst_rec": 72.72727272727273,
+      "n_leak_img": 24,
+      "n_clean_img": 156,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5389875,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 28.57142857142857,
+          "leak_img_escape": 8.333333333333332,
+          "clean_inst_miss": 46.334310850439884,
+          "clean_img_escape": 28.205128205128204
+        },
+        "fppi_0.25": {
+          "tau": 0.489629,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 25.0,
+          "leak_img_escape": 8.333333333333332,
+          "clean_inst_miss": 41.93548387096774,
+          "clean_img_escape": 25.64102564102564
+        }
+      }
+    },
+    "k08_s4_C": {
+      "leak_micro": 87.18673234367364,
+      "leak_inst_rec": 83.92857142857143,
+      "clean_micro": 76.1932661907017,
+      "clean_inst_rec": 70.38123167155426,
+      "n_leak_img": 24,
+      "n_clean_img": 156,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.548362,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 32.14285714285714,
+          "leak_img_escape": 12.5,
+          "clean_inst_miss": 46.04105571847508,
+          "clean_img_escape": 28.846153846153843
+        },
+        "fppi_0.25": {
+          "tau": 0.4818435,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 26.785714285714292,
+          "leak_img_escape": 8.333333333333332,
+          "clean_inst_miss": 41.64222873900293,
+          "clean_img_escape": 24.358974358974358
+        }
+      }
+    },
+    "k08_s4_L": {
+      "leak_micro": 86.32075792271456,
+      "leak_inst_rec": 80.35714285714286,
+      "clean_micro": 76.23456517598646,
+      "clean_inst_rec": 70.67448680351906,
+      "n_leak_img": 24,
+      "n_clean_img": 156,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.54142,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 32.14285714285714,
+          "leak_img_escape": 8.333333333333332,
+          "clean_inst_miss": 47.80058651026393,
+          "clean_img_escape": 30.128205128205128
+        },
+        "fppi_0.25": {
+          "tau": 0.46225700000000003,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 30.35714285714286,
+          "leak_img_escape": 8.333333333333332,
+          "clean_inst_miss": 42.521994134897355,
+          "clean_img_escape": 23.717948717948715
+        }
+      }
+    },
+    "k09_s0_C": {
+      "leak_micro": 83.15465567731464,
+      "leak_inst_rec": 77.21518987341773,
+      "clean_micro": 74.41705761287305,
+      "clean_inst_rec": 68.75,
+      "n_leak_img": 33,
+      "n_clean_img": 147,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.561315,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 43.0379746835443,
+          "leak_img_escape": 9.090909090909092,
+          "clean_inst_miss": 50.0,
+          "clean_img_escape": 29.931972789115648
+        },
+        "fppi_0.25": {
+          "tau": 0.4812015,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 39.24050632911392,
+          "leak_img_escape": 6.0606060606060606,
+          "clean_inst_miss": 44.03409090909091,
+          "clean_img_escape": 23.809523809523807
+        }
+      }
+    },
+    "k09_s0_L": {
+      "leak_micro": 86.57657476384813,
+      "leak_inst_rec": 79.74683544303798,
+      "clean_micro": 74.41063904532365,
+      "clean_inst_rec": 67.32954545454545,
+      "n_leak_img": 33,
+      "n_clean_img": 147,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.572406,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 35.44303797468354,
+          "leak_img_escape": 3.0303030303030303,
+          "clean_inst_miss": 51.42045454545454,
+          "clean_img_escape": 29.931972789115648
+        },
+        "fppi_0.25": {
+          "tau": 0.4571535,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 32.91139240506329,
+          "leak_img_escape": 3.0303030303030303,
+          "clean_inst_miss": 41.47727272727273,
+          "clean_img_escape": 20.408163265306122
+        }
+      }
+    },
+    "k09_s1_C": {
+      "leak_micro": 80.07583274038261,
+      "leak_inst_rec": 75.9493670886076,
+      "clean_micro": 71.19106966152228,
+      "clean_inst_rec": 64.20454545454545,
+      "n_leak_img": 33,
+      "n_clean_img": 147,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5175345,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 44.30379746835443,
+          "leak_img_escape": 12.121212121212121,
+          "clean_inst_miss": 53.97727272727273,
+          "clean_img_escape": 32.6530612244898
+        },
+        "fppi_0.25": {
+          "tau": 0.4471885,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 39.24050632911392,
+          "leak_img_escape": 6.0606060606060606,
+          "clean_inst_miss": 50.56818181818181,
+          "clean_img_escape": 29.931972789115648
+        }
+      }
+    },
+    "k09_s1_L": {
+      "leak_micro": 82.649181179244,
+      "leak_inst_rec": 77.21518987341773,
+      "clean_micro": 71.18804819916605,
+      "clean_inst_rec": 62.21590909090909,
+      "n_leak_img": 33,
+      "n_clean_img": 147,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.4939085,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 43.0379746835443,
+          "leak_img_escape": 9.090909090909092,
+          "clean_inst_miss": 53.40909090909092,
+          "clean_img_escape": 32.6530612244898
+        },
+        "fppi_0.25": {
+          "tau": 0.4286665,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 37.9746835443038,
+          "leak_img_escape": 6.0606060606060606,
+          "clean_inst_miss": 48.57954545454546,
+          "clean_img_escape": 27.89115646258503
+        }
+      }
+    },
+    "k09_s2_C": {
+      "leak_micro": 79.50651550837725,
+      "leak_inst_rec": 77.21518987341773,
+      "clean_micro": 73.99854461044211,
+      "clean_inst_rec": 65.9090909090909,
+      "n_leak_img": 33,
+      "n_clean_img": 147,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.44414750000000003,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 40.50632911392405,
+          "leak_img_escape": 12.121212121212121,
+          "clean_inst_miss": 46.875,
+          "clean_img_escape": 26.53061224489796
+        },
+        "fppi_0.25": {
+          "tau": 0.39473,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 36.70886075949367,
+          "leak_img_escape": 9.090909090909092,
+          "clean_inst_miss": 44.60227272727273,
+          "clean_img_escape": 24.489795918367346
+        }
+      }
+    },
+    "k09_s2_L": {
+      "leak_micro": 87.93999866505658,
+      "leak_inst_rec": 87.34177215189874,
+      "clean_micro": 76.43966399456335,
+      "clean_inst_rec": 71.875,
+      "n_leak_img": 33,
+      "n_clean_img": 147,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5733729999999999,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 32.91139240506329,
+          "leak_img_escape": 6.0606060606060606,
+          "clean_inst_miss": 50.56818181818181,
+          "clean_img_escape": 32.6530612244898
+        },
+        "fppi_0.25": {
+          "tau": 0.5045935,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 27.848101265822788,
+          "leak_img_escape": 3.0303030303030303,
+          "clean_inst_miss": 44.60227272727273,
+          "clean_img_escape": 25.170068027210885
+        }
+      }
+    },
+    "k09_s3_C": {
+      "leak_micro": 81.33152229997071,
+      "leak_inst_rec": 74.68354430379746,
+      "clean_micro": 76.35509601804142,
+      "clean_inst_rec": 71.30681818181817,
+      "n_leak_img": 33,
+      "n_clean_img": 147,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5566549999999999,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 41.77215189873418,
+          "leak_img_escape": 6.0606060606060606,
+          "clean_inst_miss": 50.56818181818181,
+          "clean_img_escape": 29.25170068027211
+        },
+        "fppi_0.25": {
+          "tau": 0.4556755,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 35.44303797468354,
+          "leak_img_escape": 3.0303030303030303,
+          "clean_inst_miss": 42.32954545454546,
+          "clean_img_escape": 19.727891156462583
+        }
+      }
+    },
+    "k09_s3_L": {
+      "leak_micro": 86.3937204489784,
+      "leak_inst_rec": 83.54430379746836,
+      "clean_micro": 72.65728718057643,
+      "clean_inst_rec": 69.0340909090909,
+      "n_leak_img": 33,
+      "n_clean_img": 147,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5012935000000001,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 40.50632911392405,
+          "leak_img_escape": 9.090909090909092,
+          "clean_inst_miss": 50.0,
+          "clean_img_escape": 31.292517006802722
+        },
+        "fppi_0.25": {
+          "tau": 0.4171545,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 29.11392405063291,
+          "leak_img_escape": 3.0303030303030303,
+          "clean_inst_miss": 42.61363636363637,
+          "clean_img_escape": 21.08843537414966
+        }
+      }
+    },
+    "k09_s4_C": {
+      "leak_micro": 81.44997380891495,
+      "leak_inst_rec": 78.48101265822784,
+      "clean_micro": 73.3865119576537,
+      "clean_inst_rec": 66.47727272727273,
+      "n_leak_img": 33,
+      "n_clean_img": 147,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.5385249999999999,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 44.30379746835443,
+          "leak_img_escape": 15.151515151515152,
+          "clean_inst_miss": 48.29545454545454,
+          "clean_img_escape": 32.6530612244898
+        },
+        "fppi_0.25": {
+          "tau": 0.46043999999999996,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 34.17721518987342,
+          "leak_img_escape": 6.0606060606060606,
+          "clean_inst_miss": 42.89772727272727,
+          "clean_img_escape": 25.850340136054424
+        }
+      }
+    },
+    "k09_s4_L": {
+      "leak_micro": 87.59848249632395,
+      "leak_inst_rec": 81.0126582278481,
+      "clean_micro": 74.04484842008075,
+      "clean_inst_rec": 68.18181818181817,
+      "n_leak_img": 33,
+      "n_clean_img": 147,
+      "op_rates": {
+        "fppi_0.15": {
+          "tau": 0.516366,
+          "achieved_fppi": 0.15,
+          "leak_inst_miss": 40.50632911392405,
+          "leak_img_escape": 6.0606060606060606,
+          "clean_inst_miss": 50.0,
+          "clean_img_escape": 29.931972789115648
+        },
+        "fppi_0.25": {
+          "tau": 0.43924850000000004,
+          "achieved_fppi": 0.25,
+          "leak_inst_miss": 31.645569620253166,
+          "leak_img_escape": 6.0606060606060606,
+          "clean_inst_miss": 45.45454545454546,
+          "clean_img_escape": 25.850340136054424
+        }
+      }
+    }
+  }
+}

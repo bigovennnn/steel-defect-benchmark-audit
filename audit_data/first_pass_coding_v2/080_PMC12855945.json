@@ -1,0 +1,251 @@
+{
+  "idx": 80,
+  "pmcid": "PMC12855945",
+  "eligibility": "include",
+  "exclusion_code": "",
+  "eligibility_reason": "Original research proposing FF-MDE (RT-DETR-R18-based bounding-box detector) and evaluating it on NEU-DET and GC10-DET.",
+  "detector_family": "RT-DETR (ResNet-18; FF-MDE)",
+  "is_preprint_or_version_note": "",
+  "datasets": [
+    {
+      "dataset": "NEU-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "1,800 grayscale images (200x200), 6 classes, Northeastern University; Zenodo dataset link in Data availability",
+          "evidence": "The NEU-DET dataset from Northeastern University contains six typical hot-rolled steel strip surface defects (Fig. 6). This dataset comprises 1,800 200 × 200 grayscale images",
+          "location": "§Experimental > Data set configuration; Data availability"
+        },
+        "F02": {
+          "status": "reported",
+          "value": "train/val/test = 8:1:1 ratio",
+          "evidence": "The dataset is partitioned into training/validation/test sets (8:1:1 ratio).",
+          "location": "§Experimental > Data set configuration"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and Data availability)"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F05": {
+          "status": "reported",
+          "value": "from scratch (no pretrained weights loaded during training for any compared model)",
+          "evidence": "No pretrained weights were loaded during training to ensure fair comparison of structural modules.",
+          "location": "§Experimental > Experimental environment and parameter configuration"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (validation set defined in §Data set configuration, but checkpoint selection criterion not stated)"
+        },
+        "F07": {
+          "status": "ambiguous",
+          "value": "train/val/test 8:1:1 split defined in §Data set configuration; §Comparative experiments states 'Quantitative test results are presented in Table 4 (NEU-DET) and Table 5 (GC10-DET)', not explicitly confirming held-out test split vs validation split",
+          "evidence": "Quantitative test results are presented in Table 4 (NEU-DET) and Table 5 (GC10-DET).",
+          "location": "§Experimental > Data set configuration; §Comparative experiments and analysis; Tables 2, 4"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "§Experimental > Data set configuration; §Comparative experiments and analysis"
+        },
+        "F09": {
+          "status": "not_reported_in_paper",
+          "value": "only raw dataset resolution (200x200) stated; training and inference input dimensions not reported",
+          "evidence": "",
+          "location": "full text checked (including Table 1)"
+        },
+        "F10": {
+          "status": "reported",
+          "value": "100 epochs (Table 1; note Table 1 also prints 'Warmup epochs | 2000', likely warmup iterations)",
+          "evidence": "Epochs | 100",
+          "location": "§Experimental > Experimental environment and parameter configuration; Table 1"
+        },
+        "F11": {
+          "status": "reported",
+          "value": "4 (training batch size, Table 1; inference batch size not stated)",
+          "evidence": "Batch size | 4",
+          "location": "§Experimental > Experimental environment and parameter configuration; Table 1"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F14": {
+          "status": "reported",
+          "value": "rerun",
+          "evidence": "All models were trained and evaluated under identical hardware and training configurations to ensure fairness.",
+          "location": "§Experimental > Comparative experiments and analysis"
+        },
+        "F15": {
+          "status": "ambiguous",
+          "value": "NVIDIA GeForce RTX 4060 Laptop GPU and AMD Ryzen 9 7945HX CPU stated; FPS reported in Table 2, but inference batch size, precision, warmup, and pre/post-processing not stated",
+          "evidence": "CPU: AMD Ryzen 9 7945HX (64-bit); GPU: NVIDIA GeForce RTX 4060 Laptop.",
+          "location": "§Experimental > Experimental environment and parameter configuration; Table 2"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "no code link (Data availability provides Zenodo dataset link and states supporting data available from corresponding author)",
+          "evidence": "",
+          "location": "Data availability"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including Data availability)"
+        }
+      },
+      "main_result": {
+        "model": "FF-MDE",
+        "map50": 70.3,
+        "map50_95": 42.5,
+        "baseline": "RT-DETR-R18",
+        "baseline_map50": 66.2,
+        "improvement_pp": 4.1,
+        "single_run": null,
+        "evidence": "FF-MDE(Our) | 41.6 | 37.2 | 53.2 | 70.3 | 42.5 | 55.4 | 28.8 | 111.8",
+        "location": "Table 4; Table 2; Abstract"
+      }
+    },
+    {
+      "dataset": "GC10-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "2,294 images (2048x1000), 10 defect classes; Zenodo dataset link in Data availability",
+          "evidence": "It covers ten defect types arising from various processing techniques (Fig. 7). Comprising 2294 high-resolution images (2048 × 1000 pixels)",
+          "location": "§Experimental > Data set configuration; Data availability"
+        },
+        "F02": {
+          "status": "reported",
+          "value": "train/val/test = 8:1:1 (1,836 / 229 / 229 images)",
+          "evidence": "Using an 8:1:1 split ratio, the dataset is partitioned into training (1,836 images), validation (229 images), and test sets (229 images).",
+          "location": "§Experimental > Data set configuration"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and Data availability)"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F05": {
+          "status": "reported",
+          "value": "from scratch (no pretrained weights loaded during training for any compared model)",
+          "evidence": "No pretrained weights were loaded during training to ensure fair comparison of structural modules.",
+          "location": "§Experimental > Experimental environment and parameter configuration"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (validation set defined in §Data set configuration, but checkpoint selection criterion not stated)"
+        },
+        "F07": {
+          "status": "ambiguous",
+          "value": "train/val/test 8:1:1 split defined in §Data set configuration; §Comparative experiments states 'Quantitative test results are presented in Table 4 (NEU-DET) and Table 5 (GC10-DET)', not explicitly confirming held-out test split vs validation split",
+          "evidence": "Quantitative test results are presented in Table 4 (NEU-DET) and Table 5 (GC10-DET).",
+          "location": "§Experimental > Data set configuration; §Comparative experiments and analysis; Tables 3, 5"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "§Experimental > Data set configuration; §Comparative experiments and analysis"
+        },
+        "F09": {
+          "status": "not_reported_in_paper",
+          "value": "only raw dataset resolution (2048x1000) stated; training and inference input dimensions not reported",
+          "evidence": "",
+          "location": "full text checked (including Table 1)"
+        },
+        "F10": {
+          "status": "reported",
+          "value": "100 epochs (Table 1; note Table 1 also prints 'Warmup epochs | 2000', likely warmup iterations)",
+          "evidence": "Epochs | 100",
+          "location": "§Experimental > Experimental environment and parameter configuration; Table 1"
+        },
+        "F11": {
+          "status": "reported",
+          "value": "4 (training batch size, Table 1; inference batch size not stated)",
+          "evidence": "Batch size | 4",
+          "location": "§Experimental > Experimental environment and parameter configuration; Table 1"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F14": {
+          "status": "reported",
+          "value": "rerun",
+          "evidence": "All models were trained and evaluated under identical hardware and training configurations to ensure fairness.",
+          "location": "§Experimental > Comparative experiments and analysis"
+        },
+        "F15": {
+          "status": "ambiguous",
+          "value": "NVIDIA GeForce RTX 4060 Laptop GPU and AMD Ryzen 9 7945HX CPU stated; FPS reported in Table 3, but inference batch size, precision, warmup, and pre/post-processing not stated",
+          "evidence": "CPU: AMD Ryzen 9 7945HX (64-bit); GPU: NVIDIA GeForce RTX 4060 Laptop.",
+          "location": "§Experimental > Experimental environment and parameter configuration; Table 3"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "no code link (Data availability provides Zenodo dataset link and states supporting data available from corresponding author)",
+          "evidence": "",
+          "location": "Data availability"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including Data availability)"
+        }
+      },
+      "main_result": {
+        "model": "FF-MDE",
+        "map50": 57.9,
+        "map50_95": 28.0,
+        "baseline": "RT-DETR-R18",
+        "baseline_map50": 54.6,
+        "improvement_pp": 3.3,
+        "single_run": null,
+        "evidence": "FF-MDE(Our) | 25.6 | 31.0 | 30.3 | 57.9 | 28.0 | 55.4 | 28.8 | 111.2",
+        "location": "Table 5; Table 3; Abstract"
+      }
+    }
+  ],
+  "code_links": [
+    "https://zenodo.org/records/16882077"
+  ],
+  "coder_notes": "Re-coded by Gemini (Gemini 4 Hydrogen) on 2026-11-14. Previously regex-generated draft erroneously misidentified the model as YOLOv10-improved with fabricated mAP50 values (75.0 vs 72.5; 70.3 vs 67.8), treated raw 200x200 dataset image size as F09 input resolution for both datasets, missed Table 1 batch size (4) and epochs (100), and marked F15 reported without batch/precision. Note internal inconsistencies in paper: (1) Table 1 prints 'Warmup epochs | 2000' alongside 'Epochs | 100' (likely 2000 warmup iterations); (2) §Comparative experiments prose cites baseline RT-DETR mAP50 as 64.5% on NEU-DET and 54.0% on GC10-DET and says DEIM ties FF-MDE at 57.9% on GC10-DET, whereas Tables 2-5 and Abstract/ablation gains (+4.1 pp and +3.3 pp) give RT-DETR-R18 = 66.2% (NEU-DET) and 54.6% (GC10-DET) and DEIM = 54.4% (GC10-DET); (3) average mAP50 gain over existing methods is stated as 7.6%/6.5% in Abstract/Conclusion vs 7.8%/6.0% in §Comparative experiments; (4) Table 3 misspells LOHCS as LOCS; (5) https://zenodo.org/records/16882077 is a dataset link only, not author code or weights."
+}

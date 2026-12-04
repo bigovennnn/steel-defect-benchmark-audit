@@ -1,0 +1,131 @@
+{
+  "idx": 76,
+  "pmcid": "PMC13039511",
+  "eligibility": "include",
+  "exclusion_code": "",
+  "eligibility_reason": "Original research proposing RSS-YOLOv10 (based on YOLOv10n) and training/evaluating bounding-box defect detection on 20 S-PDD and NEU-DET.",
+  "detector_family": "YOLOv10 (YOLOv10n-based RSS-YOLOv10)",
+  "is_preprint_or_version_note": "",
+  "datasets": [
+    {
+      "dataset": "NEU-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "1,800 grayscale images (200x200), 6 classes (300 per category), NEU-DET (cites ref 37)",
+          "evidence": "This dataset comprises 1,800 grayscale images with a resolution of 200 × 200 pixels, annotated with six typical categories of macroscopic steel surface defects, containing 300 images per category.",
+          "location": "§Experiments > Datasets (2) Auxiliary Dataset (NEU-DET)"
+        },
+        "F02": {
+          "status": "reported",
+          "value": "train/val/test 8:1:1 (random partition)",
+          "evidence": "Similarly, in the experiments of this study, the NEU-DET dataset was randomly partitioned into training, validation, and testing sets in a ratio of 8:1:1.",
+          "location": "§Experiments > Datasets"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables, Supplementary Information, and Data availability)"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F05": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F06": {
+          "status": "ambiguous",
+          "value": "Early stopping adopted and optimal model performance on the validation set reported, but selection metric/patience and whether a validation checkpoint is evaluated on a separate test set are not stated",
+          "evidence": "An early stopping strategy was adopted for all experiments, and the optimal model performance on the validation set is reported.",
+          "location": "§Experiments"
+        },
+        "F07": {
+          "status": "ambiguous",
+          "value": "§Experiments states optimal model performance on the validation set is reported for all experiments, whereas §Datasets splits NEU-DET 8:1:1 into train/val/test and Table 2 does not specify which split is reported",
+          "evidence": "An early stopping strategy was adopted for all experiments, and the optimal model performance on the validation set is reported.",
+          "location": "§Experiments; §Experiments > Datasets; Table 2"
+        },
+        "F08": {
+          "status": "ambiguous",
+          "value": "unclear (Line 83 states optimal model performance on the validation set is reported—implying same_set—whereas NEU-DET is split 8:1:1 into train/val/test and Table 2 does not specify val vs test)",
+          "evidence": "An early stopping strategy was adopted for all experiments, and the optimal model performance on the validation set is reported.",
+          "location": "§Experiments; §Experiments > Datasets; Table 2"
+        },
+        "F09": {
+          "status": "reported",
+          "value": "640x640 (unified experimental input image resolution; separate inference resolution not explicitly distinguished)",
+          "evidence": "The experimental hyperparameters were set as follows: the input image resolution was 640 × 640, the batch size was 16, and the learning rate was 0.01.",
+          "location": "§Experiments"
+        },
+        "F10": {
+          "status": "reported",
+          "value": "300 epochs (for NEU-DET, with early stopping)",
+          "evidence": "The training duration was configured as 400 epochs for the self-constructed 20 steel metallographic dataset and 300 epochs for the NEU-DET dataset.",
+          "location": "§Experiments"
+        },
+        "F11": {
+          "status": "reported",
+          "value": "16",
+          "evidence": "The experimental hyperparameters were set as follows: the input image resolution was 640 × 640, the batch size was 16, and the learning rate was 0.01.",
+          "location": "§Experiments"
+        },
+        "F12": {
+          "status": "ambiguous",
+          "value": "all random seeds (PyTorch, CUDA, NumPy) fixed to a deterministic state, but no integer seed value reported",
+          "evidence": "all random seeds (including PyTorch, CUDA, and NumPy) were fixed to a deterministic state to eliminate performance fluctuations caused by random variance.",
+          "location": "§Experiments"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables)"
+        },
+        "F14": {
+          "status": "reported",
+          "value": "rerun (YOLOv10n baseline trained/evaluated on the same platform with deterministic seeds alongside RSS-YOLOv10; Table 3 detectors were evaluated only on 20 S-PDD)",
+          "evidence": "to ensure strict reproducibility and fair comparisons across all models given the extensive training duration, all random seeds (including PyTorch, CUDA, and NumPy) were fixed to a deterministic state",
+          "location": "§Experiments; Table 2"
+        },
+        "F15": {
+          "status": "not_applicable",
+          "value": "no inference speed (FPS or latency) reported for NEU-DET (FPS is reported only in Tables 3–6 on the 20 S-PDD metallographic dataset)",
+          "evidence": "",
+          "location": "Table 2; §Experiments > Comparative experiments"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "no code repository link reported (Data availability states only that datasets are available upon reasonable request)",
+          "evidence": "",
+          "location": "full text checked; Data availability"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked; Data availability"
+        }
+      },
+      "main_result": {
+        "model": "RSS-YOLOv10",
+        "map50": 78.9,
+        "map50_95": null,
+        "baseline": "YOLOv10n",
+        "baseline_map50": 77.4,
+        "improvement_pp": 1.5,
+        "single_run": null,
+        "evidence": "All | 79.8(+ 7.3) | 70.2 | 78.9(+ 1.5)",
+        "location": "Table 2; §Experiments > Comparative experiments; Abstract"
+      }
+    }
+  ],
+  "code_links": [],
+  "coder_notes": "Re-coded by Gemini (Gemini 4 Hydrogen) on 2026-11-14. Primary dataset is 20 S-PDD (80.1% mAP50, 400 epochs, Tables 2–6); NEU-DET is an auxiliary cross-domain dataset (78.9% mAP50 vs YOLOv10n 77.4%, +1.5 pp, 300 epochs, Table 2 only). Prior regex extraction wrongly pulled 20 S-PDD's 80.1% mAP50, 200x200 raw size for F09, and 20 S-PDD FPS/hardware for F15 (no FPS is reported for NEU-DET). Ref [37] cited for NEU-DET is Zhang et al. (2024) rather than Song & Yan (2013). Unlabelled Supplementary Material 1 (41598_2026_45556_MOESM1_ESM.zip) is referenced in XML/text and not locally archived. Tension between §Experiments ('optimal model performance on the validation set is reported') and 8:1:1 train/val/test split makes F07/F08 ambiguous."
+}

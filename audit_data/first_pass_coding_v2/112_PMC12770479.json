@@ -1,0 +1,131 @@
+{
+  "idx": 112,
+  "pmcid": "PMC12770479",
+  "eligibility": "include",
+  "exclusion_code": "",
+  "eligibility_reason": "Original research proposing a dual-path conditional diffusion and zero-shot learning framework (with classification and localization heads) evaluated via mAP@50 against Faster R-CNN, YOLOv5, and YOLOv8 on NEU-DET.",
+  "detector_family": "other (Diffusion U-Net + ViT-B/16 + BERT zero-shot dual-path detector)",
+  "is_preprint_or_version_note": "",
+  "datasets": [
+    {
+      "dataset": "NEU-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "1800 images (from 1440/360 train-test split), cites NEU-DET [42] (Song & Yan 2013); no URL; NEU-DET class list not separately detailed",
+          "evidence": "The evaluation framework maintained identical train-test splits (1440/360 images) and preprocessing pipelines across all methods to ensure fair comparison.",
+          "location": "§Results > Experimental configuration & Comparison with state-of-the-art detection methods"
+        },
+        "F02": {
+          "status": "reported",
+          "value": "train/test 1440/360 images (80:20) in Table 3; an unquantified validation set is also referenced for loss-weight tuning and convergence curve (Fig 6)",
+          "evidence": "The evaluation framework maintained identical train-test splits (1440/360 images) and preprocessing pipelines across all methods to ensure fair comparison.",
+          "location": "§Results > Comparison with state-of-the-art detection methods"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and Data availability)"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and Data availability)"
+        },
+        "F05": {
+          "status": "ambiguous",
+          "value": "mentions 'pre-trained Vision Transformer' (ViT-B/16) in method overview without specifying weight source/dataset; pretraining for diffusion U-Net, BERT-base, and comparison baselines (Faster R-CNN, YOLOv5, YOLOv8) not stated",
+          "evidence": "The visual branch uses the pre-trained Vision Transformer to extract image features, while the semantic branch uses the BERT model to encode defect attribute descriptions.",
+          "location": "§Materials and methods > Zero-shot detection module"
+        },
+        "F06": {
+          "status": "ambiguous",
+          "value": "early stopping mentioned (§Multi-objective loss design) and validation accuracy monitored (§300-epoch convergence), without specifying checkpoint selection criterion, patience, or dedicated validation split",
+          "evidence": "The training process adopts hybrid precision technology to accelerate calculation, and at the same time, an early stop strategy is used to prevent overfitting.",
+          "location": "§Materials and methods > Multi-objective loss design; §Results"
+        },
+        "F07": {
+          "status": "ambiguous",
+          "value": "Table 3 specifies 1440/360 train-test splits (implying 360-image test set), whereas §Multi-objective loss design states balance coefficients yielding the identical 0.777 mAP@50 in Table 7 were chosen on a validation set without defining a separate val split",
+          "evidence": "The evaluation framework maintained identical train-test splits (1440/360 images) and preprocessing pipelines across all methods to ensure fair comparison.",
+          "location": "§Materials and methods > Multi-objective loss design; §Results, Table 3, Table 7"
+        },
+        "F08": {
+          "status": "ambiguous",
+          "value": "unclear",
+          "evidence": "based on validation set performance across the NEU-DET and DAGM datasets.",
+          "location": "§Materials and methods > Multi-objective loss design; §Results, Table 3, Table 7"
+        },
+        "F09": {
+          "status": "ambiguous",
+          "value": "512x512x3 / 512x512 stated as input to U-Net and ViT-B/16 in architecture description, but test/inference input dimensions and comparison baseline input sizes on NEU-DET are not stated",
+          "evidence": "where the 512 × 512 input undergoes 16 × 16 patch partitioning generating 1024 spatial tokens processed through 12 transformer layers with 768-dimensional hidden states",
+          "location": "§Materials and methods > Overall architecture design & Zero-shot detection module"
+        },
+        "F10": {
+          "status": "ambiguous",
+          "value": "300 epochs stated for end-to-end joint framework convergence experiment (Fig 6) and 100 epochs stated only for Table 2 generative-model synthesis; epoch budget for Table 3 detection benchmark and baselines not stated",
+          "evidence": "we conducted an end-to-end training experiment of 300 epochs on the entire system.",
+          "location": "§Results (Quality and efficiency of diffusion model generation; Training convergence analysis)"
+        },
+        "F11": {
+          "status": "not_reported_in_paper",
+          "value": "batch size not reported for detection experiments (Table 3 or 300-epoch training); batch size 32 is stated only for the NEU-DET generative synthesis comparison (Table 2)",
+          "evidence": "",
+          "location": "full text checked (§Results)"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "mentions 'different random seeds' for Table 7 loss-weight ablation without giving integer seed values",
+          "evidence": "",
+          "location": "full text checked (§Results, Table 7)"
+        },
+        "F13": {
+          "status": "ambiguous",
+          "value": "multiple runs reported as means WITHOUT dispersion (SD/CI/range): 3 seeds (Table 7, mAP@50=0.777), 5 runs (Table 6), and 100 runs (Table 2 generative synthesis); run count for Table 3 not explicitly stated",
+          "evidence": "Each configuration was evaluated three times with different random seeds to ensure statistical reliability, and the mean performance metrics are reported.",
+          "location": "§Results (Tables 2, 6, 7)"
+        },
+        "F14": {
+          "status": "reported",
+          "value": "rerun",
+          "evidence": "The evaluation framework maintained identical train-test splits (1440/360 images) and preprocessing pipelines across all methods to ensure fair comparison.",
+          "location": "§Results > Comparison with state-of-the-art detection methods, Table 3"
+        },
+        "F15": {
+          "status": "ambiguous",
+          "value": "NVIDIA RTX 3090 GPU (64GB RAM, PyTorch) reported in experimental configuration, but inference batch size, precision (training uses hybrid precision), warmup, and timing scope for Table 3 FPS are not stated",
+          "evidence": "The experimental environment was equipped with a workstation featuring an NVIDIA RTX 3090 graphics card and 64GB of memory, and experiments were conducted using the PyTorch deep learning framework.",
+          "location": "§Results > Experimental configuration; Table 3"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "only states further inquiries can be directed to the corresponding authors; no code URL",
+          "evidence": "",
+          "location": "full text checked; Data availability"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked; Data availability"
+        }
+      },
+      "main_result": {
+        "model": "Ours (Diffusion + ZSL)",
+        "map50": 77.7,
+        "map50_95": null,
+        "baseline": "DRAEM (second-best in Table 3; best supervised object detector is YOLOv8 at 69.7%)",
+        "baseline_map50": 71.8,
+        "improvement_pp": 5.9,
+        "single_run": null,
+        "evidence": "Table 3 reveals that the proposed diffusion-zero-shot framework achieves the highest mAP@50 of 0.777, outperforming DRAEM by 5.9% despite DRAEM’s competitive recall of 0.709.",
+        "location": "§Results > Comparison with state-of-the-art detection methods, Table 3"
+      }
+    }
+  ],
+  "code_links": [],
+  "coder_notes": "Re-coded by Gemini (Gemini 4 Hydrogen) on 2026-11-14. Serious methodological & reporting anomalies noted: (1) Old regex draft wrongly extracted MVTec AD 7:3 split for F02, generative-synthesis 100 epochs / 100 runs for F10/F13, YOLOv8 family, and hallucinated map50=75.0 / baseline=72.5. (2) Paper describes NEU-DET alongside DAGM 2007 and MVTec AD under 'composite material defects' and compares bounding-box detectors (Faster R-CNN 0.661, YOLOv5 0.682, YOLOv8 0.697) with anomaly/reconstruction methods (PaDiM 0.624, PatchCore 0.659, DRAEM 0.718) using mAP@50 in Table 3 (vs Ours 0.777, +5.9 pp over DRAEM, +8.0 pp over YOLOv8). (3) Table 5 'Overall average' across four composite materials reports identical mAP@50=0.777 and Recall=0.745 as Table 3 NEU-DET, and Table 3 F1-score (0.766) conflicts with Tables 6 and 7 optimal F1-score (0.738). (4) Table 6 states 5 runs while Table 7 (yielding same F1=0.738 and mAP@50=0.777) states 3 random-seed runs; no dispersion is ever reported, and Table 3 does not specify run count (single_run=null). (5) Several inline equations/hyperparameters in XML are embedded as <inline-graphic> GIFs omitted in txt_v2 (e.g., loss balance coefficients, which are visible in Table 7: 1.0, 1.0, 0.5, 0.1; initial lr 1e-4 appears in text later)."
+}

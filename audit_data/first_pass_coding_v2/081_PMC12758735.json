@@ -1,0 +1,255 @@
+{
+  "idx": 81,
+  "pmcid": "PMC12758735",
+  "eligibility": "include",
+  "exclusion_code": "",
+  "eligibility_reason": "Original research proposing EFEN-YOLOv8 (built on YOLOv8n) for bounding-box surface defect detection evaluated on NEU-DET and GC10-DET.",
+  "detector_family": "YOLOv8 (YOLOv8n; EFEN-YOLOv8)",
+  "is_preprint_or_version_note": "",
+  "datasets": [
+    {
+      "dataset": "NEU-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "1,800 images, 6 classes (300/class), 200x200 pixels, NEU [37]; Baidu Pan dataset link stored in GitHub repo",
+          "evidence": "The dataset contains 1,800 images across six surface defect categories, with 300 samples per class at 200×200 pixel resolution, as depicted in Fig 6.",
+          "location": "§Experimental > Datasets > NEU-DET dataset.; Data Availability"
+        },
+        "F02": {
+          "status": "reported",
+          "value": "train/test = 9:1 primary split (also 8:2 train/test split evaluated for robustness in Table 2 and Table 9)",
+          "evidence": "Training employs a primary 9:1 training-testing partition, with selected experiments utilizing an 8:2 split for robustness evaluation.",
+          "location": "§Experimental > Experimental configuration; Table 9"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "no split manifest or split seed integers reported in paper; Data Availability points to external GitHub/Baidu links (unverified offline)",
+          "evidence": "",
+          "location": "full text checked (including Data Availability)"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F05": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (§Comparative performance analysis mentions default hyperparameter configurations without stating pretraining vs from-scratch)"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (only train/test splits defined; no validation split or checkpoint selection criterion stated)"
+        },
+        "F07": {
+          "status": "ambiguous",
+          "value": "only 9:1 and 8:2 train-test partitions defined (no validation set); Tables 5-6 do not explicitly state whether metrics are evaluated on the test split, and Conclusion refers to the 5 random splits as 'five-fold cross-validation'",
+          "evidence": "Crucially, dataset shuffling was performed in each iteration to ensure statistical independence between training and testing partitions.",
+          "location": "§Experimental > Experimental configuration; §Robustness analysis of model performance; Tables 5, 6, 9; Conclusion"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "§Experimental > Experimental configuration; §Robustness analysis"
+        },
+        "F09": {
+          "status": "not_reported_in_paper",
+          "value": "only raw dataset resolution (200x200) stated; §Comparative performance analysis states input image dimensions were standardized across models without reporting numeric dimensions",
+          "evidence": "",
+          "location": "full text checked (§Comparative performance analysis)"
+        },
+        "F10": {
+          "status": "reported",
+          "value": "350 epochs",
+          "evidence": "Training hyperparameters include 350 epochs, initial learning rate of 0.01, batch size of 16, momentum coefficient of 0.937, and weight decay of 0.0005, optimized through stochastic gradient descent (SGD).",
+          "location": "§Experimental > Experimental configuration"
+        },
+        "F11": {
+          "status": "reported",
+          "value": "16 (training batch size)",
+          "evidence": "Training hyperparameters include 350 epochs, initial learning rate of 0.01, batch size of 16, momentum coefficient of 0.937, and weight decay of 0.0005, optimized through stochastic gradient descent (SGD).",
+          "location": "§Experimental > Experimental configuration"
+        },
+        "F12": {
+          "status": "ambiguous",
+          "value": "5 distinct random seeds stated for repeated runs/splits, but actual integer seed values are not reported",
+          "evidence": "This involved five independent experiments, each initialized with distinct random seeds, performed on the NEU-DET dataset using a 9:1 train-test split.",
+          "location": "§Experimental > Robustness analysis using random data splits"
+        },
+        "F13": {
+          "status": "reported",
+          "value": "5 independent runs with distinct random seeds; mean±SD and 95% CI reported (Table 9: 80.4±0.36 at 9:1, 76.1±0.31 at 8:2; Table 8 ablation components with paired t-tests)",
+          "evidence": "NEU-DET | 9:1 | 79.9 | 80.8 | 80.2 | 80.7 | 80.4 | 80.4±0.36 | [79.95, 80.85]",
+          "location": "§Experimental > Robustness analysis using random data splits; Table 8; Table 9"
+        },
+        "F14": {
+          "status": "reported",
+          "value": "rerun (open-source models retrained on NEU-DET with default hyperparameters and identical training protocols; literature methods [39-42] re-implemented under consistent conditions)",
+          "evidence": "Open-source architectures (YOLOv5, YOLOv8, YOLOv11, YOLOX, Faster R-CNN, SSD, RT-DETR) undergo retraining on the NEU-DET dataset using their respective default hyperparameter configurations and identical training protocols.",
+          "location": "§Experimental > Comparative performance analysis"
+        },
+        "F15": {
+          "status": "not_applicable",
+          "value": "no inference speed (FPS or latency) metric reported (tables report mAP50, Params, and GFLOPs only)",
+          "evidence": "",
+          "location": "Tables 1-9; §Experimental"
+        },
+        "F16": {
+          "status": "ambiguous",
+          "value": "https://github.com/01WineCool/YOLO (URL stated in Abstract and Data Availability; offline so accessibility and presence of training code pending verification)",
+          "evidence": "Code and datasets are available at: https://github.com/01WineCool/YOLO.",
+          "location": "Abstract; Data Availability"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "no trained weights URL explicitly stated in paper (GitHub repo URL claimed for code and datasets pending verification)",
+          "evidence": "",
+          "location": "full text checked (including Data Availability)"
+        }
+      },
+      "main_result": {
+        "model": "EFEN-YOLOv8",
+        "map50": 80.4,
+        "map50_95": null,
+        "baseline": "YOLOv8n",
+        "baseline_map50": 73.0,
+        "improvement_pp": 7.4,
+        "single_run": null,
+        "evidence": "The complete architecture incorporating all proposed components achieves 80.4% mAP, representing a remarkable 7.4% improvement over the baseline YOLOv8n.",
+        "location": "§Experimental > Ablation study; Table 5; Table 6; Table 9"
+      }
+    },
+    {
+      "dataset": "GC10-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "2,294 images, 10 classes, 2048x1000 pixels [38]; Baidu Pan dataset link stored in GitHub repo",
+          "evidence": "The GC10-DET dataset comprises 2,294 high-resolution images with dimensions of 2048×1000 pixels, encompassing ten distinct steel surface defect categories as illustrated in Fig 7.",
+          "location": "§Experimental > Datasets > GC10-DET dataset.; Data Availability"
+        },
+        "F02": {
+          "status": "reported",
+          "value": "train/test = 9:1 primary split (both 9:1 and 8:2 train/test ratios evaluated across 5 random shuffles in Table 9)",
+          "evidence": "Specifically, five independent experiments, each initialized with a distinct random seed, were conducted on both NEU-DET and GC10-DET datasets, evaluated across two train/test ratios (8:2 and 9:1).",
+          "location": "§Experimental > Experimental configuration; §Robustness analysis of model performance; Table 9"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "no split manifest or split seed integers reported in paper; Data Availability points to external GitHub/Baidu links (unverified offline)",
+          "evidence": "",
+          "location": "full text checked (including Data Availability)"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F05": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (only train/test splits defined; no validation split or checkpoint selection criterion stated)"
+        },
+        "F07": {
+          "status": "ambiguous",
+          "value": "only 9:1 and 8:2 train-test partitions defined (no validation set); Table 7 does not explicitly state whether metrics are evaluated on the test split, and Conclusion refers to the 5 random splits as 'five-fold cross-validation'",
+          "evidence": "Crucially, dataset shuffling was performed in each iteration to ensure statistical independence between training and testing partitions.",
+          "location": "§Experimental > Experimental configuration; §Robustness analysis of model performance; Table 7; Table 9; Conclusion"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "§Experimental > Experimental configuration; §Robustness analysis"
+        },
+        "F09": {
+          "status": "not_reported_in_paper",
+          "value": "only raw dataset resolution (2048x1000) stated; training and inference input dimensions not reported",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F10": {
+          "status": "reported",
+          "value": "350 epochs",
+          "evidence": "Training hyperparameters include 350 epochs, initial learning rate of 0.01, batch size of 16, momentum coefficient of 0.937, and weight decay of 0.0005, optimized through stochastic gradient descent (SGD).",
+          "location": "§Experimental > Experimental configuration"
+        },
+        "F11": {
+          "status": "reported",
+          "value": "16 (training batch size)",
+          "evidence": "Training hyperparameters include 350 epochs, initial learning rate of 0.01, batch size of 16, momentum coefficient of 0.937, and weight decay of 0.0005, optimized through stochastic gradient descent (SGD).",
+          "location": "§Experimental > Experimental configuration"
+        },
+        "F12": {
+          "status": "ambiguous",
+          "value": "5 distinct random seeds stated for repeated runs/splits, but actual integer seed values are not reported",
+          "evidence": "Specifically, five independent experiments, each initialized with a distinct random seed, were conducted on both NEU-DET and GC10-DET datasets, evaluated across two train/test ratios (8:2 and 9:1).",
+          "location": "§Experimental > Robustness analysis of model performance"
+        },
+        "F13": {
+          "status": "reported",
+          "value": "5 independent runs with distinct random seeds; mean±SD and 95% CI reported (Table 9: 72.1±1.63 at 9:1, 60.8±2.51 at 8:2)",
+          "evidence": "GC10-DET | 9:1 | 71.0 | 73.3 | 69.8 | 72.9 | 73.5 | 72.1±1.63 | [70.09, 74.11]",
+          "location": "§Experimental > Robustness analysis of model performance; Table 9"
+        },
+        "F14": {
+          "status": "not_reported_in_paper",
+          "value": "not explicitly stated for GC10-DET whether Table 7 baselines were retrained or cited (retraining/re-implementation explicitly stated only for NEU-DET in §Comparative performance analysis)",
+          "evidence": "",
+          "location": "§Experimental > Generalization experiment; Table 7"
+        },
+        "F15": {
+          "status": "not_applicable",
+          "value": "no inference speed (FPS or latency) metric reported (tables report mAP50 only for GC10-DET)",
+          "evidence": "",
+          "location": "Tables 4, 7, 9; §Experimental"
+        },
+        "F16": {
+          "status": "ambiguous",
+          "value": "https://github.com/01WineCool/YOLO (URL stated in Abstract and Data Availability; offline so accessibility and presence of training code pending verification)",
+          "evidence": "Code and datasets are available at: https://github.com/01WineCool/YOLO.",
+          "location": "Abstract; Data Availability"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "no trained weights URL explicitly stated in paper (GitHub repo URL claimed for code and datasets pending verification)",
+          "evidence": "",
+          "location": "full text checked (including Data Availability)"
+        }
+      },
+      "main_result": {
+        "model": "EFEN-YOLOv8",
+        "map50": 72.1,
+        "map50_95": null,
+        "baseline": "YOLOv8n",
+        "baseline_map50": 68.8,
+        "improvement_pp": 3.3,
+        "single_run": null,
+        "evidence": "Despite these challenges, our architecture achieves 72.1% overall detection accuracy, surpassing existing leading detectors by a substantial margin of 3.3% over YOLOv8n.",
+        "location": "§Experimental > Generalization experiment; Table 7; Table 9"
+      }
+    }
+  ],
+  "code_links": [
+    "https://github.com/01WineCool/YOLO",
+    "https://pan.baidu.com/s/1FQ6CAaefgFbefFkYMgrXog?pwd=p1gy",
+    "https://pan.baidu.com/s/1Ex4fLiH3v2EqbKVUvr87og?pwd=6ax3",
+    "https://github.com/ultralytics/ultralytics",
+    "https://github.com/ultralytics/yolov5"
+  ],
+  "coder_notes": "Re-coded by Gemini (Gemini 4 Hydrogen) on 2026-11-14. Previously regex-generated draft misidentified the model as YOLO11-improved, fabricated mAP50 values (75.0/72.5 and 65.0/62.5), missed GC10-DET F02, missed F11 batch size (16), missed F12/F13 5-seed robustness results (Tables 8-9), treated raw 200x200 resolution as F09, wrongly marked F15 reported despite zero FPS/latency metrics, and marked F16 reported without verifying the offline GitHub URL. Regarding single_run per v1.2: on NEU-DET, Table 8 Run 1 values (73.0, 75.2, 73.2, 76.0, 76.5) match Table 5 exactly (whereas Table 8 5-run means differ: 72.8, 75.5, 73.6, 75.7, 76.3), and 80.4 matches both Table 9 9:1 mean (80.4±0.36) and Run 5 (80.4), making it unclear whether Table 5/6 reflects a single run or 5-run mean; on GC10-DET, Table 7 Ours (72.1, with per-class mean 72.13) matches Table 9 9:1 mean (72.1±1.63; individual runs 71.0-73.5), yet Table 7 never explicitly states it summarizes the 5 Table 9 splits, so single_run=null for both datasets. Note also: Conclusion mislabels GC10-DET 72.1% mAP as '72.1% precision' and refers to the 5 repeated random train/test shuffles as 'five-fold cross-validation'; Table 7 mis-cites YOLOv11n with [45] instead of [44]."
+}

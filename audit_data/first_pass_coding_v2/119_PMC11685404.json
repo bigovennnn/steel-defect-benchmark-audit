@@ -1,0 +1,249 @@
+{
+  "idx": 119,
+  "pmcid": "PMC11685404",
+  "eligibility": "include",
+  "exclusion_code": "",
+  "eligibility_reason": "Proposes FOHR Net (CSPDarkNet-53 + MFAM multi-layer feature alignment + PANet + DFRM dual-branch feature reorganization) trained and evaluated for metal surface defect object detection on NEU-DET, GC10-DET, and APDDD (NEU-DET and GC10-DET coded per protocol; APDDD excluded as out of dataset scope).",
+  "detector_family": "FOHR Net (CSPDarkNet-53 + PANet + MFAM + DFRM)",
+  "is_preprint_or_version_note": "",
+  "datasets": [
+    {
+      "dataset": "NEU-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "NEU-DET dataset: 1,800 images across 6 classes (300 images per class: crazing Cr, inclusion In, patches Pa, pitted surface Ps, rolled-in scale Rs, scratches Sc)",
+          "evidence": "NEU-DET49: The dataset contains six types of surface defects of hot-rolled steel strips, including crazing (Cr), inclusion (In), patches (Pa), pitted surface (Ps), rolled-in scale (Rs), and scratches (Sc). Each type of defect contains 300 images.",
+          "location": "Experiment and analysis — Dataset"
+        },
+        "F02": {
+          "status": "reported",
+          "value": "Primary experiment (Tables 1-6): randomly divided into 7:3 train/test (1,260 train / 540 test / 1,800 sum); §Discussion Table 7 additionally evaluates a 7:1:2 train/val/test split without subset counts or CV fold count",
+          "evidence": "For experiments, the datasets are randomly divided into train and test sets with a ratio of 7:3, as shown in Table 1.",
+          "location": "Experiment and analysis — Dataset (Table 1); Discussion (Table 7)"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "No split file list, image IDs, or split script/seed reported",
+          "evidence": "",
+          "location": "Experiment and analysis (Dataset), Discussion, and Data availability checked"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "No duplicate, near-duplicate, or split-leakage audit reported",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F05": {
+          "status": "reported",
+          "value": "All models trained from scratch without pre-training weights ('without using pre-training weights')",
+          "evidence": "In order to ensure the fairness and reliability of the comparative experiments, all models are trained without using pre-training weights.",
+          "location": "Experiment and analysis — Experimental settings"
+        },
+        "F06": {
+          "status": "ambiguous",
+          "value": "500 training epochs with ambiguous early stopping ('to stop the model after 50 epochs' — unclear whether patience=50 or fixed stop), and no monitored metric or validation set in the primary 7:3 split (§Discussion Table 7 uses 7:1:2)",
+          "evidence": "To prevent overfitting, we used an early stopping value, which was to stop the model after 50 epochs.",
+          "location": "Experiment and analysis — Experimental settings"
+        },
+        "F07": {
+          "status": "ambiguous",
+          "value": "Main Tables 2, 5, and 6 evaluate under the 7:3 train/test split without explicitly naming 'test set' in captions/text, while §Discussion Table 7 separately presents 7:1:2 'cross-validation' results (81.5% mAP) without specifying fold count or val vs test evaluation",
+          "evidence": "The division of the dataset NEU-DET and GC10-DET with a training, validation, and test set ratio of 7:1:2. Table 7 shows the cross-validation results on the NEU-DET and GC10-DET datasets",
+          "location": "Experiment and analysis — Performance comparison (Tables 2, 5, 6); Discussion (Table 7)"
+        },
+        "F08": {
+          "status": "ambiguous",
+          "value": "unclear",
+          "evidence": "For experiments, the datasets are randomly divided into train and test sets with a ratio of 7:3, as shown in Table 1.",
+          "location": "Experiment and analysis — Dataset (Table 1) and Experimental settings (no validation set in primary 7:3 split despite early stopping; separate 7:1:2 split in Discussion Table 7)"
+        },
+        "F09": {
+          "status": "ambiguous",
+          "value": "640 x 640 specified alongside training parameters (Experimental settings) and in §MFAM architectural formula; test/inference input resolution not explicitly stated separately",
+          "evidence": "The batch size is set to 8, the initial learning rate is set to 0.01, the training epochs are 500, and the input image size is 640 × 640.",
+          "location": "Experiment and analysis — Experimental settings; Methodology"
+        },
+        "F10": {
+          "status": "reported",
+          "value": "500 epochs (with early stopping value stated as 'stop the model after 50 epochs')",
+          "evidence": "The batch size is set to 8, the initial learning rate is set to 0.01, the training epochs are 500, and the input image size is 640 × 640.",
+          "location": "Experiment and analysis — Experimental settings"
+        },
+        "F11": {
+          "status": "reported",
+          "value": "8",
+          "evidence": "The batch size is set to 8, the initial learning rate is set to 0.01, the training epochs are 500, and the input image size is 640 × 640.",
+          "location": "Experiment and analysis — Experimental settings"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "No random seed reported for splitting or training",
+          "evidence": "",
+          "location": "Experiment and analysis (Dataset, Experimental settings) and full text checked"
+        },
+        "F13": {
+          "status": "ambiguous",
+          "value": "Primary Tables 2, 5, and 6 report single figures without repeated runs; §Discussion claims 'repeatedly training and validating the model' ('cross-validation', Table 7) without reporting fold/run count k or dispersion (SD/CI/range)",
+          "evidence": "By dividing the dataset into different proportions and repeatedly training and validating the model, the stability and generalization ability of the model are ensured",
+          "location": "Discussion — Limitation and future work (Table 7)"
+        },
+        "F14": {
+          "status": "ambiguous",
+          "value": "Mixed/unclear provenance: Experimental settings states all models trained without pre-training weights (implying Table 2 baselines were rerun by authors), whereas Table 5 and Table 7 include cited literature methods (several with '-' missing FPS in Table 5) without clarifying rerun vs copied provenance",
+          "evidence": "In order to ensure the fairness and reliability of the comparative experiments, all models are trained without using pre-training weights.",
+          "location": "Experimental settings, Tables 2, 5, and 7"
+        },
+        "F15": {
+          "status": "ambiguous",
+          "value": "Training hardware/software reported (Intel Xeon Gold 6130 CPU, RTX 3090 24GB GPU, Windows 10, PyTorch 2.0.1, CUDA 11.8, cuDNN 8.6.0) and NEU-DET FPS=115 reported (Table 5), but inference batch size, input size, precision, warmup, and pre/post-processing scope omitted (Table 5 also mixes cited methods)",
+          "evidence": "experiments were conducted on a computer with an Intel Xeon Gold 6130 CPU, a NVIDIA GeForce RTX 3090 24GB GPU and the Windows10 operating system. The deep learning framework is PyTorch 2.0.1, CUDA 11.8 and cuDNN 8.6.0.",
+          "location": "Experiment and analysis — Experimental settings and Table 5"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "No author code repository URL reported (Data availability links only to NEU-DET, GC10-DET, and APDDD dataset portals)",
+          "evidence": "",
+          "location": "Data availability and [LINKS] checked"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "No author trained model weights URL reported",
+          "evidence": "",
+          "location": "Data availability and [LINKS] checked"
+        }
+      },
+      "main_result": {
+        "model": "FOHR Net",
+        "map50": 78.3,
+        "map50_95": null,
+        "baseline": "FOHR Net (w/o MFAM and DFRM)",
+        "baseline_map50": 76.1,
+        "improvement_pp": 2.2,
+        "single_run": null,
+        "evidence": "The mAP of the FOHR Net model reached 78.3%, achieving the best detection accuracy, which is 2.2% higher than the second-ranked YOLOv8s.",
+        "location": "Experiment and analysis — Performance comparison (Table 2, Table 5) and Ablation experiments (Table 6)"
+      }
+    },
+    {
+      "dataset": "GC10-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "GC10-DET dataset: 2,298 images across 10 defect classes (punching Pu, welding line Wl, crescent gap Cg, water spot Ws, oil spot Os, silk spot Ss, inclusion In, rolled pit Rp, crease Cr, waist fold Wf)",
+          "evidence": "It contains 2298 images and 10 defect types, namely, punching (Pu), welding line (Wl), crescent gap (Cg), water spot (Ws), oil spot (Os), silk spot (Ss), inclusion (In), rolled pit (Rp), crease (Cr), and waist fold (Wf).",
+          "location": "Experiment and analysis — Dataset"
+        },
+        "F02": {
+          "status": "reported",
+          "value": "Primary experiment (Tables 1-6): randomly divided into 7:3 train/test (1,608 train / 690 test / 2,298 sum); §Discussion Table 7 additionally evaluates a 7:1:2 train/val/test split without subset counts or CV fold count",
+          "evidence": "For experiments, the datasets are randomly divided into train and test sets with a ratio of 7:3, as shown in Table 1.",
+          "location": "Experiment and analysis — Dataset (Table 1); Discussion (Table 7)"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "No split file list, image IDs, or split script/seed reported",
+          "evidence": "",
+          "location": "Experiment and analysis (Dataset), Discussion, and Data availability checked"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "No duplicate, near-duplicate, or split-leakage audit reported",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F05": {
+          "status": "reported",
+          "value": "All models trained from scratch without pre-training weights ('without using pre-training weights')",
+          "evidence": "In order to ensure the fairness and reliability of the comparative experiments, all models are trained without using pre-training weights.",
+          "location": "Experiment and analysis — Experimental settings"
+        },
+        "F06": {
+          "status": "ambiguous",
+          "value": "500 training epochs with ambiguous early stopping ('to stop the model after 50 epochs' — unclear whether patience=50 or fixed stop), and no monitored metric or validation set in the primary 7:3 split (§Discussion Table 7 uses 7:1:2)",
+          "evidence": "To prevent overfitting, we used an early stopping value, which was to stop the model after 50 epochs.",
+          "location": "Experiment and analysis — Experimental settings"
+        },
+        "F07": {
+          "status": "ambiguous",
+          "value": "Main Tables 3, 5, and 6 evaluate under the 7:3 train/test split without explicitly naming 'test set' in captions/text, while §Discussion Table 7 separately presents 7:1:2 'cross-validation' results (71.8% mAP) without specifying fold count or val vs test evaluation",
+          "evidence": "The division of the dataset NEU-DET and GC10-DET with a training, validation, and test set ratio of 7:1:2. Table 7 shows the cross-validation results on the NEU-DET and GC10-DET datasets",
+          "location": "Experiment and analysis — Performance comparison (Tables 3, 5, 6); Discussion (Table 7)"
+        },
+        "F08": {
+          "status": "ambiguous",
+          "value": "unclear",
+          "evidence": "For experiments, the datasets are randomly divided into train and test sets with a ratio of 7:3, as shown in Table 1.",
+          "location": "Experiment and analysis — Dataset (Table 1) and Experimental settings (no validation set in primary 7:3 split despite early stopping; separate 7:1:2 split in Discussion Table 7)"
+        },
+        "F09": {
+          "status": "ambiguous",
+          "value": "640 x 640 specified alongside training parameters (Experimental settings) and in §MFAM architectural formula; test/inference input resolution not explicitly stated separately",
+          "evidence": "The batch size is set to 8, the initial learning rate is set to 0.01, the training epochs are 500, and the input image size is 640 × 640.",
+          "location": "Experiment and analysis — Experimental settings; Methodology"
+        },
+        "F10": {
+          "status": "reported",
+          "value": "500 epochs (with early stopping value stated as 'stop the model after 50 epochs')",
+          "evidence": "The batch size is set to 8, the initial learning rate is set to 0.01, the training epochs are 500, and the input image size is 640 × 640.",
+          "location": "Experiment and analysis — Experimental settings"
+        },
+        "F11": {
+          "status": "reported",
+          "value": "8",
+          "evidence": "The batch size is set to 8, the initial learning rate is set to 0.01, the training epochs are 500, and the input image size is 640 × 640.",
+          "location": "Experiment and analysis — Experimental settings"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "No random seed reported for splitting or training",
+          "evidence": "",
+          "location": "Experiment and analysis (Dataset, Experimental settings) and full text checked"
+        },
+        "F13": {
+          "status": "ambiguous",
+          "value": "Primary Tables 3, 5, and 6 report single figures without repeated runs; §Discussion claims 'repeatedly training and validating the model' ('cross-validation', Table 7) without reporting fold/run count k or dispersion (SD/CI/range)",
+          "evidence": "By dividing the dataset into different proportions and repeatedly training and validating the model, the stability and generalization ability of the model are ensured",
+          "location": "Discussion — Limitation and future work (Table 7)"
+        },
+        "F14": {
+          "status": "ambiguous",
+          "value": "Mixed/unclear provenance: Experimental settings states all models trained without pre-training weights (implying Table 3 baselines were rerun by authors), whereas Table 5 and Table 7 include cited literature methods (several with '-' missing FPS in Table 5) without clarifying rerun vs copied provenance",
+          "evidence": "In order to ensure the fairness and reliability of the comparative experiments, all models are trained without using pre-training weights.",
+          "location": "Experimental settings, Tables 3, 5, and 7"
+        },
+        "F15": {
+          "status": "ambiguous",
+          "value": "Training hardware/software reported (Intel Xeon Gold 6130 CPU, RTX 3090 24GB GPU, Windows 10, PyTorch 2.0.1, CUDA 11.8, cuDNN 8.6.0) and GC10-DET FPS=94 reported (Table 5), but inference batch size, input size, precision, warmup, and pre/post-processing scope omitted (Table 5 also mixes cited methods)",
+          "evidence": "experiments were conducted on a computer with an Intel Xeon Gold 6130 CPU, a NVIDIA GeForce RTX 3090 24GB GPU and the Windows10 operating system. The deep learning framework is PyTorch 2.0.1, CUDA 11.8 and cuDNN 8.6.0.",
+          "location": "Experiment and analysis — Experimental settings and Table 5"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "No author code repository URL reported (Data availability links only to NEU-DET, GC10-DET, and APDDD dataset portals)",
+          "evidence": "",
+          "location": "Data availability and [LINKS] checked"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "No author trained model weights URL reported",
+          "evidence": "",
+          "location": "Data availability and [LINKS] checked"
+        }
+      },
+      "main_result": {
+        "model": "FOHR Net",
+        "map50": 70.5,
+        "map50_95": null,
+        "baseline": "FOHR Net (w/o MFAM and DFRM)",
+        "baseline_map50": 64.4,
+        "improvement_pp": 6.1,
+        "single_run": null,
+        "evidence": "In contrast, the detection accuracy of FOHR Net reached 70.5% mAP, achieving the highest detection accuracy, which is 4.3% higher than the second-ranked YOLOv8s",
+        "location": "Experiment and analysis — Performance comparison (Table 3, Table 5) and Ablation experiments (Table 6)"
+      }
+    }
+  ],
+  "code_links": [],
+  "coder_notes": "Re-coded by Gemini (Gemini 4 Hydrogen) on 2026-11-14. Replaced legacy regex errors (wrongly extracted APDDD mAP 65.9 as GC10/NEU placeholder 65.9/63.4 and 65.0/62.5, mixed Discussion 7:1:2 split with primary 7:3 split, and mixed dataset sizes). Key findings & ambiguities: (1) Main paper evaluates 7:3 train/test splits (Table 1: NEU-DET 1260/540, GC10-DET 1608/690; APDDD excluded from datasets[] per scope) achieving 78.3% mAP / 115 FPS on NEU-DET (Table 2, Table 5) and 70.5% mAP / 94 FPS on GC10-DET (Table 3, Table 5). Against ablation baseline FOHR Net w/o MFAM & DFRM (Table 6: 76.1% NEU-DET, 64.4% GC10-DET), gains are +2.2 pp and +6.1 pp; against second-ranked YOLOv8s in Tables 2-3 (76.1% NEU-DET, 66.2% GC10-DET), §Performance comparison highlights +2.2 pp and +4.3 pp; (2) §Discussion Table 7 separately introduces a 7:1:2 train/val/test split described as 'cross-validation' (without fold count k, subset counts, or dispersion) reporting 81.5% on NEU-DET and 71.8% on GC10-DET; (3) Evaluation mAP IoU threshold (e.g. 0.5 vs 0.5:0.95) is never stated in §Evaluation metrics or Tables 2-7; (4) Data availability contains dataset links only (aistudio, kaggle, tianchi), no author code or weights."
+}

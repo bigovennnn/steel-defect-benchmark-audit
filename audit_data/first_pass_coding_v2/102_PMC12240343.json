@@ -1,0 +1,133 @@
+{
+  "idx": 102,
+  "pmcid": "PMC12240343",
+  "eligibility": "include",
+  "exclusion_code": "",
+  "eligibility_reason": "Original research training and evaluating YOLO object detectors (YOLOv7–YOLOv11 with and without SA-GAN augmentation, plus YOLOv11-RKNN INT8 edge deployment) for bounding-box defect detection on a 3-class subset of NEU-DET.",
+  "detector_family": "YOLO11 (with SA-GAN augmentation and YOLOv11-RKNN edge deployment)",
+  "is_preprint_or_version_note": "",
+  "datasets": [
+    {
+      "dataset": "NEU-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "3-class subset of NEU-DET (scratches, inclusions, patches; 300 original images/class = 900 total), expanded via cropping/flipping (2450) and SA-GAN to 3463 images (1063 inclusions, 1200 patches, 1200 scratches); 200x200 px; data link https://gitcode.com/open-source-toolkit/fa031",
+          "evidence": "Finally, the dataset was expanded to 3463 images, including 1063 inclusions, 1200 patches, and 1200 scratches.",
+          "location": "§3.1, Table 3, [FRONT DATA AVAILABILITY]"
+        },
+        "F02": {
+          "status": "reported",
+          "value": "train/val/test 80%/10%/10% of the expanded 3463-image dataset (2771 train, 346 val, 346 test per Table 3; Note: split performed AFTER offline cropping/flipping and SA-GAN expansion)",
+          "evidence": "The expanded dataset was divided into three parts: 80% for training, 10% for validation, and 10% for testing.",
+          "location": "§4.1, Table 3"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "no split file list or split seed in paper (Data Availability links dataset repository https://gitcode.com/open-source-toolkit/fa031, unverified offline)",
+          "evidence": "",
+          "location": "full text checked; [FRONT DATA AVAILABILITY]"
+        },
+        "F04": {
+          "status": "ambiguous",
+          "value": "vague mention of 'removing redundant data' after random cropping and flipping (expanding to 2450 images) without deduplication criteria; moreover, offline cropping/flipping and SA-GAN expanded the dataset (900 -> 3463) BEFORE the 80:10:10 train/val/test split, creating cross-split leakage risk",
+          "evidence": "The expansion operations included random cropping and flipping. After removing redundant data, the dataset was expanded to 2450 images",
+          "location": "§3.1, §4.1"
+        },
+        "F05": {
+          "status": "reported",
+          "value": "from scratch (no official pre-trained weights used for any compared model)",
+          "evidence": "All models were trained from scratch without using any official pre-trained weights.",
+          "location": "§4.2"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "validation set (10%) exists, but checkpoint selection criterion is not stated",
+          "evidence": "",
+          "location": "full text checked (including §4.1–§4.3 and tables)"
+        },
+        "F07": {
+          "status": "ambiguous",
+          "value": "train/val/test split defined (§4.1); test set explicitly named for qualitative predictions (Figs 11–12, §4.3) and cloud-vs-edge testing (§4.4), but Tables 5–6 do not explicitly specify whether quantitative metrics are from val or test",
+          "evidence": "Figs 11 and 12 compare the test-set labels with the corresponding predictions by YOLOv11 with SA-GAN.",
+          "location": "§4.1, §4.3, §4.4, Tables 5–6"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "§4.1, §4.3, Tables 5–6 (train/val/test split exists, checkpoint selection & Table 5–6 split unspecified)"
+        },
+        "F09": {
+          "status": "ambiguous",
+          "value": "Table 8 and §4.4 state 'Image pixel' 200 × 200 for inference speed evaluation (raw NEU-DET image resolution), whereas detector training and inference network input resize dimensions are not reported (6.3G FLOPs for YOLOv11 implies a larger input tensor)",
+          "evidence": "For an image with a pixel size of 200 × 200, the detection time of the cloud-side YOLOv11 model was 52.1ms, while that on the RK3568 edge was only 33.6ms.",
+          "location": "§4.4, Table 8"
+        },
+        "F10": {
+          "status": "reported",
+          "value": "300 epochs",
+          "evidence": "The number of epochs was set to 300, Stochastic Gradient Descent (SGD) was used as the optimiser, and the batch size was set to 16 to ensure that all models would converge.",
+          "location": "§4.2, Table 4"
+        },
+        "F11": {
+          "status": "reported",
+          "value": "16",
+          "evidence": "The number of epochs was set to 300, Stochastic Gradient Descent (SGD) was used as the optimiser, and the batch size was set to 16 to ensure that all models would converge.",
+          "location": "§4.2, Table 4"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F14": {
+          "status": "reported",
+          "value": "rerun",
+          "evidence": "To ensure a fair comparison, the YOLOv7, YOLOv8, YOLOv9, YOLOv10, and YOLOv11 models were trained on the same dataset and in the same environment.",
+          "location": "§4.2, §4.3, Table 5"
+        },
+        "F15": {
+          "status": "ambiguous",
+          "value": "Cloud NVIDIA RTX 4090 (32 GB, float32) and edge Rockchip RK3568 (NPU 1.0 TOPS, int8) reported for 'single-image detection time' (52.1 ms vs 33.6 ms), but inference batch size, warmup, and pre/post-processing scope are not explicitly stated",
+          "evidence": "the detection time for a single image was used to evaluate the detection speeds before and after the model was deployed.",
+          "location": "§4, §4.2, §4.4, Table 8"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "only dataset URL provided (https://gitcode.com/open-source-toolkit/fa031, described in Data Availability as workpiece surface defect data); no author code URL reported",
+          "evidence": "",
+          "location": "full text checked; [FRONT DATA AVAILABILITY]"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked; [FRONT DATA AVAILABILITY]"
+        }
+      },
+      "main_result": {
+        "model": "YOLOv11 with SA-GAN",
+        "map50": 85.1,
+        "map50_95": null,
+        "baseline": "YOLOv11 (without SA-GAN, Table 5; best competing detector with SA-GAN is YOLOv8 at 82.0%)",
+        "baseline_map50": 81.4,
+        "improvement_pp": 3.7,
+        "single_run": null,
+        "evidence": "Among the models, YOLOv11 with SA-GAN performed particularly well, as evidenced by its mAP@0.5 (85.1%) being better than that of the other models.",
+        "location": "§4.3, Table 5, Table 6"
+      }
+    }
+  ],
+  "code_links": [
+    "https://gitcode.com/open-source-toolkit/fa031"
+  ],
+  "coder_notes": "Re-coded by Gemini (Gemini 4 Hydrogen) on 2026-11-14. Key notes and inconsistencies: (1) Only 3 of the 6 NEU-DET classes (scratches, inclusions, patches; 300 images each = 900 total) were used, expanded offline via cropping/flipping and SA-GAN to 3463 images BEFORE the 80:10:10 train/val/test split (potential cross-split data leakage). (2) Internal discrepancies: §1 Introduction claims SA-GAN improves YOLOv11 mAP@0.5 from 83.52% to 91.23% on NEU-DET and edge model size is 18.3 MB, whereas Abstract and Tables 5/8 report YOLOv11 mAP@0.5 improving from 81.4% to 85.1% (+3.7 pp; or +3.1 pp over YOLOv8+SA-GAN 82.0%, +7.0 pp over YOLOv10+SA-GAN 78.1%) and edge model size 4,194 KB. (3) Data Availability mentions 'GitHub platform' while linking GitCode URL fa031 explicitly as a data/dataset repository (not author code). (4) Table 8 reports 'Image pixel' 200x200 alongside 6.3G FLOPs for YOLOv11 without stating training/inference network resize dimensions. (5) Also evaluates Tianchi aluminium profile dataset (87.0% mAP@0.5), outside NEU/GC10 audit scope."
+}

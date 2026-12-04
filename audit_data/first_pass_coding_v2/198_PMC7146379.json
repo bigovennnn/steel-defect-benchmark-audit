@@ -1,0 +1,251 @@
+{
+  "idx": 198,
+  "pmcid": "PMC7146379",
+  "eligibility": "include",
+  "exclusion_code": "",
+  "eligibility_reason": "Original research proposing EDDN (SSD/VGG16-based) and introducing GC10-DET, training and evaluating bounding-box defect detection on both NEU-DET and GC10-DET.",
+  "detector_family": "SSD (custom EDDN based on SSD/VGG16)",
+  "is_preprint_or_version_note": "",
+  "datasets": [
+    {
+      "dataset": "NEU-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "1800 gray-scale images, 6 classes (300 samples per class)",
+          "evidence": "The dataset includes 1800 gray-scale images, i.e., 300 samples in each class of surface defects.",
+          "location": "§4.1.1, Table 1"
+        },
+        "F02": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F05": {
+          "status": "ambiguous",
+          "value": "ImageNet pre-training explicitly stated for compared deep baselines in §4.3 (SSD: VGG16, YOLO-V2: Darknet19, YOLO-V3: Darknet53, Faster R-CNN: Resnet50); proposed SSD-based EDDN (VGG16 base per §3.3) is not separately named in §4.3 pre-training list",
+          "evidence": "The above-mentioned deep methods adopt a pre-trained model on the ImageNet, which can be helpful to extract basic image features including edge, texture and so on.",
+          "location": "§4.3, §3.3"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (§3.5 mentions 'cross validation' only for setting loss weight alpha=1)"
+        },
+        "F07": {
+          "status": "reported",
+          "value": "test (defined on 'all testing images' in §4.2 and 'testing set' in §4.6/Table 8, though split counts/ratio are not reported)",
+          "evidence": "Recall represents the ratio of correctly detected images and all testing images for each defect category.",
+          "location": "§4.2, §4.6, Table 8"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "§4.2, §4.3, full text checked"
+        },
+        "F09": {
+          "status": "not_reported_in_paper",
+          "value": "input dimensions not stated (prose calls SSD baseline 'SSD300', without reporting input resolution for EDDN or experiments)",
+          "evidence": "",
+          "location": "full text checked (including §3.3, §4.3, §4.4, tables)"
+        },
+        "F10": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (§4.3 mentions 'training iterations increase' without a count)"
+        },
+        "F11": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F14": {
+          "status": "reported",
+          "value": "rerun (hyperparameters tuned/assigned for deep and traditional baselines in §4.3/§4.5 and computational time measured on NEU-DET in Tables 7-8)",
+          "evidence": "Thus, we obtain the best learning rate as follows: SSD (0.0005), Faster-RCNN (0.01), YOLO-V2 (0.0005), and YOLO-v3 (0.0005).",
+          "location": "§4.3, §4.5, Tables 7-8"
+        },
+        "F15": {
+          "status": "ambiguous",
+          "value": "server hardware stated in §3.2 (32G RAM, 'GPU cards of NVIDIA RTX 2082ti' [sic]) and Table 8/§4.6 report single-image (27 ms) and whole testing-set (6 s) time on NEU-DET, but explicit batch size, GPU count, precision, warmup, and pre/post-processing scope are not stated",
+          "evidence": "Server The running memory is 32G with the GPU cards of NVIDIA RTX 2082ti.",
+          "location": "§3.2, §4.6, Tables 7-8"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "no code link reported (the GitHub URL in §4.1.2 hosts the GC10-DET dataset)",
+          "evidence": "",
+          "location": "§4.1.2, full text checked"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        }
+      },
+      "main_result": {
+        "model": "EDDN (Proposed Method)",
+        "map50": 72.4,
+        "map50_95": null,
+        "baseline": "SSD (SSD300)",
+        "baseline_map50": 72.4,
+        "improvement_pp": 0.0,
+        "single_run": null,
+        "evidence": "mAP | 0.724 | 0.711 | 0.503 | 0.453 | 0.724",
+        "location": "Table 3, Table 6, §4.4.1"
+      }
+    },
+    {
+      "dataset": "GC10-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "3570 gray-scale images, 10 classes, GitHub link",
+          "evidence": "GC10-DET | 3570 | 10 | punching, weld line, crescent gap, water spot, oil spot, silk spot, inclusion, rolled pit, crease, waist folding",
+          "location": "Table 1, §4.1.2"
+        },
+        "F02": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F05": {
+          "status": "ambiguous",
+          "value": "ImageNet pre-training explicitly stated for compared deep baselines in §4.3 (SSD: VGG16, YOLO-V2: Darknet19, YOLO-V3: Darknet53, Faster R-CNN: Resnet50); proposed SSD-based EDDN (VGG16 base per §3.3) is not separately named in §4.3 pre-training list",
+          "evidence": "The above-mentioned deep methods adopt a pre-trained model on the ImageNet, which can be helpful to extract basic image features including edge, texture and so on.",
+          "location": "§4.3, §3.3"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (§3.5 mentions 'cross validation' only for setting loss weight alpha=1)"
+        },
+        "F07": {
+          "status": "reported",
+          "value": "test (defined on 'all testing images' in §4.2 and 'testing set' in §4.6/Table 8, though split counts/ratio are not reported)",
+          "evidence": "Recall represents the ratio of correctly detected images and all testing images for each defect category.",
+          "location": "§4.2, §4.6, Table 8"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "§4.2, §4.3, full text checked"
+        },
+        "F09": {
+          "status": "not_reported_in_paper",
+          "value": "input dimensions not stated (prose calls SSD baseline 'SSD300', without reporting input resolution for EDDN or experiments)",
+          "evidence": "",
+          "location": "full text checked (including §3.3, §4.3, §4.4, tables)"
+        },
+        "F10": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (§4.3 mentions 'training iterations increase' without a count)"
+        },
+        "F11": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F14": {
+          "status": "reported",
+          "value": "rerun (hyperparameters tuned/assigned for deep baselines in §4.3 and computational time measured on GC10-DET in Table 8)",
+          "evidence": "Thus, we obtain the best learning rate as follows: SSD (0.0005), Faster-RCNN (0.01), YOLO-V2 (0.0005), and YOLO-v3 (0.0005).",
+          "location": "§4.3, Table 8"
+        },
+        "F15": {
+          "status": "ambiguous",
+          "value": "server hardware stated in §3.2 (32G RAM, 'GPU cards of NVIDIA RTX 2082ti' [sic]) and Table 8/§4.6 report single-image (33 ms) and whole testing-set (8 s) time on GC10-DET, but explicit batch size, GPU count, precision, warmup, and pre/post-processing scope are not stated",
+          "evidence": "Server The running memory is 32G with the GPU cards of NVIDIA RTX 2082ti.",
+          "location": "§3.2, §4.6, Tables 7-8"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "no code link reported (the GitHub URL in §4.1.2 hosts the GC10-DET dataset)",
+          "evidence": "",
+          "location": "§4.1.2, full text checked"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        }
+      },
+      "main_result": {
+        "model": "EDDN (Proposed Method)",
+        "map50": 65.1,
+        "map50_95": null,
+        "baseline": "SSD (SSD300)",
+        "baseline_map50": 63.5,
+        "improvement_pp": 1.6,
+        "single_run": null,
+        "evidence": "mAP | 0.635 | 0.627 | 0.433 | 0.388 | 0.651",
+        "location": "Table 5, §4.4.2"
+      }
+    }
+  ],
+  "code_links": [
+    "https://github.com/lvxiaoming2019/GC10-DET-Metallic-Surface-Defect-Datasets"
+  ],
+  "coder_notes": "Re-coded by Gemini (Gemini 4 Hydrogen) on 2026-11-14. Corrections vs regex extraction: (1) detector_family fixed from Faster R-CNN to SSD-based EDDN; (2) F16 changed from reported to not_reported_in_paper because the GitHub URL in §4.1.2 hosts the GC10-DET dataset, not training code; (3) main_result fixed from fabricated 75.0/72.5 (NEU-DET) and 65.0/62.5 (GC10-DET) to actual Table 3 (EDDN 72.4% vs SSD 72.4%, +0.0 pp) and Table 5 (EDDN 65.1% vs SSD 63.5%, +1.6 pp); (4) F05, F07, F14, F15 updated from full text and tables. Internal paper inconsistencies/typos: (a) §4.4.2 copy-pastes the NEU-DET prose ('and the mAP can reach 0.724') into the GC10-DET subsection even though Table 5 reports GC10-DET mAP = 0.651; (b) Table 3 subheader reads 'AP | Recall' instead of 'Types | AP'; (c) Table 7 caption says 'for deep methods' (with 'AP' subheader) while listing traditional methods, and Table 8 caption says 'for traditional methods' while listing deep methods; (d) 'NVIDIA RTX 2082ti' in §3.2 is a typo for RTX 2080 Ti; (e) Tables 3 and 5 report 'mAP' without explicitly stating IoU=0.5 threshold (standard VOC/SSD convention, mapped to map50)."
+}

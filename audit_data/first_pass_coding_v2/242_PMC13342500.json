@@ -1,0 +1,134 @@
+{
+  "idx": 242,
+  "pmcid": "PMC13342500",
+  "eligibility": "include",
+  "exclusion_code": "",
+  "eligibility_reason": "Original research proposing MBDANet (YOLOv8n-based) with BCKD distillation (YOLOv8s teacher) and evaluating bounding-box object detection on NEU-DET (Steel Surface Defect Dataset), PKU-Market-PCB, and DeepPCB.",
+  "detector_family": "YOLOv8 (MBDANet, based on YOLOv8n with YOLOv8s teacher)",
+  "is_preprint_or_version_note": "",
+  "datasets": [
+    {
+      "dataset": "NEU-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "1800 images, 6 classes (Crazing, Inclusion, Patches, Pitted Surface, Rolled-in_Scale, Scratches), Northeastern University Steel Surface Defect Dataset",
+          "evidence": "The Steel Surface Defect is a typical industrial defect detection dataset that contains 1800 high-quality images. It includes six types of defects: Crazing, Inclusion, Patches, Pitted Surface, Rolled-in_Scale, and Scratches.",
+          "location": "§Experimental and visualization results > The experiment of knowledge distillation"
+        },
+        "F02": {
+          "status": "not_reported_in_paper",
+          "value": "8:1:1 random split (after augmentation to 2818 images) is described only for PKU-Market-PCB; train/val/test split ratio and counts for NEU-DET (1800 images) are not reported",
+          "evidence": "",
+          "location": "full text checked (§Experimental setup and data preparation describes 8:1:1 split only for PKU-Market-PCB; §The experiment of knowledge distillation)"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and Data availability)"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (offline augmentation is described only for PKU-Market-PCB)"
+        },
+        "F05": {
+          "status": "not_reported_in_paper",
+          "value": "only states teacher YOLOv8s, student MBDANet (based on YOLOv8n), and YOLOv8n default hyperparameters; pretrained weights vs training from scratch not reported",
+          "evidence": "",
+          "location": "full text checked (§Methodology, §Experimental setup and data preparation)"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including Tables 1-6)"
+        },
+        "F07": {
+          "status": "not_reported_in_paper",
+          "value": "unclear (evaluation split—val vs test—for Table 3 and Table 4 NEU-DET results is not stated)",
+          "evidence": "",
+          "location": "full text checked (Tables 3-4, §The experiment of knowledge distillation)"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F09": {
+          "status": "reported",
+          "value": "640x640 (Table 1; explicitly unified across experiments in §The experiment of knowledge distillation; inference resolution not separately stated for NEU-DET)",
+          "evidence": "Input imagesize | 640 x 640\nTraining epochs | 100\nBatch size | 4",
+          "location": "Table 1; unified via §Experimental and visualization results > The experiment of knowledge distillation"
+        },
+        "F10": {
+          "status": "reported",
+          "value": "100 epochs (Table 1; unified across experiments in §The experiment of knowledge distillation)",
+          "evidence": "Input imagesize | 640 x 640\nTraining epochs | 100\nBatch size | 4",
+          "location": "Table 1; unified via §Experimental and visualization results > The experiment of knowledge distillation"
+        },
+        "F11": {
+          "status": "reported",
+          "value": "4 (Table 1; unified across experiments in §The experiment of knowledge distillation)",
+          "evidence": "Input imagesize | 640 x 640\nTraining epochs | 100\nBatch size | 4",
+          "location": "Table 1; unified via §Experimental and visualization results > The experiment of knowledge distillation"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F14": {
+          "status": "reported",
+          "value": "rerun (YOLOv8n baseline and MBDANet variants trained/evaluated on NEU-DET under consistent Table 1-2 parameters and settings)",
+          "evidence": "To ensure the fairness of the experimental results, the experimental parameters and settings are consistent with those described in Sect. \"Experimental setup and datapreparation\" for the other experiments.",
+          "location": "§Experimental and visualization results > The experiment of knowledge distillation, Table 4, Fig 17"
+        },
+        "F15": {
+          "status": "not_applicable",
+          "value": "no inference speed (FPS or latency) reported for NEU-DET (Conclusion 4 ms / 243 FPS vs 514 FPS is reported for the 96.6% mAP PCB model)",
+          "evidence": "",
+          "location": "full text checked (Tables 3-4, §The experiment of knowledge distillation, §Conclusion)"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "no author code link (Data availability only lists PKU-Market-PCB URL; ref [40] cites ultralytics/ultralytics)",
+          "evidence": "",
+          "location": "full text checked (Data availability, References)"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        }
+      },
+      "main_result": {
+        "model": "MBDANet+BCKD",
+        "map50": 76.8,
+        "map50_95": null,
+        "baseline": "YOLOv8n",
+        "baseline_map50": 73.1,
+        "improvement_pp": 3.7,
+        "single_run": null,
+        "evidence": "mAP | PCB defect dataset | 0.939 | 0.956 | 0.966\nSteel surface defect dataset | 0.731 | 0.749 | 0.768",
+        "location": "Table 4, Table 3"
+      }
+    }
+  ],
+  "code_links": [
+    "https://github.com/ultralytics/ultralytics",
+    "https://robotics.pkusz.edu.cn/resources/dataset/"
+  ],
+  "coder_notes": "Re-coded by Gemini (Gemini 4 Hydrogen) on 2026-11-14. Corrected cross-dataset errors in previous regex output: (1) previous main_result took 96.6% (PCB dataset) instead of Steel Surface Defect Dataset (NEU-DET) where Table 4 gives MBDANet+BCKD=0.768 (76.8%), MBDANet=0.749 (74.9%), and baseline YOLOv8n=0.731 (73.1%), i.e. +3.7 pp over YOLOv8n; (2) 8:1:1 random split and offline augmentation to 2818 images in §Experimental setup and data preparation apply only to PKU-Market-PCB, NOT NEU-DET; (3) §The experiment of knowledge distillation explicitly states 'experimental parameters and settings are consistent with those described in Sect. Experimental setup and datapreparation', so Table 1 training settings (640x640, 100 epochs, batch size 4) apply to NEU-DET; (4) F15 changed to not_applicable because no FPS/latency is reported for NEU-DET (Conclusion 4 ms / 243 FPS refers to the 96.6% mAP PCB model). Note internal inconsistency in Abstract: Abstract states '2.7%, 3.7% and 4.5%' increases for 'PCB, DeepPCB and Steel Surface Defect Dataset' respectively, swapping DeepPCB (+4.5 pp: 0.985 vs 0.940 in Table 4 and line 127) and Steel Surface Defect Dataset (+3.7 pp: 0.768 vs 0.731 in Table 4). Also XML has inline-formula <inline-graphic> symbols missing in txt_v2 (e.g., 640640 for 640x640 and FPS 25 for FPS>=25 in Conclusion). Table 3/4 label metric as 'mAP' without explicitly specifying IoU@0.50."
+}

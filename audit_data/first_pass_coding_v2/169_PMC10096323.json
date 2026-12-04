@@ -1,0 +1,131 @@
+{
+  "idx": 169,
+  "pmcid": "PMC10096323",
+  "eligibility": "include",
+  "exclusion_code": "",
+  "eligibility_reason": "Original research proposing CG-Net (based on YOLOv5s) and evaluating bounding-box strip surface defect detection on NEU-DET (alongside NEU-CLS).",
+  "detector_family": "YOLOv5 (custom CG-Net based on YOLOv5s)",
+  "is_preprint_or_version_note": "",
+  "datasets": [
+    {
+      "dataset": "NEU-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "1800 grayscale images, 6 classes (300 each), 200x200 pixels",
+          "evidence": "NEU-DET dataset: scratches, patches, pitted surface, inclusion, crazing and rolled oxide scale. Each defect type has 300 images with a resolution of 200 by 200 pixels. There are 1800 grayscale images in total.",
+          "location": "§4.1.1"
+        },
+        "F02": {
+          "status": "reported",
+          "value": "train/test 90%:10% (1620/180)",
+          "evidence": "The NEU-DET dataset was divided into a training set and a test set in a ratio of 90% and 10%, so 1620 samples were used for training and 180 samples were used for testing.",
+          "location": "§4.1.1"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F05": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "only train/test split defined; no validation set or checkpoint selection rule stated",
+          "evidence": "",
+          "location": "§4.1.1, §4.2, full text checked"
+        },
+        "F07": {
+          "status": "reported",
+          "value": "test (180 images)",
+          "evidence": "The test set was used to evaluate the accuracy of the trained network in identifying surface defects.",
+          "location": "§4.1.1, §4.3, Table 5"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "§4.1.1, §4.2, full text checked"
+        },
+        "F09": {
+          "status": "reported",
+          "value": "640x640 (uniformly transformed)",
+          "evidence": "The input image was uniformly transformed to a size of 640 × 640 and normalized.",
+          "location": "§4.2"
+        },
+        "F10": {
+          "status": "reported",
+          "value": "150 epochs",
+          "evidence": "The network training process consisted of 150 epochs.",
+          "location": "§4.2"
+        },
+        "F11": {
+          "status": "reported",
+          "value": "8",
+          "evidence": "The random gradient (SGD) descent optimizer was used, the batch size was 8 and the linear attenuation learning rate scheduling strategy was adopted",
+          "location": "§4.2"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F14": {
+          "status": "ambiguous",
+          "value": "rerun (implied: YOLOv5-s matches Table 1 baseline, backbone-replaced YOLOv5 variants are constructed, and FPS over 180 test images is reported for all Table 5 models, though identical training setup across YOLOv3/YOLOv7-tiny is not explicitly stated)",
+          "evidence": "we compared our approach to a number of recent models, including the networks YOLOv3, Yolov3-tiny, YOLOv5s and YOLOv7-tiny. In addition, we replaced the default backbone of YOLOv5s with the lightweight backbone MobileNetV3, ShuffleNetv2 and GhostNet.",
+          "location": "§4.5, Table 1, Table 5"
+        },
+        "F15": {
+          "status": "ambiguous",
+          "value": "NVIDIA GeForce RTX 3090 (24 GB) GPU and Intel i9-10980XE CPU (3.00 GHz) stated in §4.2, and FPS averaged over 180 test images in §4.3 (640x640 input), but inference batch size, precision, warmup, and pre/post-processing inclusion are not stated",
+          "evidence": "This experiment used an NVIDIA GeForce RTX 3090 graphics card with 24 gigabytes of video memory and an Interl 3.00 GHz i9-10980XE CPU.",
+          "location": "§4.2, §4.3, Table 5"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "Data Availability Statement states modeling codes cannot be shared at this time (part of an ongoing study)",
+          "evidence": "",
+          "location": "Data Availability Statement, full text checked"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "Data Availability Statement, full text checked"
+        }
+      },
+      "main_result": {
+        "model": "CG-Net",
+        "map50": 75.9,
+        "map50_95": 39.9,
+        "baseline": "YOLOv5s",
+        "baseline_map50": 69.6,
+        "improvement_pp": 6.3,
+        "single_run": null,
+        "evidence": "CG-Net | 75.9 | 39.9 | 2.3 | 6.5 | 105",
+        "location": "Table 5, Table 1, Abstract, §1, §5"
+      }
+    }
+  ],
+  "code_links": [],
+  "coder_notes": "Re-coded by Gemini (Gemini 4 Hydrogen) on 2026-11-14. Also evaluates on NEU-CLS (Tables 2, 4, 6; excluded from datasets array per scope). Corrections vs old regex extraction: detector_family fixed from YOLOv7 to YOLOv5 (CG-Net); F09 fixed from raw 200x200 to 640x640; F02 and F07 extracted as reported; F15 changed from reported to ambiguous (missing inference batch/precision/pre-post-processing); main_result fixed from fabricated 75.0/72.5 to 75.9 vs 69.6 (+6.3 pp, mAP50:95=39.9). Note on text discrepancy: §4.4 says experiment 6 accuracy is '4% higher' than experiment 1, corresponding to mAP50:95 (39.9% vs 35.9%, +4.0 pp) as §4.3 states mAP50:95 replaced mAP50, whereas Abstract and §5 report mAP50=75.9% (+6.3 pp over YOLOv5s 69.6%)."
+}

@@ -1,0 +1,73 @@
+{
+  "overall_pass": true,
+  "checks": {
+    "springer_sn_jnl_structure": {
+      "pass": true,
+      "detail": "sn-jnl[sn-apa/sn-basic]=True, zero_intro_subheadings=True"
+    },
+    "abstract_springer_compliance": {
+      "pass": true,
+      "detail": "words=241 (150-250), zero_math=True, zero_jargon=True"
+    },
+    "literature_f04_and_corpus_counts": {
+      "pass": true,
+      "detail": "130/181, 1319 quotes, F04=3(1.7%), F08=8(4.4%; 6 sep/2 same), zero \\todo"
+    },
+    "terminology_and_collision_hygiene": {
+      "pass": true,
+      "detail": "found_raw=[], zero_exp_E_collision=True"
+    },
+    "stats_json_297_consistency": {
+      "pass": true,
+      "detail": "checked=['2.61', '8.87', '4.08', '3.56', '3.86', '3.00'], missing=[], tab6_bad=[], old_e7_withheld=True"
+    },
+    "fix100_mod10s_and_split_interaction": {
+      "pass": true,
+      "detail": "integrity_100=True, missing_tokens=[]"
+    },
+    "audit_mean_compliance": {
+      "pass": true,
+      "detail": "n_evals=181, expected='5.39 \\pm 2.09' in text=True"
+    },
+    "fig04_and_tab3_match_rollup": {
+      "pass": true,
+      "detail": "fig04_reads_rollup=True, tab3_mismatched=[]"
+    },
+    "claimed_deltas_traceability": {
+      "pass": true,
+      "detail": "n=172, missing=[]"
+    },
+    "training_protocol_matches_args": {
+      "pass": true,
+      "detail": "rtdetr_runs=20 auto/AdamW=True, yolo_runs=80 SGD=True, disclosed=True"
+    },
+    "dose_and_missed_pair_traceability": {
+      "pass": true,
+      "detail": "checked=['L=438.0', '+3.51 \\\\pm 3.52', '64 of those', '26 cases on $G_0$, including 14 between training and test', '7--14 per split touch'], missing=[]"
+    },
+    "no_stale_phrases": {
+      "pass": true,
+      "detail": "found=[]"
+    },
+    "figure_pipeline_and_examples_sync": {
+      "pass": true,
+      "detail": "fig05 uses 0.95/0.90; fig06b & figG PDFs present & cited"
+    },
+    "bibtex_and_latex_clean_build": {
+      "pass": true,
+      "detail": "bib_entries_ok=True, bbl_clean=True, blg_zero_err_warn=True, log_clean=True, max_overfull_pt=0.00"
+    },
+    "reviewer_sensitivity_and_order": {
+      "pass": true,
+      "detail": "missing=[], banned=[], order={'fig': 'eq=True(16)', 'tab': 'eq=True(19)', 'app': 'eq=True(3)'}, d123_ok=True"
+    },
+    "external_cohort_traceability": {
+      "pass": true,
+      "detail": "pmc_f08_state=t021 consistent=True, missing=[], table_bad=[]"
+    },
+    "human_validation_hook": {
+      "pass": true,
+      "detail": "switch_on=True, repo_updated=True, abs_rel_ok=True, app_range_ok=True, report_exists=True, placeholders_left=False, hv_missing=[], hv_stale=[], tierA_csv_ok=True"
+    }
+  }
+}

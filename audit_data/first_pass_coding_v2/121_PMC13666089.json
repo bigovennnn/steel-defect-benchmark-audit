@@ -1,0 +1,135 @@
+{
+  "idx": 121,
+  "pmcid": "PMC13666089",
+  "eligibility": "include",
+  "exclusion_code": "",
+  "eligibility_reason": "Original research proposing ACFNet (YOLO11/C3k2-based) primarily for photovoltaic defect detection and evaluating cross-domain generalization on NEU-Det (NEU-DET) against eleven detectors in §4.4 (Table 11).",
+  "detector_family": "YOLO11 (ACFNet, CSPNet/C3k2-based)",
+  "is_preprint_or_version_note": "",
+  "datasets": [
+    {
+      "dataset": "NEU-DET",
+      "fields": {
+        "F01": {
+          "status": "not_reported_in_paper",
+          "value": "only 6 defect categories named (Cr, In, Pa, Ps, Rs, Sc) and Song & Yan 2013 [62] cited; neither total image count nor dataset download link is given for NEU-Det",
+          "evidence": "",
+          "location": "§4.4, Data Availability Statement, References [62]"
+        },
+        "F02": {
+          "status": "not_reported_in_paper",
+          "value": "8:1:1 train/val/test split in §4.1.1 applies only to 'both datasets' (PVEL-AD and PV-Multi-Defect); NEU-Det split ratio and sample counts are not reported",
+          "evidence": "",
+          "location": "§4.1.1, §4.4"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including §4.1, §4.4, Data Availability Statement)"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no duplicate/near-duplicate leakage audit mentioned)"
+        },
+        "F05": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (§4.1.3, §4.2.1, §4.4; no pretraining source vs. from-scratch training stated)"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (§4.1.3, §4.4; no checkpoint selection criterion stated)"
+        },
+        "F07": {
+          "status": "not_reported_in_paper",
+          "value": "Table 11 does not state whether NEU-Det metrics are evaluated on a validation or test split",
+          "evidence": "",
+          "location": "§4.4, Table 11"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "§4.4, Table 11 (neither NEU-Det split structure nor checkpoint selection nor evaluation split is reported)"
+        },
+        "F09": {
+          "status": "ambiguous",
+          "value": "640x640 train and test stated in §4.1.3 Implementation Details, but §4.1 is framed around PV EL datasets and §4.4 does not confirm whether applied to NEU-Det",
+          "evidence": "All input images are resized to 640×640 for both training and testing.",
+          "location": "§4.1.3, §4.4"
+        },
+        "F10": {
+          "status": "ambiguous",
+          "value": "300 epochs stated in §4.1.3 Implementation Details, but §4.1 is framed around PV EL datasets and §4.4 does not confirm whether applied to NEU-Det",
+          "evidence": "The model is trained for 300 epochs with a batch size of 16.",
+          "location": "§4.1.3, §4.4"
+        },
+        "F11": {
+          "status": "ambiguous",
+          "value": "16 stated in §4.1.3 Implementation Details, but §4.1 is framed around PV EL datasets and §4.4 does not confirm whether applied to NEU-Det",
+          "evidence": "The model is trained for 300 epochs with a batch size of 16.",
+          "location": "§4.1.3, §4.4"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "five fixed random seeds mentioned only for PVEL-AD and PV-Multi-Defect (§4.2.2, Table 3, §4.3.1), with no seed integers given",
+          "evidence": "",
+          "location": "§4.2.2, Table 3, §4.4"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "5-seed mean ± SD reported only for PVEL-AD and PV-Multi-Defect (Tables 3, 6); Table 11 on NEU-Det gives single point values without repeated runs or dispersion",
+          "evidence": "",
+          "location": "§4.2.2, Table 3, §4.4, Table 11"
+        },
+        "F14": {
+          "status": "ambiguous",
+          "value": "§4.2.1 states comparing methods ran official codes with default settings for Tables 1-2 (PV datasets), while §4.4 does not explicitly confirm whether the 11 NEU-Det baselines in Table 11 were rerun under the same protocol",
+          "evidence": "The results of comparing methods are obtained by running official codes with default parameter settings.",
+          "location": "§4.2.1, §4.4, Table 11"
+        },
+        "F15": {
+          "status": "not_applicable",
+          "value": "no inference FPS or latency reported for NEU-Det (Table 11 reports accuracy metrics only; Table 5 speed metrics are in §4.2.4 for PV models)",
+          "evidence": "",
+          "location": "§4.2.4, Table 5, §4.4, Table 11"
+        },
+        "F16": {
+          "status": "ambiguous",
+          "value": "https://github.com/kaikaichen66/ACFNet (commit 070edf6 stated in Data Availability Statement with reproduction instructions; repo accessibility, training code, and NEU-Det scripts unverified offline)",
+          "evidence": "Our code is available at https://github.com/kaikaichen66/ACFNet, accessed on 5 August 2026 (commit 070edf6)",
+          "location": "Data Availability Statement"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (Data Availability Statement mentions code and reproduction instructions, not trained weights)"
+        }
+      },
+      "main_result": {
+        "model": "ACFNet",
+        "map50": 80.1,
+        "map50_95": null,
+        "baseline": "YOLOv11",
+        "baseline_map50": 76.6,
+        "improvement_pp": 3.5,
+        "single_run": null,
+        "evidence": "ACFNet achieves the highest mAP of 0.801, outperforming all competing methods. Compared with Deformable DETR, YOLOv11, and YOLO26, ACFNet improves the mAP by 0.020, 0.035, and 0.026, respectively.",
+        "location": "§4.4, Table 11"
+      }
+    }
+  ],
+  "code_links": [
+    "https://github.com/kaikaichen66/ACFNet",
+    "https://github.com/binyisu/PVEL-AD",
+    "https://github.com/CCNUZFW/PV-Multi-Defect"
+  ],
+  "coder_notes": "Re-coded by Gemini (Gemini 4 Hydrogen) on 2026-11-14. NEU-Det is a secondary cross-domain generalization experiment in §4.4 (Table 11); primary experiments in §4.1-4.3 and §4.5 use photovoltaic datasets PVEL-AD and PV-Multi-Defect. Do not extrapolate PV-specific settings to NEU-Det: §4.1.1 8:1:1 split explicitly refers only to 'both datasets' (PVEL-AD and PV-Multi-Defect), §4.2.2/Table 3 5-seed mean±SD and §4.2.4/Table 5 A100/RTX 4090 FPS apply only to the PV datasets, and §4.1.3 Implementation Details (640x640, 300 epochs, batch 16) ends mentioning EL images without confirming whether §4.4 NEU-Det used identical settings (hence F09-F11 marked ambiguous). For main_result on NEU-Det (Table 11), YOLOv11 (76.6% mAP@0.5) is ACFNet's C3k2/CSPNet base architecture (also confirmed as 'Baseline' in PV Tables 6 & 8) and is explicitly compared in §4.4 (+3.5 pp to 80.1%); Table 11 also reports Deformable DETR (78.1%, +2.0 pp) and YOLO26 (77.5%, +2.6 pp) as top competitors, without mAP@0.5:0.95. F16 GitHub URL https://github.com/kaikaichen66/ACFNet is marked ambiguous pending offline accessibility/content check (commit 070edf6; note paper metadata shows Oct 2026 collection date and Acknowledgments cite Gemini 3.1 Pro for language editing). Previous regex output wrongly extrapolated PV 8:1:1 split, 5-seed F13, A100 FPS F15, and hallucinated F01=1800 images, F06 from a DINO comparison sentence, and placeholder map50=75.0 / baseline=72.5."
+}

@@ -1,0 +1,1339 @@
+{
+  "pmc_f08_state": "t021",
+  "identification": {
+    "merged_records": 3298,
+    "by_source": {
+      "IEEE Xplore": 414,
+      "IEEE Xplore+Scopus": 379,
+      "SpringerLink+Scopus": 233,
+      "SpringerLink": 323,
+      "ScienceDirect+Scopus": 210,
+      "ScienceDirect": 310,
+      "Scopus": 1429
+    },
+    "title_abstract_decisions": {
+      "out_of_window": 41,
+      "include_ft": 952,
+      "exclude_E2": 205,
+      "dup_epmc": 155,
+      "unclear_ft": 1417,
+      "exclude_E3": 475,
+      "exclude_E1": 53
+    },
+    "frame_size": 2369
+  },
+  "strata": {
+    "Elsevier": {
+      "frame": 410,
+      "sampled": 52,
+      "fraction_pct": 12.68
+    },
+    "IEEE": {
+      "frame": 945,
+      "sampled": 120,
+      "fraction_pct": 12.7
+    },
+    "MDPI": {
+      "frame": 154,
+      "sampled": 19,
+      "fraction_pct": 12.34
+    },
+    "Other": {
+      "frame": 428,
+      "sampled": 54,
+      "fraction_pct": 12.62
+    },
+    "Springer Nature": {
+      "frame": 432,
+      "sampled": 55,
+      "fraction_pct": 12.73
+    }
+  },
+  "sample_size": 300,
+  "access_sampled": {
+    "subscription": 230,
+    "open_access": 70
+  },
+  "access_included": {
+    "open_access": 44,
+    "subscription": 123
+  },
+  "venue_sampled": {
+    "conference": 96,
+    "journal": 204
+  },
+  "venue_included": {
+    "journal": 117,
+    "conference": 50
+  },
+  "full_text": {
+    "eligibility": {
+      "include": 167,
+      "exclude": 133
+    },
+    "exclusions": {
+      "E5": 4,
+      "E2": 80,
+      "E3": 47,
+      "E6": 1,
+      "E1": 1
+    },
+    "retrieved": 296,
+    "evaluations": {
+      "NEU-DET": 162,
+      "GC10-DET": 56
+    },
+    "field_quotations": 1595,
+    "image_table_papers": 15
+  },
+  "groups": {
+    "pmc_main": {
+      "n_evaluations": 181,
+      "n_papers": 130,
+      "compliance": {
+        "n": 181,
+        "mean": 5.39,
+        "sd": 2.09,
+        "median": 5.0,
+        "q25": 4.0,
+        "q75": 6.0,
+        "min": 0,
+        "max": 13
+      },
+      "fields": {
+        "F01": {
+          "reported": 169,
+          "pct": 93.4,
+          "wilson95": [
+            88.8,
+            96.2
+          ]
+        },
+        "F02": {
+          "reported": 133,
+          "pct": 73.5,
+          "wilson95": [
+            66.6,
+            79.4
+          ]
+        },
+        "F03": {
+          "reported": 0,
+          "pct": 0.0,
+          "wilson95": [
+            0.0,
+            2.1
+          ]
+        },
+        "F04": {
+          "reported": 3,
+          "pct": 1.7,
+          "wilson95": [
+            0.6,
+            4.8
+          ]
+        },
+        "F05": {
+          "reported": 43,
+          "pct": 23.8,
+          "wilson95": [
+            18.1,
+            30.5
+          ]
+        },
+        "F06": {
+          "reported": 9,
+          "pct": 5.0,
+          "wilson95": [
+            2.6,
+            9.2
+          ]
+        },
+        "F07": {
+          "reported": 40,
+          "pct": 22.1,
+          "wilson95": [
+            16.7,
+            28.7
+          ]
+        },
+        "F08": {
+          "reported": 8,
+          "pct": 4.4,
+          "wilson95": [
+            2.3,
+            8.5
+          ]
+        },
+        "F09": {
+          "reported": 101,
+          "pct": 55.8,
+          "wilson95": [
+            48.5,
+            62.8
+          ]
+        },
+        "F10": {
+          "reported": 161,
+          "pct": 89.0,
+          "wilson95": [
+            83.5,
+            92.7
+          ]
+        },
+        "F11": {
+          "reported": 150,
+          "pct": 82.9,
+          "wilson95": [
+            76.7,
+            87.7
+          ]
+        },
+        "F12": {
+          "reported": 5,
+          "pct": 2.8,
+          "wilson95": [
+            1.2,
+            6.3
+          ]
+        },
+        "F13": {
+          "reported": 15,
+          "pct": 8.3,
+          "wilson95": [
+            5.1,
+            13.2
+          ]
+        },
+        "F14": {
+          "reported": 95,
+          "pct": 52.5,
+          "wilson95": [
+            45.2,
+            59.6
+          ]
+        },
+        "F15": {
+          "reported": 28,
+          "pct": 15.5,
+          "wilson95": [
+            10.9,
+            21.4
+          ]
+        },
+        "F16": {
+          "reported": 14,
+          "pct": 7.7,
+          "wilson95": [
+            4.7,
+            12.6
+          ]
+        },
+        "F17": {
+          "reported": 1,
+          "pct": 0.6,
+          "wilson95": [
+            0.1,
+            3.1
+          ]
+        }
+      },
+      "f14_cannot_rule_out": {
+        "k": 96,
+        "n": 180,
+        "pct": 53.3
+      }
+    },
+    "expanded_all": {
+      "n_evaluations": 218,
+      "n_papers": 167,
+      "compliance": {
+        "n": 218,
+        "mean": 5.01,
+        "sd": 2.26,
+        "median": 5.0,
+        "q25": 3.25,
+        "q75": 6.0,
+        "min": 0,
+        "max": 12
+      },
+      "fields": {
+        "F01": {
+          "reported": 204,
+          "pct": 93.6,
+          "wilson95": [
+            89.5,
+            96.1
+          ]
+        },
+        "F02": {
+          "reported": 147,
+          "pct": 67.4,
+          "wilson95": [
+            61.0,
+            73.3
+          ]
+        },
+        "F03": {
+          "reported": 1,
+          "pct": 0.5,
+          "wilson95": [
+            0.1,
+            2.6
+          ]
+        },
+        "F04": {
+          "reported": 0,
+          "pct": 0.0,
+          "wilson95": [
+            0.0,
+            1.7
+          ]
+        },
+        "F05": {
+          "reported": 33,
+          "pct": 15.1,
+          "wilson95": [
+            11.0,
+            20.5
+          ]
+        },
+        "F06": {
+          "reported": 8,
+          "pct": 3.7,
+          "wilson95": [
+            1.9,
+            7.1
+          ]
+        },
+        "F07": {
+          "reported": 74,
+          "pct": 33.9,
+          "wilson95": [
+            28.0,
+            40.5
+          ]
+        },
+        "F08": {
+          "reported": 12,
+          "pct": 5.5,
+          "wilson95": [
+            3.2,
+            9.4
+          ]
+        },
+        "F09": {
+          "reported": 120,
+          "pct": 55.0,
+          "wilson95": [
+            48.4,
+            61.5
+          ]
+        },
+        "F10": {
+          "reported": 166,
+          "pct": 76.1,
+          "wilson95": [
+            70.1,
+            81.3
+          ]
+        },
+        "F11": {
+          "reported": 157,
+          "pct": 72.0,
+          "wilson95": [
+            65.7,
+            77.6
+          ]
+        },
+        "F12": {
+          "reported": 11,
+          "pct": 5.0,
+          "wilson95": [
+            2.8,
+            8.8
+          ]
+        },
+        "F13": {
+          "reported": 13,
+          "pct": 6.0,
+          "wilson95": [
+            3.5,
+            9.9
+          ]
+        },
+        "F14": {
+          "reported": 114,
+          "pct": 52.3,
+          "wilson95": [
+            45.7,
+            58.8
+          ]
+        },
+        "F15": {
+          "reported": 13,
+          "pct": 6.0,
+          "wilson95": [
+            3.5,
+            9.9
+          ]
+        },
+        "F16": {
+          "reported": 20,
+          "pct": 9.2,
+          "wilson95": [
+            6.0,
+            13.7
+          ]
+        },
+        "F17": {
+          "reported": 0,
+          "pct": 0.0,
+          "wilson95": [
+            0.0,
+            1.7
+          ]
+        }
+      },
+      "f14_cannot_rule_out": {
+        "k": 115,
+        "n": 218,
+        "pct": 52.8
+      }
+    },
+    "subscription": {
+      "n_evaluations": 158,
+      "n_papers": 123,
+      "compliance": {
+        "n": 158,
+        "mean": 4.95,
+        "sd": 2.3,
+        "median": 5.0,
+        "q25": 3.0,
+        "q75": 6.0,
+        "min": 0,
+        "max": 12
+      },
+      "fields": {
+        "F01": {
+          "reported": 146,
+          "pct": 92.4,
+          "wilson95": [
+            87.2,
+            95.6
+          ]
+        },
+        "F02": {
+          "reported": 100,
+          "pct": 63.3,
+          "wilson95": [
+            55.5,
+            70.4
+          ]
+        },
+        "F03": {
+          "reported": 1,
+          "pct": 0.6,
+          "wilson95": [
+            0.1,
+            3.5
+          ]
+        },
+        "F04": {
+          "reported": 0,
+          "pct": 0.0,
+          "wilson95": [
+            -0.0,
+            2.4
+          ]
+        },
+        "F05": {
+          "reported": 21,
+          "pct": 13.3,
+          "wilson95": [
+            8.9,
+            19.5
+          ]
+        },
+        "F06": {
+          "reported": 6,
+          "pct": 3.8,
+          "wilson95": [
+            1.8,
+            8.0
+          ]
+        },
+        "F07": {
+          "reported": 57,
+          "pct": 36.1,
+          "wilson95": [
+            29.0,
+            43.8
+          ]
+        },
+        "F08": {
+          "reported": 7,
+          "pct": 4.4,
+          "wilson95": [
+            2.2,
+            8.9
+          ]
+        },
+        "F09": {
+          "reported": 87,
+          "pct": 55.1,
+          "wilson95": [
+            47.3,
+            62.6
+          ]
+        },
+        "F10": {
+          "reported": 119,
+          "pct": 75.3,
+          "wilson95": [
+            68.0,
+            81.4
+          ]
+        },
+        "F11": {
+          "reported": 113,
+          "pct": 71.5,
+          "wilson95": [
+            64.0,
+            78.0
+          ]
+        },
+        "F12": {
+          "reported": 4,
+          "pct": 2.5,
+          "wilson95": [
+            1.0,
+            6.3
+          ]
+        },
+        "F13": {
+          "reported": 6,
+          "pct": 3.8,
+          "wilson95": [
+            1.8,
+            8.0
+          ]
+        },
+        "F14": {
+          "reported": 85,
+          "pct": 53.8,
+          "wilson95": [
+            46.0,
+            61.4
+          ]
+        },
+        "F15": {
+          "reported": 11,
+          "pct": 7.0,
+          "wilson95": [
+            3.9,
+            12.0
+          ]
+        },
+        "F16": {
+          "reported": 19,
+          "pct": 12.0,
+          "wilson95": [
+            7.8,
+            18.0
+          ]
+        },
+        "F17": {
+          "reported": 0,
+          "pct": 0.0,
+          "wilson95": [
+            -0.0,
+            2.4
+          ]
+        }
+      },
+      "f14_cannot_rule_out": {
+        "k": 80,
+        "n": 158,
+        "pct": 50.6
+      }
+    },
+    "open_access_non_pmc": {
+      "n_evaluations": 60,
+      "n_papers": 44,
+      "compliance": {
+        "n": 60,
+        "mean": 5.18,
+        "sd": 2.17,
+        "median": 5.0,
+        "q25": 4.0,
+        "q75": 6.0,
+        "min": 1,
+        "max": 11
+      },
+      "fields": {
+        "F01": {
+          "reported": 58,
+          "pct": 96.7,
+          "wilson95": [
+            88.6,
+            99.1
+          ]
+        },
+        "F02": {
+          "reported": 47,
+          "pct": 78.3,
+          "wilson95": [
+            66.4,
+            86.9
+          ]
+        },
+        "F03": {
+          "reported": 0,
+          "pct": 0.0,
+          "wilson95": [
+            0.0,
+            6.0
+          ]
+        },
+        "F04": {
+          "reported": 0,
+          "pct": 0.0,
+          "wilson95": [
+            0.0,
+            6.0
+          ]
+        },
+        "F05": {
+          "reported": 12,
+          "pct": 20.0,
+          "wilson95": [
+            11.8,
+            31.8
+          ]
+        },
+        "F06": {
+          "reported": 2,
+          "pct": 3.3,
+          "wilson95": [
+            0.9,
+            11.4
+          ]
+        },
+        "F07": {
+          "reported": 17,
+          "pct": 28.3,
+          "wilson95": [
+            18.5,
+            40.8
+          ]
+        },
+        "F08": {
+          "reported": 5,
+          "pct": 8.3,
+          "wilson95": [
+            3.6,
+            18.1
+          ]
+        },
+        "F09": {
+          "reported": 33,
+          "pct": 55.0,
+          "wilson95": [
+            42.5,
+            66.9
+          ]
+        },
+        "F10": {
+          "reported": 47,
+          "pct": 78.3,
+          "wilson95": [
+            66.4,
+            86.9
+          ]
+        },
+        "F11": {
+          "reported": 44,
+          "pct": 73.3,
+          "wilson95": [
+            61.0,
+            82.9
+          ]
+        },
+        "F12": {
+          "reported": 7,
+          "pct": 11.7,
+          "wilson95": [
+            5.8,
+            22.2
+          ]
+        },
+        "F13": {
+          "reported": 7,
+          "pct": 11.7,
+          "wilson95": [
+            5.8,
+            22.2
+          ]
+        },
+        "F14": {
+          "reported": 29,
+          "pct": 48.3,
+          "wilson95": [
+            36.2,
+            60.7
+          ]
+        },
+        "F15": {
+          "reported": 2,
+          "pct": 3.3,
+          "wilson95": [
+            0.9,
+            11.4
+          ]
+        },
+        "F16": {
+          "reported": 1,
+          "pct": 1.7,
+          "wilson95": [
+            0.3,
+            8.9
+          ]
+        },
+        "F17": {
+          "reported": 0,
+          "pct": 0.0,
+          "wilson95": [
+            0.0,
+            6.0
+          ]
+        }
+      },
+      "f14_cannot_rule_out": {
+        "k": 35,
+        "n": 60,
+        "pct": 58.3
+      }
+    },
+    "journal": {
+      "n_evaluations": 162,
+      "n_papers": 117,
+      "compliance": {
+        "n": 162,
+        "mean": 5.35,
+        "sd": 2.29,
+        "median": 5.0,
+        "q25": 4.0,
+        "q75": 7.0,
+        "min": 0,
+        "max": 12
+      },
+      "fields": {
+        "F01": {
+          "reported": 154,
+          "pct": 95.1,
+          "wilson95": [
+            90.6,
+            97.5
+          ]
+        },
+        "F02": {
+          "reported": 112,
+          "pct": 69.1,
+          "wilson95": [
+            61.6,
+            75.7
+          ]
+        },
+        "F03": {
+          "reported": 1,
+          "pct": 0.6,
+          "wilson95": [
+            0.1,
+            3.4
+          ]
+        },
+        "F04": {
+          "reported": 0,
+          "pct": 0.0,
+          "wilson95": [
+            0.0,
+            2.3
+          ]
+        },
+        "F05": {
+          "reported": 28,
+          "pct": 17.3,
+          "wilson95": [
+            12.2,
+            23.8
+          ]
+        },
+        "F06": {
+          "reported": 6,
+          "pct": 3.7,
+          "wilson95": [
+            1.7,
+            7.8
+          ]
+        },
+        "F07": {
+          "reported": 56,
+          "pct": 34.6,
+          "wilson95": [
+            27.7,
+            42.2
+          ]
+        },
+        "F08": {
+          "reported": 10,
+          "pct": 6.2,
+          "wilson95": [
+            3.4,
+            11.0
+          ]
+        },
+        "F09": {
+          "reported": 95,
+          "pct": 58.6,
+          "wilson95": [
+            50.9,
+            65.9
+          ]
+        },
+        "F10": {
+          "reported": 130,
+          "pct": 80.2,
+          "wilson95": [
+            73.4,
+            85.6
+          ]
+        },
+        "F11": {
+          "reported": 126,
+          "pct": 77.8,
+          "wilson95": [
+            70.8,
+            83.5
+          ]
+        },
+        "F12": {
+          "reported": 11,
+          "pct": 6.8,
+          "wilson95": [
+            3.8,
+            11.7
+          ]
+        },
+        "F13": {
+          "reported": 13,
+          "pct": 8.0,
+          "wilson95": [
+            4.7,
+            13.2
+          ]
+        },
+        "F14": {
+          "reported": 91,
+          "pct": 56.2,
+          "wilson95": [
+            48.5,
+            63.6
+          ]
+        },
+        "F15": {
+          "reported": 13,
+          "pct": 8.0,
+          "wilson95": [
+            4.7,
+            13.2
+          ]
+        },
+        "F16": {
+          "reported": 20,
+          "pct": 12.3,
+          "wilson95": [
+            8.1,
+            18.3
+          ]
+        },
+        "F17": {
+          "reported": 0,
+          "pct": 0.0,
+          "wilson95": [
+            0.0,
+            2.3
+          ]
+        }
+      },
+      "f14_cannot_rule_out": {
+        "k": 79,
+        "n": 162,
+        "pct": 48.8
+      }
+    },
+    "conference": {
+      "n_evaluations": 56,
+      "n_papers": 50,
+      "compliance": {
+        "n": 56,
+        "mean": 4.05,
+        "sd": 1.89,
+        "median": 4.0,
+        "q25": 3.0,
+        "q75": 5.0,
+        "min": 0,
+        "max": 8
+      },
+      "fields": {
+        "F01": {
+          "reported": 50,
+          "pct": 89.3,
+          "wilson95": [
+            78.5,
+            95.0
+          ]
+        },
+        "F02": {
+          "reported": 35,
+          "pct": 62.5,
+          "wilson95": [
+            49.4,
+            74.0
+          ]
+        },
+        "F03": {
+          "reported": 0,
+          "pct": 0.0,
+          "wilson95": [
+            0.0,
+            6.4
+          ]
+        },
+        "F04": {
+          "reported": 0,
+          "pct": 0.0,
+          "wilson95": [
+            0.0,
+            6.4
+          ]
+        },
+        "F05": {
+          "reported": 5,
+          "pct": 8.9,
+          "wilson95": [
+            3.9,
+            19.3
+          ]
+        },
+        "F06": {
+          "reported": 2,
+          "pct": 3.6,
+          "wilson95": [
+            1.0,
+            12.1
+          ]
+        },
+        "F07": {
+          "reported": 18,
+          "pct": 32.1,
+          "wilson95": [
+            21.4,
+            45.2
+          ]
+        },
+        "F08": {
+          "reported": 2,
+          "pct": 3.6,
+          "wilson95": [
+            1.0,
+            12.1
+          ]
+        },
+        "F09": {
+          "reported": 25,
+          "pct": 44.6,
+          "wilson95": [
+            32.4,
+            57.6
+          ]
+        },
+        "F10": {
+          "reported": 36,
+          "pct": 64.3,
+          "wilson95": [
+            51.2,
+            75.5
+          ]
+        },
+        "F11": {
+          "reported": 31,
+          "pct": 55.4,
+          "wilson95": [
+            42.4,
+            67.6
+          ]
+        },
+        "F12": {
+          "reported": 0,
+          "pct": 0.0,
+          "wilson95": [
+            0.0,
+            6.4
+          ]
+        },
+        "F13": {
+          "reported": 0,
+          "pct": 0.0,
+          "wilson95": [
+            0.0,
+            6.4
+          ]
+        },
+        "F14": {
+          "reported": 23,
+          "pct": 41.1,
+          "wilson95": [
+            29.2,
+            54.1
+          ]
+        },
+        "F15": {
+          "reported": 0,
+          "pct": 0.0,
+          "wilson95": [
+            0.0,
+            6.4
+          ]
+        },
+        "F16": {
+          "reported": 0,
+          "pct": 0.0,
+          "wilson95": [
+            0.0,
+            6.4
+          ]
+        },
+        "F17": {
+          "reported": 0,
+          "pct": 0.0,
+          "wilson95": [
+            0.0,
+            6.4
+          ]
+        }
+      },
+      "f14_cannot_rule_out": {
+        "k": 36,
+        "n": 56,
+        "pct": 64.3
+      }
+    }
+  },
+  "field_tests_vs_pmc": {
+    "F01": {
+      "fisher_p_eval_level": 1.0,
+      "bh_q_eval_level": 1.0,
+      "perm_p": 0.9614,
+      "perm_bh_q": 0.9818
+    },
+    "F02": {
+      "fisher_p_eval_level": 0.2266,
+      "bh_q_eval_level": 0.5504,
+      "perm_p": 0.2445,
+      "perm_bh_q": 0.5939
+    },
+    "F03": {
+      "fisher_p_eval_level": 1.0,
+      "bh_q_eval_level": 1.0,
+      "perm_p": 0.4806,
+      "perm_bh_q": 0.7428
+    },
+    "F04": {
+      "fisher_p_eval_level": 0.0925,
+      "bh_q_eval_level": 0.2621,
+      "perm_p": 0.1732,
+      "perm_bh_q": 0.4909
+    },
+    "F05": {
+      "fisher_p_eval_level": 0.0303,
+      "bh_q_eval_level": 0.1032,
+      "perm_p": 0.0765,
+      "perm_bh_q": 0.2603
+    },
+    "F06": {
+      "fisher_p_eval_level": 0.6211,
+      "bh_q_eval_level": 0.9255,
+      "perm_p": 0.6731,
+      "perm_bh_q": 0.843
+    },
+    "F07": {
+      "fisher_p_eval_level": 0.0104,
+      "bh_q_eval_level": 0.0513,
+      "perm_p": 0.031,
+      "perm_bh_q": 0.1317
+    },
+    "F08": {
+      "fisher_p_eval_level": 0.6533,
+      "bh_q_eval_level": 0.9255,
+      "perm_p": 0.6942,
+      "perm_bh_q": 0.843
+    },
+    "F09": {
+      "fisher_p_eval_level": 0.9196,
+      "bh_q_eval_level": 1.0,
+      "perm_p": 0.8954,
+      "perm_bh_q": 0.9818
+    },
+    "F10": {
+      "fisher_p_eval_level": 0.001,
+      "bh_q_eval_level": 0.0172,
+      "perm_p": 0.0043,
+      "perm_bh_q": 0.0731
+    },
+    "F11": {
+      "fisher_p_eval_level": 0.0121,
+      "bh_q_eval_level": 0.0513,
+      "perm_p": 0.0278,
+      "perm_bh_q": 0.1317
+    },
+    "F12": {
+      "fisher_p_eval_level": 0.3099,
+      "bh_q_eval_level": 0.6586,
+      "perm_p": 0.3572,
+      "perm_bh_q": 0.7428
+    },
+    "F13": {
+      "fisher_p_eval_level": 0.4326,
+      "bh_q_eval_level": 0.7712,
+      "perm_p": 0.4806,
+      "perm_bh_q": 0.7428
+    },
+    "F14": {
+      "fisher_p_eval_level": 1.0,
+      "bh_q_eval_level": 1.0,
+      "perm_p": 0.9818,
+      "perm_bh_q": 0.9818
+    },
+    "F15": {
+      "fisher_p_eval_level": 0.0026,
+      "bh_q_eval_level": 0.0217,
+      "perm_p": 0.0133,
+      "perm_bh_q": 0.1135
+    },
+    "F16": {
+      "fisher_p_eval_level": 0.7194,
+      "bh_q_eval_level": 0.9408,
+      "perm_p": 0.6933,
+      "perm_bh_q": 0.843
+    },
+    "F17": {
+      "fisher_p_eval_level": 0.4536,
+      "bh_q_eval_level": 0.7712,
+      "perm_p": 0.4141,
+      "perm_bh_q": 0.7428
+    }
+  },
+  "tests": {
+    "inference": "two-sided permutation tests with papers as blocks, 20000 permutations, seed 20261122",
+    "papers_with_multiple_evaluations": {
+      "pmc_main": 51,
+      "expanded_all": 51
+    },
+    "expanded_vs_pmc_perm_p": 0.1719,
+    "subscription_vs_open_access_perm_p": 0.5824,
+    "journal_vs_conference_perm_p": 0.0011,
+    "expanded_vs_pmc_mwu_p_eval_level": 0.1437,
+    "subscription_vs_open_access_mwu_p_eval_level": 0.7037,
+    "journal_vs_conference_mwu_p_eval_level": 0.0002,
+    "strata_kruskal_paper_level_H": 12.27,
+    "strata_kruskal_paper_level_p": 0.0154,
+    "strata_compliance_mean": {
+      "Elsevier": 4.9,
+      "IEEE": 4.76,
+      "MDPI": 5.24,
+      "Other": 4.49,
+      "Springer Nature": 6.24
+    },
+    "strata_n_evaluations": {
+      "Elsevier": 39,
+      "IEEE": 71,
+      "MDPI": 17,
+      "Other": 53,
+      "Springer Nature": 38
+    }
+  },
+  "claimed_deltas": {
+    "n_paired": 195,
+    "n_without_paired_baseline": 23,
+    "n_text_verified": 182,
+    "n_image_table": 13,
+    "all": {
+      "n": 195,
+      "mean": 4.14,
+      "sd": 3.06,
+      "median": 3.7,
+      "q25": 2.35,
+      "q75": 5.3,
+      "min": -0.7,
+      "max": 26.82
+    },
+    "below_pooled_dmin": {
+      "k": 81,
+      "n": 195,
+      "pct": 41.5,
+      "wilson95": [
+        34.9,
+        48.6
+      ]
+    },
+    "by_dataset": {
+      "NEU-DET": {
+        "summary": {
+          "n": 143,
+          "mean": 4.37,
+          "sd": 3.4,
+          "median": 3.7,
+          "q25": 2.5,
+          "q75": 5.5,
+          "min": -0.7,
+          "max": 26.82
+        },
+        "below_pooled_dmin": {
+          "k": 42,
+          "n": 143,
+          "pct": 29.4,
+          "wilson95": [
+            22.5,
+            37.3
+          ]
+        }
+      },
+      "GC10-DET": {
+        "summary": {
+          "n": 52,
+          "mean": 3.52,
+          "sd": 1.73,
+          "median": 3.59,
+          "q25": 2.3,
+          "q75": 4.62,
+          "min": 0.3,
+          "max": 7.7
+        },
+        "below_pooled_dmin": {
+          "k": 39,
+          "n": 52,
+          "pct": 75.0,
+          "wilson95": [
+            61.8,
+            84.8
+          ]
+        }
+      }
+    },
+    "without_outlier": {
+      "excluded": "X0895",
+      "below_pooled_dmin": {
+        "k": 81,
+        "n": 194,
+        "pct": 41.8,
+        "wilson95": [
+          35.0,
+          48.8
+        ]
+      },
+      "median": 3.7
+    },
+    "outlier_record": [
+      {
+        "id": "X0895",
+        "dataset": "NEU-DET",
+        "proposed_map50": 93.88,
+        "baseline_map50": 85.07,
+        "claimed_delta_map50_pp": 8.81
+      }
+    ],
+    "pooled_dmin_pp": {
+      "NEU-DET": 2.75,
+      "GC10-DET": 4.64
+    },
+    "by_subgroup": {
+      "subscription": {
+        "k": 57,
+        "n": 140,
+        "pct": 40.7,
+        "wilson95": [
+          32.9,
+          49.0
+        ],
+        "median": 3.7
+      },
+      "open_access_non_pmc": {
+        "k": 24,
+        "n": 55,
+        "pct": 43.6,
+        "wilson95": [
+          31.4,
+          56.7
+        ],
+        "median": 3.7
+      },
+      "journal": {
+        "k": 67,
+        "n": 147,
+        "pct": 45.6,
+        "wilson95": [
+          37.7,
+          53.6
+        ],
+        "median": 3.5
+      },
+      "conference": {
+        "k": 14,
+        "n": 48,
+        "pct": 29.2,
+        "wilson95": [
+          18.2,
+          43.2
+        ],
+        "median": 4.87
+      }
+    },
+    "neu_below_cross_split_7.9": {
+      "k": 129,
+      "n": 143,
+      "pct": 90.2
+    }
+  },
+  "provenance": {
+    "flash_tier_papers": 65,
+    "flash_tier_included": 2,
+    "model_stages": [
+      {
+        "stage": "Initial 216/300 coding + 5-slot IEEE misfiling restore + 4 E5 records",
+        "model": "Gemini 4 Hydrogen (and Antigravity workflow built-in flash tier alias for 65 non-NEU/GC10 Group A papers; exact underlying flash build ID not exposed by run_workflow)",
+        "scope": "216 papers (including 65 Group A tier=flash, 151 pro/inherit/forensic)"
+      },
+      {
+        "stage": "Wave 4 X1321-X1564 (30 papers) + image-table restoration on X0738/X0821/X0824/X0861/X1025",
+        "model": "Gemini 4 Argon",
+        "scope": "30 new papers + 5 image-table updates"
+      },
+      {
+        "stage": "246/300 audit fixes (F08 unclear alignment across 18 papers / 21 evals, X0880/X0895 visual check, stale-note cleanup) + remaining 54 papers (X1571-X2405) & Pass-2 recall audit",
+        "model": "Gemini 4 Neon",
+        "scope": "246-paper F08/note cleanup + 54 pending papers + corpus-wide Pass-2 audit"
+      }
+    ],
+    "pass2": {
+      "total_flagged": 117,
+      "exclusion_recheck_flagged": 30,
+      "field_recall_flagged": 87,
+      "workflow_agent_batches_completed": 52,
+      "direct_fulltext_audit_completed": 65,
+      "completed_total": 117,
+      "remaining": 0,
+      "note": "First 52 items audited by expanded_paper_coder workflow agents; remaining 65 (16 exclusion_recheck + 49 field_recall_check) audited directly in full context by Gemini 4 Neon after subagent 429."
+    }
+  }
+}

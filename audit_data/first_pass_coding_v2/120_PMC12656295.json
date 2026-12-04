@@ -1,0 +1,141 @@
+{
+  "idx": 120,
+  "pmcid": "PMC12656295",
+  "eligibility": "include",
+  "exclusion_code": "",
+  "eligibility_reason": "Original research training and evaluating YOLO object detectors (YOLOv5/v6/v8/v10) on the NEU-DET real scratch subset with and without synthetic scratch augmentation.",
+  "detector_family": "YOLO (YOLOv5, YOLOv6, YOLOv8, YOLOv10)",
+  "is_preprint_or_version_note": "",
+  "datasets": [
+    {
+      "dataset": "NEU-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "300 real 'scratch' images (single-class subset of NEU-DET; 121 validation scratch labels in Table 3); IEEE Dataport DOI https://doi.org/10.21227/j84r-f770",
+          "evidence": "The NEU-DET dataset can be accessed at IEEE Dataport under the title “NEU-DET” (7 November 2024), https://doi.org/10.21227/j84r-f770.",
+          "location": "Data Availability Statement, §3.2, Table 3"
+        },
+        "F02": {
+          "status": "reported",
+          "value": "train/val 80:20 (240 training / 60 validation images for NEU-DET real scratch; no separate test set)",
+          "evidence": "NEU-DET realscratch | 300 | Training set: 240 | ./.\nValidation set: 60 | 121",
+          "location": "Table 3, §3.2"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no file list, image indices, or split seed)"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no duplicate/near-duplicate check mentioned)"
+        },
+        "F05": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no pretrained weights vs. from-scratch initialization stated for YOLO models)"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (validation set defined, checkpoint selection criterion not stated)"
+        },
+        "F07": {
+          "status": "reported",
+          "value": "validation set (Val: Real, 60 images)",
+          "evidence": "Train: Real, Val: Real | Train: Real + Synthetic, Val: Real",
+          "location": "Table 6, Table 3"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "§3.2, Table 3, Table 6 (only train/val defined with no held-out test set; checkpoint selection criterion not stated)"
+        },
+        "F09": {
+          "status": "reported",
+          "value": "640x640 (train and evaluation; stated for all experiments)",
+          "evidence": "For all experiments, the input image size is 640 × 640, the batch size is 16, and the epochs are 30 epochs with default hyperparameters.",
+          "location": "§3.2"
+        },
+        "F10": {
+          "status": "reported",
+          "value": "30 epochs",
+          "evidence": "For all experiments, the input image size is 640 × 640, the batch size is 16, and the epochs are 30 epochs with default hyperparameters.",
+          "location": "§3.2"
+        },
+        "F11": {
+          "status": "reported",
+          "value": "16",
+          "evidence": "For all experiments, the input image size is 640 × 640, the batch size is 16, and the epochs are 30 epochs with default hyperparameters.",
+          "location": "§3.2"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no random seed stated)"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no repeated runs or dispersion metrics reported)"
+        },
+        "F14": {
+          "status": "reported",
+          "value": "rerun",
+          "evidence": "Models that are trained on both real and synthetic data exhibit higher mAP scores, enhance precision and recall, and improve F1-Scores compared to those trained solely on real data.",
+          "location": "§4.3.3, §3.2, Table 6"
+        },
+        "F15": {
+          "status": "not_applicable",
+          "value": "no inference FPS or latency reported for YOLO detection (only Params and FLOPs reported in Tables 5-6; Table 4 ms is NeRF training iteration time)",
+          "evidence": "",
+          "location": "§4.2, Table 5, Table 6"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "no author code URL (only third-party tool/detector repos and NEU-DET IEEE Dataport dataset DOI)",
+          "evidence": "",
+          "location": "full text checked (including Data Availability Statement and References)"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including Data Availability Statement)"
+        }
+      },
+      "main_result": {
+        "model": "YOLOv6s (Train: Real + Synthetic)",
+        "map50": 81.9,
+        "map50_95": 45.1,
+        "baseline": "YOLOv6s (Train: Real)",
+        "baseline_map50": 77.4,
+        "improvement_pp": 4.5,
+        "single_run": null,
+        "evidence": "YOLOv6s | 18.05 | 45.17 | 77.4 | 41.6 | 73.6 | 76 | 74.8 | 81.9 | 45.1 | 78.2 | 74.4 | 76.2",
+        "location": "Table 6, §4.3.3"
+      }
+    }
+  ],
+  "code_links": [
+    "https://doi.org/10.21227/j84r-f770",
+    "https://ieee-dataport.org/documents/neu-det",
+    "https://github.com/ultralytics/yolov5/releases/tag/v6.0",
+    "https://github.com/meituan/YOLOv6",
+    "https://github.com/Megvii-BaseDetection/YOLOX",
+    "https://github.com/WongKinYiu/yolov7",
+    "https://github.com/ultralytics/ultralytics",
+    "https://github.com/THU-MIG/yolov10",
+    "https://github.com/NVIDIA-Omniverse/kit-extension-sample-defectsgen"
+  ],
+  "coder_notes": "Re-coded by Gemini (Gemini 4 Hydrogen) on 2026-11-14. Paper conducts two detection tables: Table 5 evaluates 12 YOLO variants (YOLOv5/v6/YOLOX/v7/v8/v10) on the authors' custom synthetic scratch dataset (1890 images, 1512 train / 378 val), whereas Table 6 evaluates 8 YOLO variants on the 300-image NEU-DET real 'scratch' subset (Train: Real = 240 vs. Train: Real + Synthetic, both evaluated on Val: Real = 60). In Table 6, YOLOv6s achieves the highest overall mAP@0.5 (77.4% -> 81.9%, +4.5 pp; mAP@0.5:0.95 41.6% -> 45.1%), while the Abstract/Conclusions highlight YOLOv6n for the largest gain (61.7% -> 80.5%, +18.8 pp) and YOLOv8s for the smallest gain (73.5% -> 75.0%, +1.5 pp). Other Table 6 mAP@0.5 pairs (Real -> Real+Synth): YOLOv5n 22 -> 33.5, YOLOv5s 54.2 -> 63.4, YOLOv8n 59.2 -> 62.4, YOLO10n 36.7 -> 49.3, YOLO10s 61.8 -> 65.3. Note unit inconsistencies in Table 6 (YOLOv5n R=0.43 and YOLOv6n mAP@0.5:0.95=0.283 written as decimals while prose/adjacent cells are percentages), and Table 3 lists './.' in the Training Scratch Labels column (only 411 and 121 shown on validation rows). Sec 3.2 does not clarify whether all 1890 synthetic images or only the 1512 synthetic training split were mixed into 'Train: Real + Synthetic', and colloquially calls the 300 real NEU-DET images a 'test case' despite labeling the 60-image split 'Validation set' / 'Val: Real'. Previous regex output had fabricated placeholder map50=18.8 / baseline=16.3, misattributed third-party YOLOX URL to F16, and wrongly marked F15 reported."
+}

@@ -1,0 +1,301 @@
+id,doi,source_record_id,stratum,venue_type,access_type,year,title,eligibility,exclusion_code
+X0005,10.32604/cmc.2025.072404,,Elsevier,journal,open_access,2026,Steel Surface Defect Detection via the Multiscale Edge Enhancement Method,include,
+X0009,10.1016/j.procir.2024.10.040,,Elsevier,journal,open_access,2024,Mobile-YOLO-SDD: A Lightweight YOLO for Real-time Steel Defect Detection,include,
+X0010,10.32604/cmc.2023.041600,,Elsevier,journal,open_access,2024,YOLO-DD: Improved YOLOv5 for Defect Detection,include,
+X0019,10.1016/j.engappai.2026.114601,,Elsevier,journal,subscription,2026,A lightweight steel surface defect detection model for automotive manufacturing production lines,include,
+X0076,10.1016/j.neucom.2025.131467,,Elsevier,journal,subscription,2025,CBH-YOLO: A steel surface defect detection algorithm based on cross-stage Mamba enhancement and hierarchical semantic graph fusion,include,
+X0079,10.1016/j.asoc.2025.113139,,Elsevier,journal,subscription,2025,Defect recognition network for optical fiber cables based on feature information compensation,include,
+X0091,10.1016/j.aei.2025.103138,,Elsevier,journal,subscription,2025,Geometric spatial constraints network for slender and tiny surface defect detection,include,
+X0101,10.1016/j.eswa.2025.128170,,Elsevier,journal,subscription,2025,SFMW-YOLO: A lightweight metal casting surface defect detection method based on modified YOLOv8s,include,
+X0113,10.1016/j.aei.2024.102727,,Elsevier,journal,subscription,2024,Deep learning-powered visual inspection for metal surfaces – Impact of annotations on algorithms based on defect characteristics,include,
+X0114,10.1016/j.eswa.2023.122669,,Elsevier,journal,subscription,2024,DsP-YOLO: An anchor-free network with DsPAN for small object detection of multiscale defects,include,
+X0115,10.1016/j.mtcomm.2024.108710,,Elsevier,journal,subscription,2024,Improved YOLOv5-based pore defect detection algorithm for wire arc additive manufacturing,include,
+X0124,10.1016/j.aei.2024.102437,,Elsevier,journal,subscription,2024,STFE-Net: A multi-stage approach to enhance statistical texture feature for defect detection on metal surfaces,include,
+X0138,10.1016/j.measurement.2021.109185,,Elsevier,journal,subscription,2021,A convolutional neural network-based method for workpiece surface defect detection,include,
+X0140,10.1109/access.2026.3671458,,IEEE,journal,open_access,2026,A Few-Shot Surface Defect Detection Method for Industrial Vision via Bi-Directional Feature Fusion and Multi-Stage Refinement,include,
+X0146,10.1109/access.2026.3697892,,IEEE,journal,open_access,2026,EFS-YOLO: A Steel Surface Defect Detection Model Fusing Multi-Scale Edge Features and Frequency-Domain Information,include,
+X0151,10.1109/access.2026.3716525,,IEEE,journal,open_access,2026,SDF-YOLOv8: A Lightweight and Robust Object Detection Network for Small Industrial Surface Defects,include,
+X0221,10.1109/tim.2026.3652736,,IEEE,journal,subscription,2026,Large Selective Receptive Field Network for Multiclass Surface Defects,include,
+X0227,10.1109/icca69928.2026.11618114,,IEEE,conference,subscription,2026,MaskedStar: Orientation-Aware Star-Masked Depthwise Convolution for Lightweight Detection,include,
+X0240,10.1109/icsp69961.2026.11540967,,IEEE,conference,subscription,2026,Research on Improved RT-DETR for Steel Surface Defect Detection,include,
+X0247,10.1049/icp.2026.0230,,IEEE,conference,subscription,2026,Research on target image recognition method of complex industrial scene based on improved convolutional neural network,include,
+X0257,10.1109/ccdc69976.2026.11559990,,IEEE,conference,subscription,2026,Steel Surface Defect Detection Method Based on an Improved YOLOv11s,include,
+X0261,10.1109/ccdc69976.2026.11559775,,IEEE,conference,subscription,2026,UC-DetNET: A Hybrid U-Net V2 and Cross-Scale Feature Fusion Network for Steel Surface Defect Detection,include,
+X0262,10.1109/ccdc69976.2026.11559828,,IEEE,conference,subscription,2026,Uncertainty-Aware Industrial Defect Detection: A Unified Evaluation and Learning Framework,include,
+X0266,10.1109/icpeca67448.2026.11750087,,IEEE,conference,subscription,2026,YOLO-ARC: A Attention-Guided and Feature-Reconstructed Network for Robust Small Defect Detection,exclude,E5
+X0272,10.1109/ccdc65474.2025.11091209,,IEEE,conference,subscription,2025,A Lightweight Steel Surface Defect Detection Algorithm Based on Improved YOLO,include,
+X0284,10.1109/ispct68220.2025.11406817,,IEEE,conference,subscription,2025,An improved steel surface defects detection method based on YOLOv5,include,
+X0290,10.1109/icrsa66467.2025.11383819,,IEEE,conference,subscription,2025,Boosting Cross-Domain Few-Shot Object Detection with Multi-Modal Interaction,include,
+X0293,10.1109/ichci67614.2025.11291849,,IEEE,conference,subscription,2025,CFA-DETR: A Lightweight End-to-End Cross-Scale Feature Aggregation Network for Metal Defect,include,
+X0294,10.1109/acctcs66275.2025.00186,,IEEE,conference,subscription,2025,CMA-YOLO11: An Advanced Algorithm for High-Precision Steel Surface Defect Detection,include,
+X0327,10.1109/cac67268.2025.11487320,,IEEE,conference,subscription,2025,MCWDDA-YOLO11:Weld quality inspection in complex scenarios,include,
+X0333,10.1109/cyber-ai66431.2025.11233802,,IEEE,conference,subscription,2025,Multi-Layer Grad-CAM (MLGC) Explainable AI Model for Texture Prediction,exclude,E2
+X0343,10.1109/aiac68175.2025.11332398,,IEEE,conference,subscription,2025,Research on Surface Defect Detection of Mechanical Parts Based on Self-Supervised Contrastive Learning,include,
+X0351,10.1109/tim.2024.3492728,,IEEE,journal,subscription,2025,STD2: Swin Transformer-Based Defect Detector for Surface Anomaly Detection,include,
+X0361,10.1109/iscait64916.2025.11010627,,IEEE,conference,subscription,2025,Super-ADF: An enhanced algorithm for metal surface defect detection,include,
+X0382,10.1109/tim.2023.3341115,,IEEE,journal,subscription,2024,A-Net: An A-Shape Lightweight Neural Network for Real-Time Surface Defect Segmentation,exclude,E2
+X0394,10.1109/jsen.2023.3346470,,IEEE,journal,subscription,2024,CGTD-Net: Channel-Wise Global Transformer-Based Dual-Branch Network for Industrial Strip Steel Surface Defect Detection,exclude,E2
+X0400,10.1109/iceace63551.2024.10898887,,IEEE,conference,subscription,2024,Detection of Edge-blurred Small Targets of Steel Surface Defects Based on SAM-YOLO,include,
+X0409,10.1109/swc62898.2024.00212,,IEEE,conference,subscription,2024,ID-YOLOv7: A Method for Steel Surface Defect Detection Combining Residual Attention and Dynamic Upsampling,include,
+X0413,10.1109/acait63902.2024.11022319,,IEEE,conference,subscription,2024,Improvement of YOLOv7 Algorithm for Steel Surface Defect Detection Research,include,
+X0436,10.1109/icispc63824.2024.00010,,IEEE,conference,subscription,2024,Steel Surface Defect Detection Based on Denoising Diffusion Implicit Models with Data Augmentation,include,
+X0449,10.1109/icmsp64464.2024.10866363,,IEEE,conference,subscription,2024,The Steel Defect Detection Algorithm Based on YOLOv5-CGC,exclude,E5
+X0450,10.1109/iccd62811.2024.10843560,,IEEE,conference,subscription,2024,WGS_YOLO_dual: A Detection Model for Strip Steel Surface Defects Based on Attention Mechanism and Spatial Pyramid Pooling Structure,include,
+X0452,10.1109/eiect64462.2024.10866507,,IEEE,conference,subscription,2024,YOLO-Steel: An Enhanced Detection Model for Steel Surface Defects,include,
+X0455,10.1109/icicml63543.2024.10957993,,IEEE,conference,subscription,2024,YOLOv8-LSD:A Steel Surface Defect Detection Algorithm Based On YOLOv8,include,
+X0463,10.1109/icac57885.2023.10275258,,IEEE,conference,subscription,2023,An Improved YOLOv5 Detection Method for Strip Surface Defect,include,
+X0474,10.1109/icivc58118.2023.10270277,,IEEE,conference,subscription,2023,Few-Shot Steel Defect Detection Method Based on Improved Meta-Learning Model,include,
+X0476,10.1109/isceic59030.2023.10271188,,IEEE,conference,subscription,2023,Improved the Detection Algorithm of Steel Surface Defects Based on YOLOv7,include,
+X0477,10.1109/safeprocess58597.2023.10295728,,IEEE,conference,subscription,2023,Improved Yolov5n strip surface defect detection algorithm,include,
+X0486,10.1109/ccpqt60491.2023.00058,,IEEE,conference,subscription,2023,Research on Surface Defect Detection of Steel Strip Based on Deep Learning,include,
+X0488,10.1109/icemi59194.2023.10269960,,IEEE,conference,subscription,2023,Steel Defect Detection Based on Attention Mechanism,include,
+X0489,10.1109/ricai60863.2023.10489651,,IEEE,conference,subscription,2023,Steel Strips Surface Defect Detection Algorithm Combining Balance Mechanism and Dynamic Mechanism,include,
+X0494,10.1109/tim.2021.3127648,,IEEE,journal,subscription,2022,A Real-Time Steel Surface Defect Detection Approach With High Accuracy,include,
+X0502,10.1109/tim.2021.3128208,,IEEE,journal,subscription,2022,Few-Shot Steel Surface Defect Detection,include,
+X0509,10.1109/tim.2022.3142023,,IEEE,journal,subscription,2022,TAS2-Net: Triple-Attention Semantic Segmentation Network for Small Surface Defect Detection,exclude,E5
+X0511,10.1109/smc52423.2021.9659140,,IEEE,conference,subscription,2021,A Robust Completed Local Binary Pattern (RCLBP) for Surface Defect Detection,exclude,E2
+X0518,10.1016/j.rineng.2026.109623,,Elsevier,journal,open_access,2026,A Surface defect detection framework with deformable large-Kernel attention and multi-layer routing,include,
+X0520,10.1016/j.jpse.2026.100540,,Elsevier,journal,open_access,2026,MBDSF-Net: An Efficient Network for In-line Inspection in Long-Distance Oil and Gas Pipelines,include,
+X0544,10.1016/j.eswa.2025.129489,,Elsevier,journal,subscription,2026,A lightweight semi-supervised distillation framework for hard-to-detect surface defects in the steel industry,exclude,E3
+X0547,10.1016/j.measurement.2025.118610,,Elsevier,journal,subscription,2026,A novel multi-channel distinctive pooling for weakly supervised multi-label surface defect segmentation,exclude,E2
+X0553,10.1016/j.engappai.2026.114573,,Elsevier,journal,subscription,2026,An efficient and accurate network for gardenia fruit detection,include,
+X0565,10.1016/j.jvcir.2026.104796,,Elsevier,journal,subscription,2026,EFI-YOLO: An enhanced framework for industrial object detection,include,
+X0566,10.1016/j.cie.2026.111931,,Elsevier,journal,subscription,2026,Enhancing 3C product surface defect detection through historical data retrieval and diffusion model-based synthetic data augmentation,exclude,E3
+X0569,10.1016/j.eswa.2026.132025,,Elsevier,journal,subscription,2026,Geometry-constrained open set recognition with frozen foundation model features for industrial inspection,exclude,E2
+X0570,10.1016/j.patcog.2025.112932,,Elsevier,journal,subscription,2026,HFD-Net: A benchmark framework of foreign object detection for high-speed train,include,
+X0573,10.1016/j.measurement.2025.118836,,Elsevier,journal,subscription,2026,ICSnet: An efficient object detection network for industrial complex scenes,include,
+X0582,10.1016/j.ins.2026.123092,,Elsevier,journal,subscription,2026,MRFP-TDG: A detection transformer with hybrid encoder and position-aware decoder for photovoltaic cell defect detection,include,
+X0593,10.1016/j.knosys.2026.116599,,Elsevier,journal,subscription,2026,Visual-semantic alignment for cross-domain few-shot object detection via multimodal prototype calibration,include,
+X0594,10.1016/j.neucom.2026.133138,,Elsevier,journal,subscription,2026,YOLO-adapter: Beyond full fine-tuning for accurate few-shot object detection,include,
+X0611,10.1016/j.dsp.2025.105271,,Elsevier,journal,subscription,2025,An accurate and efficient surface defect detection network for hot-pressed light guide plates,include,
+X0613,10.1016/j.measurement.2024.116220,,Elsevier,journal,subscription,2025,An weak surface defect inspection approach using efficient multi-scale attention and space-to-depth convolution network,include,
+X0630,10.1016/j.measurement.2024.116639,,Elsevier,journal,subscription,2025,PIndNet: A pixel-wise industrial defect inspection network using multiple pyramid feature aggregation,exclude,E2
+X0646,10.1016/j.optlaseng.2024.108174,,Elsevier,journal,subscription,2024,An efficient targeted design for real-time defect detection of surface defects,exclude,E2
+X0655,10.1016/j.eswa.2023.121346,,Elsevier,journal,subscription,2024,MOD-YOLO: Rethinking the YOLO architecture at the level of feature information and applying it to crack detection,include,
+X0656,10.1016/j.compeleceng.2024.109148,,Elsevier,journal,subscription,2024,Multi-scale surface defect detection method for bottled products based on variable receptive fields and Gather–Distribute feature fusion mechanism,include,
+X0663,10.1016/j.compind.2024.104084,,Elsevier,journal,subscription,2024,Style Adaptation module: Enhancing detector robustness to inter-manufacturer variability in surface defect detection,include,
+X0670,10.1016/j.nima.2023.168694,,Elsevier,journal,subscription,2023,Defect detection for industrial neutron radiographic images based on modified YOLO network,exclude,E3
+X0673,10.1016/j.jii.2023.100463,,Elsevier,journal,subscription,2023,IDDM: An incremental dual-network detection model for in-situ inspection of large-scale complex product,include,
+X0675,10.1016/j.eswa.2023.120355,,Elsevier,journal,subscription,2023,Random Interpolation Resize: A free image data augmentation method for object detection in industry,include,
+X0685,10.1016/j.net.2021.08.036,,Elsevier,journal,subscription,2022,Partitioning effects and corrosion characteristics of oxyapatite glass-ceramic wasteforms sequestering rare-earth elements,exclude,E2
+X0716,10.1109/access.2024.3447035,,IEEE,journal,open_access,2024,MoL-YOLOv7: Streamlining Industrial Defect Detection With an Optimized YOLOv7 Approach,include,
+X0725,10.1109/access.2023.3341928,,IEEE,journal,open_access,2023,Automated Surface Defect Detection for Hot-Pressed Light Guide Plates Based on GDA-YOLOv7,exclude,E3
+X0729,10.1109/access.2023.3333894,,IEEE,journal,open_access,2023,Steel Strip Quality Assurance With YOLOV7-CSF: A Coordinate Attention and SIoU Fusion Approach,include,
+X0731,10.1109/access.2020.2979755,,IEEE,journal,open_access,2020,A Steel Surface Defect Recognition Algorithm Based on Improved Deep Learning Network Model Using Feature Visualization and Quality Evaluation,exclude,E2
+X0738,10.1109/jsen.2026.3691313,,IEEE,journal,subscription,2026,A Tensor-Attention and DARTS-Guided Detection Framework for Aeroengine Blades’ Surface Defects,include,
+X0740,10.1109/icicacs68679.2026.11578764,,IEEE,conference,subscription,2026,Adaptive Attention-Guided PSO-Transformer Residual Framework for Real-Time Industrial Ceramic Defect Detection,exclude,E2
+X0749,10.1109/iccmc69250.2026.11624783,,IEEE,conference,subscription,2026,Conditional Trans-Generative Adversarial Network-based Visual Quality Inspection Enhancement in Manufacturing Sectors,exclude,E2
+X0768,10.1109/ecnct70535.2026.11661422,,IEEE,conference,subscription,2026,Memory-Guided Student-Teacher Anomaly Detection for Vision-Based Defect Inspection of Satellite Structural Components,exclude,E2
+X0770,10.1109/eibdct69742.2026.11566999,,IEEE,conference,subscription,2026,Open-Set Fine-Grained Industrial Defect Classification Based on CLIP Prompt Tuning and Vision-Language Alignment,exclude,E2
+X0774,10.1109/iscait69154.2026.11477220,,IEEE,conference,subscription,2026,Pole Steel Corrosion Model Based on Integration of Eddy Current Impedance Differential Analysis and Depth Transfer Learning,exclude,E2
+X0785,10.1109/eee-am66675.2025.11473891,,IEEE,conference,subscription,2025,A Comparative Study of Metallic Surface Recognition Using CNN and YOLO Algorithms,include,
+X0808,10.1109/tim.2025.3547122,,IEEE,journal,subscription,2025,Category-Agnostic Cluster-Guided Selective Suppression for Weakly Supervised Surface Defect Localization,exclude,E2
+X0821,10.1109/tetci.2024.3523776,,IEEE,journal,subscription,2025,Dataset Purification-Driven Lightweight Deep Learning Model Construction for Empty-Dish Recycling Robot,include,
+X0824,10.1109/tim.2025.3561440,,IEEE,journal,subscription,2025,DLA-Net: A Dynamically Learnable Attention Network for Intelligent Surface Visual Inspection of Aero-Engine Blades,include,
+X0825,10.1109/icaice68195.2025.11382445,,IEEE,conference,subscription,2025,DSA-DAMB: A Dynamic Sparse Attention and Defect-Aware Memory Approach for Rare Industrial Defects,include,
+X0827,10.1109/isas66241.2025.11101936,,IEEE,conference,subscription,2025,Effectiveness of Automatic Segmentation with Deep Learning in Separating Overlapping Sheet Metal Parts,exclude,E2
+X0830,10.1109/tim.2025.3551034,,IEEE,journal,subscription,2025,Enhancing Magnetic Ring Defect Detection With Partially Adaptive Context-Enhanced Module Plugged Into Feature Pyramid Network,include,
+X0841,10.1109/isceic67854.2025.11405461,,IEEE,conference,subscription,2025,Improved YOLOv10 with ScConv and FLA for Real-Time Cast Pipe Character Detection,exclude,E3
+X0861,10.1109/tii.2025.3556031,,IEEE,journal,subscription,2025,RasPiDets: A Quasi-Real-Time Defect Detection Method With End-Edge-Cloud Collaboration,include,
+X0866,10.1109/aiita65135.2025.11047674,,IEEE,conference,subscription,2025,Research on Aluminum Profile Surface Defect Detection Based on YOLOv11,exclude,E3
+X0873,10.1049/icp.2025.4646,,IEEE,conference,subscription,2025,Research on surface defect detection of strip steel based on attention mechanism,include,
+X0878,10.1109/iccs67844.2025.11292165,,IEEE,conference,subscription,2025,SDC-YOLO: An Efficient Model for Steel Surface Defect Detection,include,
+X0880,10.1109/raiic65850.2025.11170237,,IEEE,conference,subscription,2025,Steel Defect Detection Based on YOLOv12,include,
+X0895,10.1109/icemce68156.2025.11466510,,IEEE,conference,subscription,2025,YOLO-RDFN: Steel Surface Defect Detection Model,include,
+X0901,10.1109/smc54092.2024.10831039,,IEEE,conference,subscription,2024,An Efficient Token Mixer Model for Sheet Metal Defect Detection,include,
+X0920,10.1109/ijcnn60899.2024.10650482,,IEEE,conference,subscription,2024,MCF: Multi-scale Context Fusion for Strip Steel Surface Detection,include,
+X0928,10.1109/jsen.2024.3388714,,IEEE,journal,subscription,2024,ODCL: An Object Disentanglement and Contrastive Learning Model for Few-Shot Industrial Defect Detection,include,
+X0932,10.1109/jsen.2024.3374388,,IEEE,journal,subscription,2024,Prior-Guided YOLOX for Tiny Roll Mark Detection on Strip Steel,exclude,E3
+X0933,10.1109/cac63892.2024.10865047,,IEEE,conference,subscription,2024,RDB-YOLO: A Lightweight and High-Precision Steel Surface Defects Detection Method,include,
+X0946,10.1109/cac63892.2024.10864969,,IEEE,conference,subscription,2024,Steel Surface Defect Recognition Based on Evolutionary Network Architecture Search,exclude,E2
+X0948,10.1109/icpeca60615.2024.10471120,,IEEE,conference,subscription,2024,Target Defect Detection Based on YOLOv5,include,
+X0957,10.1109/ccdc58219.2023.10326577,,IEEE,conference,subscription,2023,A metal surface defect detection method based on improved YOLOv3,include,
+X0971,10.1109/icpeca56706.2023.10075762,,IEEE,conference,subscription,2023,Exploration and Classification of Materials using Tactile Sensors and Machine Learning,exclude,E2
+X0975,10.1109/is3c57901.2023.00029,,IEEE,conference,subscription,2023,GAN-based Data Augmentation for Metal Surface Defect Detection Using Convolutional Neural Networks,exclude,E2
+X0991,10.23919/ccc55666.2022.9902269,,IEEE,conference,subscription,2022,A Novel Image Recognition Method for Steel Material,exclude,E2
+X0995,10.1109/jsen.2022.3202179,,IEEE,journal,subscription,2022,CASDD: Automatic Surface Defect Detection Using a Complementary Adversarial Network,exclude,E2
+X0999,10.1109/ictech55460.2022.00087,,IEEE,conference,subscription,2022,Design and Research of Metal Surface Defect Detection Based on Machine Vision,include,
+X1007,10.1109/prai55851.2022.9904122,,IEEE,conference,subscription,2022,Surface Defect Detection of Rails Based on Convolutional Neural Network Multi-Scale-Cross FastFlow,exclude,E2
+X1025,10.1109/jsen.2021.3076610,,IEEE,journal,subscription,2021,Smooth Surface Defect Detection by Deep Learning Based on Wrapped Phase Map,include,
+X1042,10.1007/s40747-026-02334-z,,Springer Nature,journal,open_access,2026,FreqAlignNet: bridging local detail and global semantics via frequency-aligned representation for steel defect detection,include,
+X1044,10.1038/s41598-026-71705-w,,Springer Nature,journal,open_access,2026,High accuracy and lightweight surface defect detection of metal strips based on improved YOLOv5s,include,
+X1047,10.1038/s41598-026-63696-5,,Springer Nature,journal,open_access,2026,Multi-scale contextual modeling and fine-grained adaptive fusion for real-time surface defect detection,include,
+X1049,10.1038/s41598-026-70391-y,,Springer Nature,journal,open_access,2026,Steel surface small defect target detection based on improved YOLOv8,include,
+X1055,10.1007/s40747-025-02131-0,,Springer Nature,journal,open_access,2025,DSG-FSOD: a few-shot object detection method based on deformable convolutions and attention integration,include,
+X1058,10.1007/s44443-025-00081-8,,Springer Nature,journal,open_access,2025,YOLOv8n-DSDL: A lightweight dual-backbone network with decoupled self-attention for cotton maturity detection,exclude,E3
+X1061,10.1007/s44196-024-00559-9,,Springer Nature,journal,open_access,2024,CRGF-YOLO: An Optimized Multi-Scale Feature Fusion Model Based on YOLOv5 for Detection of Steel Surface Defects,include,
+X1063,10.1007/s40747-024-01699-3,,Springer Nature,journal,open_access,2024,EC-PFN: a multiscale woven fusion network for industrial product surface defect detection,include,
+X1069,10.1007/s11554-026-01960-7,,Springer Nature,journal,subscription,2026,A high-performance and lightweight framework for real-time solar cell surface defect detection on edge devices,include,
+X1099,10.1007/s11227-026-08936-1,,Springer Nature,journal,subscription,2026,DHM-Net: a lightweight dual-backbone network with hierarchical attention for real-time industrial surface defect detection,include,
+X1103,10.1007/s10044-026-01687-y,,Springer Nature,journal,subscription,2026,Dsle-yolo: an effective method for detecting surface defects on aluminum profiles,exclude,E3
+X1113,10.1007/s00170-026-18383-0,,Springer Nature,journal,subscription,2026,Faster R-CNN-based surface defect detection for sheet metal inspection in intelligent manufacturing,exclude,E3
+X1118,10.1007/s11554-026-01987-w,,Springer Nature,journal,subscription,2026,GER-DETR: efficient steel surface defect detection via lightweight RT-DETR optimization,include,
+X1126,10.1007/978-981-95-4897-2_41,,Springer Nature,conference,subscription,2026,Industrial Surface Defect Detection Method Based on Improved YOLOv11,include,
+X1127,10.1007/s11760-026-05818-0,,Springer Nature,journal,subscription,2026,IRD-YOLO: a multi-scale feature enhancement network for steel surface defect detection,include,
+X1135,10.1007/978-3-032-26620-0_14,,Springer Nature,conference,subscription,2026,LoRA-Based Fine-Tuning of&#xa0;Multimodal LLMs for&#xa0;Steel Surface Defect Recognition,exclude,E2
+X1162,10.1007/s11760-026-05141-8,,Springer Nature,journal,subscription,2026,Tile-DCGAN: a tile defect image generation method,exclude,E2
+X1169,10.1007/s11554-026-02005-9,,Springer Nature,journal,subscription,2026,YOLO-DALB: a real-time fabric defect detection algorithm based on multi-module collaborative optimization,include,
+X1170,10.1007/978-981-95-5758-5_15,,Springer Nature,conference,subscription,2026,YOLO-FDA: Integrating Hierarchical Attention and&#xa0;Detail Enhancement for&#xa0;Surface Defect Detection,include,
+X1174,10.1007/s00138-025-01784-8,,Springer Nature,journal,open_access,2026,Yolov7-pcbam: enhancing steel surface defect detection via partial convolution and attention mechanism,include,
+X1188,10.1007/s11663-025-03595-8,,Springer Nature,journal,subscription,2025,Average Sigmoid-Tanh Attention and Multi-filter Partially Decoupled Mechanism <i>via</i> YOLOv7 for Detecting Weld Proximity Defects,include,
+X1194,10.1007/s00138-025-01681-0,,Springer Nature,journal,subscription,2025,Cigarette defect detection algorithm based on attention mechanism and multi-gradient feature fusion,include,
+X1200,10.1007/s10489-025-06873-9,,Springer Nature,journal,subscription,2025,Detection method for improving shape perception of small object defects on metal surfaces,include,
+X1221,10.1007/s11554-025-01838-0,,Springer Nature,journal,subscription,2025,LDR-YOLO: lightweight dynamic upsampling and regional attention enhancement network for steel surface defect detection,include,
+X1222,10.1007/s10845-025-02653-x,,Springer Nature,journal,subscription,2025,LEIS-net: lightweight and efficient industrial surface defect detection network,include,
+X1228,10.1007/s11554-025-01630-0,,Springer Nature,journal,subscription,2025,Lightweight YOLOv7 for bushing surface defects detection,exclude,E3
+X1229,10.1007/s11227-025-07920-5,,Springer Nature,journal,subscription,2025,LMFL-YOLO: a lightweight multi-scale fusion and localization-enhanced YOLO network for steel surface defect detection,include,
+X1236,10.1007/s11760-025-04189-2,,Springer Nature,journal,subscription,2025,PMSE-YOLO: an efficient framework for detecting surface defects of hot-rolled strip steel,include,
+X1240,10.1007/s11227-025-07862-y,,Springer Nature,journal,subscription,2025,RIG-YOLOv8n: lightweight wind turbine blade damage detection based on YOLOv8n,include,
+X1274,10.1007/s11760-024-03679-z,,Springer Nature,journal,subscription,2024,DF-YOLOv7: steel surface defect detection based on focal module and deformable convolution,include,
+X1282,10.1007/978-981-97-3242-5_20,,Springer Nature,conference,subscription,2024,From Pixels to Insight: Enhancing Metallic Component Defect Detection with GLCM Features and AI Explainability,exclude,E2
+X1300,10.1007/s11227-024-06248-w,,Springer Nature,journal,subscription,2024,Steel surface defect detection based on MobileViTv2 and YOLOv8,include,
+X1314,10.1007/s11227-024-06738-x,,Springer Nature,journal,subscription,2024,YOLOv8s-GSW: a real-time detection model for hexagonal barbed wire breakpoints,include,
+X1318,10.1007/s11554-023-01333-4,,Springer Nature,journal,subscription,2023,A real-time and efficient surface defect detection method based on YOLOv4,include,
+X1321,10.1007/s00371-023-02809-x,,Springer Nature,journal,subscription,2023,An adaptive loss weighting multi-task network with attention-guide proposal generation for small size defect inspection,include,
+X1324,10.1007/978-981-99-4761-4_16,,Springer Nature,conference,subscription,2023,An Industrial Defect Detection Network with Fine-Grained Supervision and Adaptive Contrast Enhancement,include,
+X1327,10.1007/978-3-031-21101-0_19,,Springer Nature,conference,subscription,2023,Compression-Based Data Augmentation for CNN Generalization,exclude,E2
+X1339,10.1007/978-981-99-2468-4_18,,Springer Nature,conference,subscription,2023,Steel Surface Defect Detection and&#xa0;Classification Using Bag of&#xa0;Visual Words with&#xa0;BRISK,exclude,E2
+X1343,10.1007/s00170-022-09161-9,,Springer Nature,journal,subscription,2022,Deep learning-based automatic optical inspection system empowered by online multivariate autocorrelated process control,exclude,E3
+X1351,10.1007/978-981-16-5078-9_51,,Springer Nature,conference,subscription,2021,Histogram-Based Image Enhancement and Analysis for Steel Surface and Defects Images,exclude,E2
+X1358,10.1145/3788108.3788528,,Other,conference,open_access,2026,Clustering-guided Generative Adversarial Network with Data Augmentation for Surface Defect Detection,exclude,E2
+X1360,10.1145/3776759.3776830,,Other,conference,open_access,2025,ECGD-YOLO: An Efficient Convolutional Gated and Dynamic Network for Steel Surface Defect Detection,include,
+X1377,10.1016/j.asoc.2025.114346,,Elsevier,journal,subscription,2026,PASS-Net: Parameter-adaptive state-space network for real-time and high-accuracy segmentation of industrial surface defects,exclude,E2
+X1387,10.1109/prmvai70103.2026.11605915,,IEEE,conference,open_access,2026,Multi-View Collaborative Neural Network for Real-Time Surface Defect Detection in Industrial Quality Inspection,exclude,E2
+X1391,10.1109/jetcas.2026.3734277,,IEEE,journal,subscription,2026,YOLO-CHKD: A Lightweight Crack Detection Model with Cross-Head Knowledge Distillation,include,
+X1398,10.1109/icscc62041.2024.10690544,,IEEE,conference,subscription,2024,Steel Surface Defect Classification using MobileViT,exclude,E2
+X1418,10.1049/sil2.12208,,Other,journal,open_access,2023,Region-based fully convolutional networks with deformable convolution and attention fusion for steel surface defect detection in industrial Internet of Things,include,
+X1426,10.1088/1361-6501/aea23c,,Other,journal,open_access,2026,Dual-path attention with adaptive energy-guided interaction for real-time industrial defect detection,include,
+X1427,10.1088/1361-6501/ae7ea3,,Other,journal,open_access,2026,FPRD-Net: an aluminum defect detection network synergistically enhanced by frequency guidance and parallel attention,include,
+X1429,10.1088/2631-8695/aeb183,,Other,journal,open_access,2026,MCWS-YOLO: a steel surface defect detection method based on state-space modeling,include,
+X1457,10.1088/2631-8695/ae6f8b,,Other,journal,subscription,2026,RCMFNet: a multi-scale feature fusion network based on re-calibration feature pyramid for surface defect detection of steels,include,
+X1458,10.1088/2631-8695/aea8da,,Other,journal,subscription,2026,RLL-YOLO-seg: an improved instance segmentation model for pixel-level steel surface defect detection,exclude,E2
+X1469,10.1088/1361-6501/ae1aa8,,Other,journal,subscription,2025,Design of the global-perception focus module and reparameterized dilation-wise for detecting steel surface defects,include,
+X1479,10.1088/1402-4896/ad9fab,,Other,journal,subscription,2025,Real-time surface defect detection algorithm on aluminum ingot alloy casting lines,include,
+X1480,10.1088/2631-8695/ad9668,,Other,journal,subscription,2025,ScE-YOLO: an efficient approach for weld seam detection on workpiece surfaces,include,
+X1485,10.1088/2631-8695/ad681d,,Other,journal,subscription,2024,AEDN-YOLO: an efficient one-stage detection network for strip steel surface defects,include,
+X1486,10.1088/1361-6501/ad66fe,,Other,journal,subscription,2024,EFS-YOLO: a lightweight network based on steel strip surface defect detection,include,
+X1497,10.2355/isijinternational.isijint-2020-451,,Other,journal,open_access,2021,Surface defects classification of hot rolled strip based on improved convolutional neural network,exclude,E2
+X1520,10.3390/electronics14112232,,MDPI,journal,open_access,2025,MESC-DETR: An Improved RT-DETR Algorithm for Steel Surface Defect Detection,include,
+X1524,10.3390/electronics14163302,,MDPI,journal,open_access,2025,Steel Defect Detection with YOLO-RSD: Integrating Texture Feature Enhancement and Environmental Noise Exclusion,include,
+X1525,10.3390/app15158759,,MDPI,journal,open_access,2025,Steel Surface Defect Detection Algorithm Based on Improved YOLOv8 Modeling,include,
+X1530,10.3390/app14135503,,MDPI,journal,open_access,2024,A Defect Detection Method Based on YOLOv7 for Automated Remanufacturing,include,
+X1532,10.3390/electronics13142771,,MDPI,journal,open_access,2024,CFE-YOLOv8s: Improved YOLOv8s for Steel Surface Defect Detection,include,
+X1542,10.3390/sym16040458,,MDPI,journal,open_access,2024,YOLO-RDP: Lightweight Steel Defect Detection through Improved YOLOv7-Tiny and Model Pruning,include,
+X1553,10.3390/app12168070,,MDPI,journal,open_access,2022,ACA-Net: An Adaptive Convolution and Anchor Network for Metallic Surface Defect Detection,include,
+X1564,10.35633/inmateh-78-10,,Other,journal,open_access,2026,MINOR SURFACE DEFECT DETECTION IN AGRICULTURAL MACHINERY USING AN OPTIMIZED YOLOv11N ARCHITECTURE,include,
+X1571,10.4028/p-foi56w,,Other,journal,open_access,2024,An Algorithm for Detecting Surface Defects in Steel Strips Based on an Improved Lightweight Network,include,
+X1580,10.53941/ijndi.2023.100020,,Other,journal,open_access,2023,Metal Surface Defect Detection Based on Metal-YOLOX,include,
+X1592,,title:X1592,Other,journal,subscription,2025,A Lightweight YOLO Model for Surface Defect Detection on Steel Plates,include,
+X1594,,title:X1594,Other,journal,subscription,2025,An Efficient Method of Steel Plate Surface Defect Detection Based on Improved YOLOv8,include,
+X1595,10.12989/sss.2025.35.3.153,,Other,journal,subscription,2025,Binary information enhancement network for efficient steel defects detection and classification,exclude,E2
+X1596,10.3778/j.issn.1002-8331.2502-0209,,Other,journal,subscription,2025,DFC-YOLO:Multi-Scale and Similarity Defect Target Detection Method for Metal Surfaces,exclude,E6
+X1601,,title:X1601,Other,journal,subscription,2025,Steel Surface Defect Detection Based On YOLOv12,include,
+X1605,,title:X1605,Other,journal,subscription,2024,SURFACE DEFECT DETECTION OF STEEL BASED ON IMPROVED YOLOv7 MODEL,include,
+X1606,,title:X1606,Other,journal,subscription,2023,PERFORMANCE OF DIFFERENT CNN-BASED MODELS ON CLASSIFICATION OF STEEL SHEET SURFACE DEFECTS,exclude,E2
+X1619,10.1117/1.jei.34.2.023058,,Other,journal,subscription,2025,Co-training encoder-based transformer method for steel surface defect detection,include,
+X1623,10.1117/12.3088360,,Other,conference,subscription,2025,IPL-CD-ViT: Iterative pseudo-labeling for cross-domain few-shot object detection,include,
+X1624,10.1117/1.jei.34.3.033022,,Other,journal,subscription,2025,LAM-YOLOv10: Lightweight and multiscale feature enhancement for paint surface defect detection model,include,
+X1630,10.1117/12.3035442,,Other,conference,subscription,2024,EfficientDet-based surface defect detection algorithm for large rotor room ring parts,include,
+X1651,10.1007/s12555-024-0550-8,,Springer Nature,journal,subscription,2025,TAG-Net: Triple Attention Guided Network for Inspecting Surface Defects on Steel Products,exclude,E2
+X1657,10.1007/978-981-33-4597-3_44,,Springer Nature,conference,subscription,2022,Evaluation of the Convolutional Neural Network’s Performance in Classifying Steel Strip’s Surface Defects,exclude,E2
+X1659,10.1007/978-981-19-1309-9_176,,Springer Nature,conference,subscription,2022,Study on Surface Defect Classification of Hot-Rolled Strip Based on PSO-SVM,exclude,E2
+X1660,10.1007/s11042-020-09968-2,,Springer Nature,journal,subscription,2021,Classification of industrial surface defects based on neural architecture search,exclude,E2
+X1678,10.32604/cmes.2026.088853,,Other,journal,open_access,2026,SteelSpec-RTDETR: Defect-Aware Multi-Scale Transformer Detection for Low-Contrast Steel Surface Inspection,include,
+X1692,10.1145/3627915.3629602,,Other,conference,open_access,2023,A Dynamic Learning Network for Steel Surface Inspection Based on Structural Re-parameterization,include,
+X1694,10.1145/3634814.3634841,,Other,conference,open_access,2023,Few-shot Industrial Defect Image Classification Based on Lightweight Model with Attention Mechanism,exclude,E2
+X1697,10.1145/3686812.3686819,,Other,conference,subscription,2024,Automatic iterative diversity improvement for defect data generation,include,
+X1700,10.1145/3571734,,Other,journal,subscription,2023,Digital Twin of Intelligent Small Surface Defect Detection with Cyber-manufacturing Systems,exclude,E3
+X1707,10.1115/1.4062860,,Other,journal,subscription,2023,A Two-Stage Focal Transformer for Human-Robot CollaborationBased Surface Defect Inspection,exclude,E2
+X1718,10.1016/j.sciaf.2024.e02066,,Elsevier,journal,open_access,2024,Transfer learning-based approach using new convolutional neural network classifier for steel surface defects classification,exclude,E2
+X1724,10.1016/j.mlwa.2022.100413,,Elsevier,journal,open_access,2022,Automated defect detection for coatings via height profiles obtained by laser-scanning microscopy,exclude,E3
+X1728,10.1016/j.promfg.2020.05.146,,Elsevier,conference,open_access,2020,One-shot recognition of manufacturing defects in steel surfaces,exclude,E2
+X1730,10.1016/j.optlastec.2026.115179,,Elsevier,journal,subscription,2026,A deep learning-based approach for RGB Micro-LED defect detection using microscopic vision,exclude,E3
+X1734,10.1016/j.eswa.2025.130939,,Elsevier,journal,subscription,2026,BEDUNet: Efficient weakly-supervised segmentation of hot-rolled steel defects with boundary-enhanced dynamic learning,exclude,E2
+X1737,10.1016/j.eswa.2026.132398,,Elsevier,journal,subscription,2026,EDA-Net: Efficient deformable attention network for aero-engine damage detection and recognition,include,
+X1752,10.1016/j.engappai.2025.112565,,Elsevier,journal,subscription,2025,Dual-head detector with point-driven transformer and semantic-spatial gating for liquid crystal display defects,exclude,E3
+X1756,10.1016/j.patrec.2025.05.011,,Elsevier,journal,subscription,2025,Mobile phone screen defect detection based on improved YOLOv8n network,exclude,E3
+X1768,10.1016/j.neucom.2024.128622,,Elsevier,journal,subscription,2024,DMMGNet: A discrimination mapping and memory bank mean guidance-based network for high-performance few-shot industrial anomaly detection,exclude,E2
+X1770,10.1016/j.compind.2024.104146,,Elsevier,journal,subscription,2024,Intelligent cotter pins defect detection for electrified railway based on improved faster R-CNN and dilated convolution,exclude,E3
+X1771,10.1016/j.asoc.2024.112138,,Elsevier,journal,subscription,2024,Learning trustworthy model from noisy labels based on rough set for surface defect detection,exclude,E2
+X1776,10.1016/j.eswa.2022.118966,,Elsevier,journal,subscription,2023,A learning-based crack defect detection and 3D localization framework for automated fluorescent magnetic particle inspection,exclude,E3
+X1792,10.1016/j.aei.2021.101471,,Elsevier,journal,subscription,2022,Deep-learning-based anomaly detection for lace defect inspection employing videos in production line,exclude,E2
+X1794,10.1016/j.aei.2022.101566,,Elsevier,journal,subscription,2022,Efficient surface defect detection using self-supervised learning strategy and segmentation network,exclude,E2
+X1823,10.1109/access.2023.3333942,,IEEE,journal,open_access,2023,SOIF-DN: Preserving Small Object Information Flow With Improved Deep Learning Model,exclude,E3
+X1825,10.1109/access.2022.3196935,,IEEE,journal,open_access,2022,A Four-Stage Product Appearance Defect Detection Method With Small Samples,exclude,E2
+X1827,10.1109/access.2022.3198994,,IEEE,journal,open_access,2022,Printed Circuit Board Quality Detection Method Integrating Lightweight Network and Dual Attention Mechanism,exclude,E3
+X1829,10.1109/ojies.2021.3109906,,IEEE,journal,open_access,2021,Low-cost embedded real-time handheld vibration smart sensor for industrial equipment onsite defect detection,exclude,E2
+X1830,10.1109/access.2021.3099965,,IEEE,journal,open_access,2021,Wavelet Subband-Based Tensor for Smartphone Physical Button Inspection,exclude,E3
+X1836,10.1109/tits.2025.3612032,,IEEE,journal,subscription,2026,GCaSNet: Global Context-Aware Selective Detection Network for Rail Surface Defect Detection,exclude,E3
+X1841,10.1109/qpain69676.2026.11546442,,IEEE,conference,subscription,2026,Quantum Mechanical Detection of Defects in Dielectric and Meta-Materials Using the Schrodinger Equation,exclude,E2
+X1845,10.1109/icia64617.2025.11277887,,IEEE,conference,subscription,2025,A Hybrid-Visual Algorithm for Few-Shot Micro-Motor Winding Defect Detection,exclude,E3
+X1847,10.1109/tii.2024.3507954,,IEEE,journal,subscription,2025,An Efficient Deep Neural Network for Surface Defect Detection in Industrial Edge Sensing,exclude,E3
+X1855,10.1109/mim.2025.10982116,,IEEE,journal,subscription,2025,Development of an Intelligent Weld Surface Defect Detection System: Design and Application,exclude,E3
+X1863,10.1109/tim.2025.3568997,,IEEE,journal,subscription,2025,Hint-DETR: A Transfer Learning Model Based on DETR for Few-Shot Defect Detection,include,
+X1868,10.1109/tim.2025.3588927,,IEEE,journal,subscription,2025,LScAD: A Large–Small Model Collaboration Framework for Unsupervised Industrial Anomaly Detection,exclude,E2
+X1875,10.1109/msn63567.2024.00161,,IEEE,conference,subscription,2024,A Federated Transfer Learning Framework with Multi-Scale Aggregation for Surface Defect Classification in IIoT,exclude,E2
+X1881,10.1109/tim.2023.3343789,,IEEE,journal,subscription,2024,ADDet: An Efficient Multiscale Perceptual Enhancement Network for Aluminum Defect Detection,include,
+X1888,10.1109/tcpmt.2023.3344096,,IEEE,journal,subscription,2024,Automatic Solder Defect Detection in Electronic Components Using Transformer Architecture,exclude,E3
+X1900,10.1109/tii.2023.3341259,,IEEE,journal,subscription,2024,MSC-AD: A Multiscene Unsupervised Anomaly Detection Dataset for Small Defect Detection of Casting Surface,exclude,E5
+X1902,10.1109/case59546.2024.10711790,,IEEE,conference,subscription,2024,Open Stamped Parts Dataset,exclude,E3
+X1906,10.1109/codit62066.2024.10708499,,IEEE,conference,subscription,2024,Preprocessing Digital Images for Enhanced Detection and Classification of Surface Defects in Cold-Rolled Sheet Metal,exclude,E3
+X1921,10.1109/iceemt59522.2023.10263158,,IEEE,conference,subscription,2023,A Weld Surface Defect Detection System With Multi- Detection Function Integration,exclude,E2
+X1923,10.1109/iccc59590.2023.10507476,,IEEE,conference,subscription,2023,An Enhanced Instance Segmentation Network for Surface Defect Detection,exclude,E2
+X1937,10.1109/tim.2023.3280508,,IEEE,journal,subscription,2023,OTB-AAE: Semi-Supervised Anomaly Detection on Industrial Images Based on Adversarial Autoencoder With Output-Turn-Back Structure,exclude,E2
+X1940,10.1109/tim.2023.3316271,,IEEE,journal,subscription,2023,Progressively Learning Dynamic Level Set for Weakly Supervised Industrial Defect Segmentation,exclude,E2
+X1942,10.1109/tim.2023.3265761,,IEEE,journal,subscription,2023,Rain-Like Layer Removal From Hot-Rolled Steel Strip Based on Attentive Dual Residual Generative Adversarial Network,exclude,E2
+X1950,10.1109/tim.2023.3312753,,IEEE,journal,subscription,2023,TD-YOLOA: An Efficient YOLO Network With Attention Mechanism for Tire Defect Detection,exclude,E3
+X1951,10.1109/cei60616.2023.10527905,,IEEE,conference,subscription,2023,TFC-net: Transfer Fusion-Compression Learning Network for Few-Shot Surface Defect Detection,exclude,E2
+X1952,10.1109/tim.2023.3244806,,IEEE,journal,subscription,2023,Toward TR-PCB Bubble Detection via an Efficient Attention Segmentation Network and Dynamic Threshold,exclude,E2
+X1959,10.1109/robio55434.2022.10011678,,IEEE,conference,subscription,2022,A Pipe Defect Localization Method for Robotic Repair Manipulation,include,
+X1968,10.1109/tim.2022.3165270,,IEEE,journal,subscription,2022,CAT-EDNet: Cross-Attention Transformer-Based Encoder-Decoder Network for Salient Defect Detection of Strip Steel Surface,exclude,E2
+X1987,10.1109/iai55780.2022.9976537,,IEEE,conference,subscription,2022,Quality Analysis of high-density polyethylene based on Intelligent Vision Detection,exclude,E3
+X1989,10.1109/cvci56766.2022.9964564,,IEEE,conference,subscription,2022,Research on YOLOX-based tire defect detection method,exclude,E3
+X1995,10.23919/ccc55666.2022.9902037,,IEEE,conference,subscription,2022,Surface Defect Detection of Steel Products Based on Improved YOLOv5,exclude,E3
+X2000,10.1109/tim.2021.3112784,,IEEE,journal,subscription,2021,A Multitask Learning-Based Neural Network for Defect Detection on Textured Surfaces under Weak Supervision,exclude,E2
+X2008,10.1109/icceai52939.2021.00056,,IEEE,conference,subscription,2021,Automobile airbag defect detection algorithm based on improved Faster RCNN,exclude,E3
+X2018,10.1109/tim.2021.3117357,,IEEE,journal,subscription,2021,Real-Time Defect Detection of Track Components: Considering Class Imbalance and Subtle Difference between Classes,exclude,E3
+X2029,10.1109/tim.2020.3002277,,IEEE,journal,subscription,2020,EDRNet: Encoder-Decoder Residual Network for Salient Object Detection of Strip Steel Surface Defects,exclude,E2
+X2030,10.1109/icpr48806.2021.9412119,,IEEE,conference,subscription,2020,Mobile phone surface defect detection based on improved faster R-Cnn,exclude,E3
+X2032,10.1049/ipr2.70382,,Other,journal,open_access,2026,Enhanced YOLOv9s-Based Surface Defect Detection in Filter Images via Generative Data Augmentation and Model Optimisation,include,
+X2035,10.1049/ipr2.12935,,Other,journal,open_access,2024,FSSDD: Few-shot steel defect detection based on multi-scale semantic enhancement representation and mask category information mapping,include,
+X2044,10.1088/1361-6501/ae567c,,Other,journal,open_access,2026,Research on coating surface defect detection based on multi-scale layer coupling parallel balance network,include,
+X2067,10.1088/1361-6501/ad4fb6,,Other,journal,subscription,2024,CAC-YOLOv8: real-time bearing defect detection based on channel attenuation and expanded receptive field strategy,include,
+X2078,10.3233/jifs-213031,,Other,journal,subscription,2022,An automated steel plates fault diagnosis system using adaptive faster region convolutional neural network,exclude,E3
+X2081,10.2355/isijinternational.isijint-2024-198,,Other,journal,open_access,2025,Surface Defect Detection of Continuous Casting Slabs Based on Deep Learning,include,
+X2087,10.3390/app16083795,,MDPI,journal,open_access,2026,Enhanced YOLOv8s with Multi-Teacher Distillation for Steel Cord Ply Defect Detection,include,
+X2088,10.3390/asi9060120,,MDPI,journal,open_access,2026,Explainable Hybrid Deep Learning for Microscopic Dust Defect Inspection on Voice Coil Motor Assembly Components,exclude,E3
+X2108,10.3390/s25196016,,MDPI,journal,open_access,2025,SYNOSIS: Image Synthesis Pipeline for Machine Vision in Metal Surface Inspection,exclude,E2
+X2112,10.3390/s24051555,,MDPI,journal,open_access,2024,Advancing Ultrasonic Defect Detection in High-Speed Wheels via UT-YOLO,exclude,E3
+X2118,10.3390/electronics13245010,,MDPI,journal,open_access,2024,Enhanced Sagger Crack Detection Integrating Deep Learning and Machine Vision,exclude,E3
+X2124,10.3390/app142411953,,MDPI,journal,open_access,2024,Lightweight Neural Network Optimization for Rubber Ring Defect Detection,exclude,E3
+X2140,10.3390/coatings13030536,,MDPI,journal,open_access,2023,Development of an Improved YOLOv7-Based Model for Detecting Defects on Strip Steel Surfaces,include,
+X2143,10.3390/electronics12194161,,MDPI,journal,open_access,2023,Optimization Algorithm for Steel Surface Defect Detection Based on PP-YOLOE,include,
+X2144,10.3390/electronics12214388,,MDPI,journal,open_access,2023,Real-Time Defect Detection Model in Industrial Environment Based on Lightweight Deep Learning Network,include,
+X2151,10.3390/jimaging8100268,,MDPI,journal,open_access,2022,A Novel Defect Inspection System Using Convolutional Neural Network for MEMS Pressure Sensors,exclude,E3
+X2157,10.3390/machines10111083,,MDPI,journal,open_access,2022,Swin Transformer Combined with Convolution Neural Network for Surface Defect Detection,include,
+X2162,10.3390/app11198945,,MDPI,journal,open_access,2021,Copper strip surface defect detection model based on deep convolutional neural network,exclude,E2
+X2176,10.1364/ao.474272,,Other,journal,subscription,2022,Real-time batch inspection system for surface defects on circular optical filters,exclude,E2
+X2214,,title:X2214,Other,journal,subscription,2026,YOLOv11-GSCSR:An Improved Surface Defect Detection in Steel Plates Model Based on YOLOv11,include,
+X2220,,title:X2220,Other,journal,subscription,2024,Research on Steel Surface Defects Detection Algorithms by YOLOv8 Based on Attention Mechanism,include,
+X2228,,title:X2228,Other,conference,subscription,2022,Aircraft Skin Damage Detection Method Based on Improved Mask Scoring R-CNN,exclude,E3
+X2232,10.1177/16878132231218586,,Other,journal,open_access,2023,Research on surface defect identification of steel balls based on improved K-CV parameter optimization support vector machine,exclude,E2
+X2260,10.1117/12.3033075,,Other,conference,subscription,2024,Strip surface defect detection algorithm with improved YOLOv5,include,
+X2263,10.1117/12.2680750,,Other,conference,subscription,2023,A DAG-SVM classifier based method for identifying surface defects in strip steel,exclude,E2
+X2272,10.1117/12.2625428,,Other,conference,subscription,2021,Fast detection algorithm for surface defects of metal parts based on YOLOv4-mobilenet network,exclude,E3
+X2291,10.1007/s00371-022-02597-w,,Springer Nature,journal,open_access,2023,QCNet: query context network for salient object detection of automatic surface inspection,exclude,E2
+X2303,10.1007/s10845-026-02989-y,,Springer Nature,journal,subscription,2026,Development of an edge-IoT-enabled in-situ vision inspection system for real-time steel coil shape anomaly detection,exclude,E3
+X2305,10.1007/s10845-026-02893-5,,Springer Nature,journal,subscription,2026,Few-shot mask-guided controllable anomaly image generation via inpainting diffusion for surface defect detection,exclude,E2
+X2330,10.1007/s11042-023-15753-8,,Springer Nature,journal,subscription,2024,A novel vision-based defect detection method for hot-rolled steel strips via multi-branch network,exclude,E2
+X2331,10.1007/s10845-023-02105-4,,Springer Nature,journal,subscription,2024,A texture-aware one-stage fabric defect detection network with adaptive feature fusion and multi-task training,exclude,E3
+X2335,10.1007/s11668-024-01927-5,,Springer Nature,journal,subscription,2024,Development of Hybrid Models Based on AlexNet and Machine Learning Approaches for Strip Steel Surface Defect Classification,exclude,E2
+X2341,10.1007/978-3-031-59097-9_35,,Springer Nature,conference,subscription,2024,Study on Analysis of Defect Identification Methods in Manufacturing Industry,exclude,E1
+X2345,10.1007/s11668-023-01695-8,,Springer Nature,journal,subscription,2023,An Autoencoder with Convolutional Neural Network for Surface Defect Detection on Cast Components,exclude,E2
+X2349,10.1007/s10489-022-03671-5,,Springer Nature,journal,subscription,2023,Detail-semantic guide network based on spatial attention for surface defect detection with fewer samples,exclude,E2
+X2351,10.1007/s10845-021-01849-1,,Springer Nature,journal,subscription,2023,Recognizing defects in stainless steel welds based on multi-domain feature expression and self-optimization,exclude,E2
+X2355,10.1007/s00170-021-08399-z,,Springer Nature,journal,subscription,2022,Surface defects inspection of cylindrical metal workpieces based on weakly supervised learning,exclude,E2
+X2369,10.1080/10589759.2026.2615148,,Other,journal,subscription,2026,High precision small defect identification network framework with enhanced edge feature perception for arc welding,include,
+X2371,10.1080/10589759.2025.2566771,,Other,journal,subscription,2026,Infrared image reconstruction for hypervelocity impact damage inspection in spacecraft using weight-adaptive multi-objective feature selection and adaptive classification,exclude,E2
+X2373,10.1080/21681015.2026.2753488,,Other,journal,subscription,2026,Steel surface defect detection with a dual path alignment super-resolution network,include,
+X2387,10.1080/03019233.2020.1816806,,Other,journal,subscription,2021,Surface defect detection of steel strips based on classification priority YOLOv3-dense network,include,
+X2396,10.1155/2022/5695243,,Other,journal,open_access,2022,A Novel Defect Detection Method for Ferrite Shield Surface Defects by Improved Faster R-CNN,exclude,E3
+X2405,10.1155/2020/3751053,,Other,journal,open_access,2020,Deeper and Mixed Supervision for Salient Object Detection in Automated Surface Inspection,exclude,E2

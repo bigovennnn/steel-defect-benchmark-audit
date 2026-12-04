@@ -1,0 +1,131 @@
+{
+  "idx": 139,
+  "pmcid": "PMC11548390",
+  "eligibility": "include",
+  "exclusion_code": "",
+  "eligibility_reason": "Original research proposing YOLO-DHGC (a YOLOv5s-based two-stream bounding-box detector with DenseHRNet) evaluated on NEU-DET (Tables 5, 8, 9) alongside PKU-Market-PCB, TinyPerson, and a custom backlight panel dataset.",
+  "detector_family": "YOLOv5 (custom YOLO-DHGC based on YOLOv5s)",
+  "is_preprint_or_version_note": "",
+  "datasets": [
+    {
+      "dataset": "NEU-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "1800 grayscale images, 6 classes (300 each), Northeastern University; Table 2 details per-class instance counts",
+          "evidence": "The NEU-DET dataset, released by Northeastern University, consists of 1,800 grayscale images with six types of defects. Each type contains 300 images.",
+          "location": "§4.1.2, Table 2"
+        },
+        "F02": {
+          "status": "reported",
+          "value": "train/val/test 8:1:1 (1440/180/180; no offline augmentation)",
+          "evidence": "The dataset is split into training, validation, and test sets in an 8:1:1 ratio. This results in 1440 training images, 180 validation images, and 180 test images.",
+          "location": "§4.1.2, Table 2"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F05": {
+          "status": "reported",
+          "value": "trained from scratch (no pre-training weights loaded across compared algorithms)",
+          "evidence": "The algorithms were retrained in the training process and were not loaded with pre-training weights.",
+          "location": "§4.3"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (§4.1.2, §4.3; validation set exists, but checkpoint selection criterion not stated)"
+        },
+        "F07": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "Tables 5, 8, 9 and §4.4, §4.6.2 (split used for reported evaluation metrics not specified)"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "§4.1.2, §4.3, §4.6.2"
+        },
+        "F09": {
+          "status": "reported",
+          "value": "640x640 (test/inference resolution not separately stated)",
+          "evidence": "The input image sizes were resized to 640 × 640, and the batch size was set to 16.",
+          "location": "§4.3"
+        },
+        "F10": {
+          "status": "reported",
+          "value": "300 epochs (rounds)",
+          "evidence": "A total of 300 training rounds were conducted until the loss function converges.",
+          "location": "§4.3"
+        },
+        "F11": {
+          "status": "reported",
+          "value": "16",
+          "evidence": "The input image sizes were resized to 640 × 640, and the batch size was set to 16.",
+          "location": "§4.3"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F14": {
+          "status": "reported",
+          "value": "rerun",
+          "evidence": "The algorithms were retrained in the training process and were not loaded with pre-training weights.",
+          "location": "§4.3, §4.6.2"
+        },
+        "F15": {
+          "status": "not_applicable",
+          "value": "no inference speed (FPS/latency) reported for NEU-DET (FPS is only reported in Table 14 ablation on PKU-Market-PCB)",
+          "evidence": "",
+          "location": "§4.4, §4.6.2, §4.7, Tables 5, 8, 9, 14"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "data available on request from corresponding authors; no code link",
+          "evidence": "",
+          "location": "Data Availability Statement (full text checked)"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        }
+      },
+      "main_result": {
+        "model": "YOLO-DHGC",
+        "map50": 81.6,
+        "map50_95": 50.2,
+        "baseline": "YOLOv5s",
+        "baseline_map50": 76.9,
+        "improvement_pp": 4.7,
+        "single_run": null,
+        "evidence": "YOLO-DHGC’s mAP@0.5, mAP@0.75, and mAP@0.5:0.95 were 81.6%, 47.8%, and 50.2%, respectively. These were 4.7%, 1.6%, and 3.0% higher than the baseline method YOLOv5s.",
+        "location": "§4.6.2, Table 8"
+      }
+    }
+  ],
+  "code_links": [],
+  "coder_notes": "Re-coded by Gemini (Gemini 4 Hydrogen) on 2026-11-14. Fixed detector_family from erroneous 'YOLOv8' to 'YOLOv5' (YOLO-DHGC builds on YOLOv5s per §4.4 and Tables 6/8/13), fixed F05 (from scratch), F07 (not_reported_in_paper), F10 (300 epochs), F11 (16), F14 (rerun), F15 (not_applicable for NEU-DET because FPS is only reported in Table 14 ablation on PKU-Market-PCB), and fixed main_result (previous regex extracted per-class Crazing AP 51.1% from Table 9 and fabricated baseline 48.6%, whereas Table 8 reports overall NEU-DET mAP@0.5=81.6%, mAP@0.5:0.95=50.2%, YOLOv5s=76.9%, +4.7 pp). Note offline training-set augmentation was applied to PKU-Market-PCB (Table 1) and Backlight Panel (Table 4), not NEU-DET (Table 2). In Table 9, the unweighted mean of the 6 per-class APs for YOLO-DHGC is 80.43% vs 81.6% in Table 8."
+}

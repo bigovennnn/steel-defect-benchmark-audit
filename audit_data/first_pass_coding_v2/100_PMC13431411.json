@@ -1,0 +1,131 @@
+{
+  "idx": 100,
+  "pmcid": "PMC13431411",
+  "eligibility": "include",
+  "exclusion_code": "",
+  "eligibility_reason": "Original research proposing DLCS-YOLO (based on YOLOv11n) for pipeline defect detection, which also trains and evaluates DLCS-YOLO and comparator detectors on NEU-DET in a generalization analysis (§3.8).",
+  "detector_family": "YOLOv11 (DLCS-YOLO, based on YOLOv11n)",
+  "is_preprint_or_version_note": "",
+  "datasets": [
+    {
+      "dataset": "NEU-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "1800 grayscale images, 6 classes (300 each), Northeastern University [30]",
+          "evidence": "The NEU-DET dataset, produced by Northeastern University, comprises 1800 grayscale images, with 300 samples for each of the six defect types: crazing, inclusion, patches, pitted surface, rolled-in scale, and scratches.",
+          "location": "Results > 3.8. Generalization Analysis"
+        },
+        "F02": {
+          "status": "not_reported_in_paper",
+          "value": "train/val/test split ratio and counts not reported for NEU-DET (the 7:2:1 split and offline AutoAugment in §3.2 apply only to the self-constructed PMFP pipeline dataset)",
+          "evidence": "",
+          "location": "full text checked (§3.2, §3.8. Generalization Analysis)"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F05": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F07": {
+          "status": "not_reported_in_paper",
+          "value": "§3.8 and Table 8 evaluate 'on the NEU-DET dataset' without stating whether metrics are from val or test split",
+          "evidence": "",
+          "location": "Results > 3.8. Generalization Analysis; Table 8"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "Results > 3.8. Generalization Analysis; Table 8"
+        },
+        "F09": {
+          "status": "reported",
+          "value": "640x640 (Table 1 YOLO-Series, invoked by §3.8; inference vs training size not separately distinguished)",
+          "evidence": "Image size | 640 × 640 | 640 × 640 | 640 × 640",
+          "location": "Table 1 (§3.1); §3.8. Generalization Analysis"
+        },
+        "F10": {
+          "status": "reported",
+          "value": "500 epochs (Table 1 YOLO-Series, invoked by §3.8; all Table 8 models are YOLO-series)",
+          "evidence": "Epoch | 500 | 150 | 160",
+          "location": "Table 1 (§3.1); §3.8. Generalization Analysis"
+        },
+        "F11": {
+          "status": "reported",
+          "value": "32 (Table 1 YOLO-Series, invoked by §3.8)",
+          "evidence": "Batch size | 32 | 4 | 8",
+          "location": "Table 1 (§3.1); §3.8. Generalization Analysis"
+        },
+        "F12": {
+          "status": "ambiguous",
+          "value": "seeds 0, 42, and 65 stated in §3.1 for 3-run comparison experiments and §3.8 states all experimental parameters follow §3.1; however, Table 8 omits ±SD (unlike Tables 5-6), leaving unclear whether all three seeds were used for NEU-DET",
+          "evidence": "For all models in the comparison experiments, three independent training runs were conducted with random seeds of 0, 42, and 65.",
+          "location": "Results > 3.1. Experimental Environment and Parameters; 3.8. Generalization Analysis; Table 8"
+        },
+        "F13": {
+          "status": "ambiguous",
+          "value": "§3.1 states 3 independent runs reported as mean ± standard deviation and §3.8 invokes §3.1 parameters, but Table 8 on NEU-DET reports point estimates without dispersion (±SD/CI/range)",
+          "evidence": "The final detection results are reported as the mean ± standard deviation.",
+          "location": "Results > 3.1. Experimental Environment and Parameters; 3.8. Generalization Analysis; Table 8"
+        },
+        "F14": {
+          "status": "reported",
+          "value": "rerun (all Table 8 comparators are the same YOLO models retrained in §3.5 under §3.1 unified settings, which §3.8 explicitly applies to NEU-DET)",
+          "evidence": "To ensure the fairness of the comparison experiments, all models were trained and tested using the same dataset partition, input size, evaluation metrics, and hardware environment.",
+          "location": "Results > 3.1. Experimental Environment and Parameters; 3.5; 3.8. Generalization Analysis"
+        },
+        "F15": {
+          "status": "not_applicable",
+          "value": "no FPS or inference latency reported anywhere in the paper (only training/eval hardware RTX 5060 8 GB reported in §3.1)",
+          "evidence": "",
+          "location": "full text checked (Tables 4-8; §3.1, §3.8)"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "Data Availability Statement states 'Data are contained within the article.'; no code repository URL",
+          "evidence": "",
+          "location": "full text checked (Data Availability Statement and back matter)"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including back matter)"
+        }
+      },
+      "main_result": {
+        "model": "DLCS-YOLO",
+        "map50": 76.7,
+        "map50_95": 46.0,
+        "baseline": "YOLOv11n",
+        "baseline_map50": 76.0,
+        "improvement_pp": 0.7,
+        "single_run": null,
+        "evidence": "DLCS-YOLO | 71.2 | 76.7 | 46.0 | 6.2 | 2.955",
+        "location": "Table 8; §3.8. Generalization Analysis"
+      }
+    }
+  ],
+  "code_links": [],
+  "coder_notes": "Re-coded by Gemini (Gemini 4 Hydrogen) on 2026-11-14. Primary study evaluates a self-constructed PMFP pipeline defect dataset (348 original images, 7:2:1 split before offline AutoAugment to 753/197/102; DLCS-YOLO mAP@50 = 94.5±0.3%, mAP@50:95 = 64.7±0.1%). NEU-DET is a secondary generalization experiment (§3.8, Table 8). Previously, automated extraction erroneously pulled the PMFP dataset's 7:2:1 split, mean±SD, and 94.5% result for NEU-DET. In §3.8, 'All experimental parameters were the same as those described in Section 3.1' provides Table 1 YOLO-Series training hyperparameters (640x640, 500 epochs, batch size 32) and RTX 5060 hardware, but NEU-DET dataset split (F02) is never stated, and Table 8 reports point estimates without ±SD (unlike Tables 5-6 on PMFP), leaving whether §3.1's 3-run seeded protocol (seeds 0, 42, 65) applied to Table 8 ambiguous (so single_run=null, F12/F13=ambiguous). Note also that on NEU-DET mAP@50 (Table 8), DLCS-YOLO (76.7%) trails FT-YOLOv11 (77.9%), WTAD-YOLO (77.6%), YOLOv8n (77.5%), and YOLOv5n (77.2%), though it leads in mAP@50:95 (46.0%)."
+}

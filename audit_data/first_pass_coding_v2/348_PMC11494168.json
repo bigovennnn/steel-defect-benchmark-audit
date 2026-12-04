@@ -1,0 +1,131 @@
+{
+  "idx": 348,
+  "pmcid": "PMC11494168",
+  "eligibility": "include",
+  "exclusion_code": "",
+  "eligibility_reason": "Original peer-reviewed study proposing SCTN (dual-branch PVTv2-B2-Li cross-transformer with Faster R-CNN detection head without FPN) for few-shot surface defect detection including 6-way NEU-DET (Tables 1 & 3).",
+  "detector_family": "Faster R-CNN (SCTN dual-branch PVTv2-B2-Li few-shot detector)",
+  "is_preprint_or_version_note": "",
+  "datasets": [
+    {
+      "dataset": "NEU-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "NEU Steel Surface Defect dataset [36]: 1,800 grayscale images, 200x200 pixels, 6 classes (Pa, Cr, Ps, In, Sc, Rs)",
+          "evidence": "NEU Steel Surface Defect dataset 36: This dataset focuses on automatic recognition of defects in hot-rolled steel strips. It comprises 1,800 grayscale images, each with a resolution of",
+          "location": "§Experiment / Dataset"
+        },
+        "F02": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (6-way 1/2/3/5/10/30-shot setup using FSOD [38] as base set stated, but NEU-DET train/support/query/test split image counts not reported)"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no split random seed, episode selection indices, or support/query file lists provided)"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no duplicate or near-duplicate check reported)"
+        },
+        "F05": {
+          "status": "ambiguous",
+          "value": "FSOD [38] dataset used as base set for few-shot evaluation per Wang et al. [29], but ImageNet/COCO backbone pretraining (PVTv2-B2-Li / ResNet) not specified",
+          "evidence": "In our experiments, we adhere to the protocol outlined by Wang et al.29, utilizing a few-shot object detection dataset (FSOD)38 as the base set for evaluation.",
+          "location": "§Experiment"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no checkpoint selection, early stopping, or threshold tuning rule beyond max iteration limit 40k reported)"
+        },
+        "F07": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (query evaluation split vs validation/test partition on NEU-DET not specified)"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear (no validation split or checkpoint/threshold selection set reported)",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F09": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no input image resizing dimensions or data augmentation reported)"
+        },
+        "F10": {
+          "status": "reported",
+          "value": "max iterations 40k (AdamW, initial lr 1e-3, weight decay 0.0002)",
+          "evidence": "The maximum iteration limit is set at 40k, with a mini-batch size of 8.",
+          "location": "§Experiment"
+        },
+        "F11": {
+          "status": "reported",
+          "value": "8 (mini-batch size; §Method notes query branch batch size normally 1)",
+          "evidence": "The maximum iteration limit is set at 40k, with a mini-batch size of 8.",
+          "location": "§Experiment"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (no training random seed reported)"
+        },
+        "F13": {
+          "status": "ambiguous",
+          "value": "average results from three runs reported without SD, CI, or range",
+          "evidence": "Experiments are conducted using PyTorch 1.6 on two NVIDIA RTX GPUs, each with 24GB of memory, and we report the average results from three runs.",
+          "location": "§Experiment"
+        },
+        "F14": {
+          "status": "reported",
+          "value": "rerun (Table 1 caption: 'Except FPFM, We re-implemented baselines on three databases'; FPFM only on PKU-Market-PCB)",
+          "evidence": "Except FPFM, We re-implemented baselines on three databases.",
+          "location": "Table 1 caption"
+        },
+        "F15": {
+          "status": "not_applicable",
+          "value": "no FPS or inference latency reported (only FLOPs and Params reported in Table 5 ablation)",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "Data availability (no code repository URL; states data available on reasonable request)"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "Data availability (no weights, environment export, or repo)"
+        }
+      },
+      "main_result": {
+        "model": "SCTN (PVTv2-B2-Li)",
+        "map50": 85.29,
+        "map50_95": null,
+        "baseline": "FCT (PVTv2)",
+        "baseline_map50": 83.58,
+        "improvement_pp": 1.71,
+        "single_run": false,
+        "evidence": "Our method achieves the highest mAP of 85.29%, significantly outperforming the second-best performance by FCT, which is 83.58%.",
+        "location": "Table 3, Table 1 & §Comparison in the NEU steel surface defect dataset (30-shot)"
+      }
+    }
+  ],
+  "code_links": [],
+  "coder_notes": "Re-coded in full by Gemini 4 Hydrogen (2026-11-14) per Coding Manual v1.4. Prior regex extraction misidentified detector as RT-DETR, pulled CLD dataset mAP (62.73%), injected placeholder +2.0 pp, and mislabeled F15 as reported with no FPS in the paper. Actual method is SCTN (dual-branch PVTv2-B2-Li cross-transformer with Faster R-CNN head without FPN; note §3 states 'used a pairwise matching network33 and Faster R-CNN detection head without the FPN34'). On NEU-DET (6-way 30-shot, Table 1 & Table 3), SCTN achieves 85.29% vs baseline FCT 83.58% (+1.71 pp; mAP at IoU=0.5 per §4). Note Table 4 (PCB) class AP prose duplicates NEU Table 3 class numbers in the published paper, whereas overall NEU 30-shot mAP 85.29% matches Tables 1 & 3 and §4.4. Single_run=false per v1.2 ('report the average results from three runs'). CLD and PKU-Market-PCB excluded per scope."
+}

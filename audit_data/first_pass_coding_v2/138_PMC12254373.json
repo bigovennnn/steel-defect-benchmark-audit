@@ -1,0 +1,133 @@
+{
+  "idx": 138,
+  "pmcid": "PMC12254373",
+  "eligibility": "include",
+  "exclusion_code": "",
+  "eligibility_reason": "Original research training and evaluating an improved YOLOv9 bounding-box detector (with DSConv, C3, BiFPN, and DySample) on NEU-DET.",
+  "detector_family": "YOLOv9",
+  "is_preprint_or_version_note": "",
+  "datasets": [
+    {
+      "dataset": "NEU-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "1800 grayscale images, 6 classes (300 each), 200x200, Northeastern University; GitHub dataset link",
+          "evidence": "Each defect type has 300 images, for a total of 1800 images. The images are 200 × 200 pixels in size",
+          "location": "§Experiments / Dataset; Data availability"
+        },
+        "F02": {
+          "status": "reported",
+          "value": "train/test/val 7:2:1 (1260/360/180)",
+          "evidence": "Based on the dataset split ratio, the dataset is divided into training, testing, and validation sets in a 7:2:1 ratio, resulting in 1260 training images, 360 testing images, and 180 validation images.",
+          "location": "§Experiments / Dataset"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and Data availability; GitHub dataset link unverified offline)"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F05": {
+          "status": "reported",
+          "value": "yolov9-c.pt pre-trained model loaded for YOLOv9 training; pretraining for compared baselines (Table 4) not specified",
+          "evidence": "During the training process, the pre-trained model “yolov9-c.pt” was loaded.",
+          "location": "§Experiments / Experimental environment and parameter settings"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (validation set of 180 images created, but checkpoint selection criterion not stated)"
+        },
+        "F07": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "Tables 1–4 and §Model comparison and evaluation (split used for reported evaluation metrics not specified)"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "§Experiments / Dataset; §Model comparison and evaluation"
+        },
+        "F09": {
+          "status": "reported",
+          "value": "640x640 (training resolution stated; test/inference resolution not separately stated)",
+          "evidence": "The resolution of the training images was set to 640 × 640, the batch size was set to 4, the number of epochs was 300",
+          "location": "§Experiments / Experimental environment and parameter settings"
+        },
+        "F10": {
+          "status": "reported",
+          "value": "300 epochs",
+          "evidence": "The resolution of the training images was set to 640 × 640, the batch size was set to 4, the number of epochs was 300",
+          "location": "§Experiments / Experimental environment and parameter settings"
+        },
+        "F11": {
+          "status": "reported",
+          "value": "4",
+          "evidence": "the batch size was set to 4, the number of epochs was 300",
+          "location": "§Experiments / Experimental environment and parameter settings"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        },
+        "F14": {
+          "status": "reported",
+          "value": "rerun",
+          "evidence": "our model was compared with nine mainstream object detection models, including SSD, Faster R-CNN, and YOLO series models, under the same dataset and training iterations.",
+          "location": "§Model comparison and evaluation / Performance comparison of different models, Table 4"
+        },
+        "F15": {
+          "status": "ambiguous",
+          "value": "FPS reported in Tables 1–4; training GPU RTX 4090 (24GB) and CPU reported in §Experimental environment, but inference batch size, precision, and pre/post-processing inclusion not stated",
+          "evidence": "In this experiment, the training was conducted using a GPU (RTX 4090 (24GB)), a CPU (16vCPU Intel® Xeon® Platinum 8352 V CPU @ 2.10 GHz), and CUDA 11.3.",
+          "location": "§Experiments / Experimental environment and parameter settings, Tables 1–4"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "only dataset download link provided (https://github.com/sanyauChenCoder/gangcai_01.git); no code availability claimed",
+          "evidence": "",
+          "location": "Data availability (full text checked)"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including tables and back matter)"
+        }
+      },
+      "main_result": {
+        "model": "Improved YOLOv9 (YOLOv9 + DSConv + C3 + BiFPN + Dysample)",
+        "map50": 78.2,
+        "map50_95": null,
+        "baseline": "YOLOv9",
+        "baseline_map50": 76.4,
+        "improvement_pp": 1.8,
+        "single_run": null,
+        "evidence": "the Precision reached 82.5%, and the mAP@0.5 achieved 78.2%, the highest values among all the compared models. These results significantly surpass the baseline model YOLOv9, which recorded a Precision of only 75.1% and an mAP@0.5 of 76.4%.",
+        "location": "§Model comparison and evaluation, Table 3, Table 4"
+      }
+    }
+  ],
+  "code_links": [
+    "https://github.com/sanyauChenCoder/gangcai_01.git"
+  ],
+  "coder_notes": "Re-coded by Gemini (Gemini 4 Hydrogen) on 2026-11-14. Fixed detector_family from erroneous 'YOLO11' to 'YOLOv9', extracted F05 ('yolov9-c.pt'), F09 (640x640 vs raw 200x200), F11 (batch 4), F14 (rerun), F15 (ambiguous: FPS in Tables 1-4 + RTX 4090 in setup, missing inference batch/precision), and corrected F16 (Data availability states the GitHub link is for downloading datasets, not code; unverified offline). Note internal inconsistencies: Table 4 row 'Ours' prints GFLOPS as 12.3 instead of 212.3 (Table 3 and text report 212.3); Table 4 leaves FPS/GFLOPS/Params blank ('–') for SSD and Faster R-CNN; §Dataset first says 'for training and validation' before specifying a 7:2:1 train/test/validation split; §Ablation on convolution methods claims GhostConv 'further reduces' params to 50.67M despite DSConv being 50.63M."
+}

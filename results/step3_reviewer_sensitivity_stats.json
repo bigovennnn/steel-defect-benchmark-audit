@@ -1,0 +1,509 @@
+{
+  "m4_pooled_variance": {
+    "input_precision_source": "per_run_eval_summary_json",
+    "NEU-DET": {
+      "five_detectors_df45": {
+        "df": 45,
+        "per_arch_sd": [
+          0.8241,
+          1.0744,
+          1.2793,
+          0.9112,
+          0.7842
+        ],
+        "per_arch_dmin_exact": [
+          2.284370605739221,
+          2.97809138286636,
+          3.545924456248735,
+          2.5256516574383068,
+          2.173701596094896
+        ],
+        "levene_stat": 0.6785,
+        "levene_p": 0.6104,
+        "bartlett_stat": 2.9082,
+        "bartlett_p": 0.5733,
+        "pooled_sd": 0.9915,
+        "pooled_sd_ci95": [
+          0.8224,
+          1.2488
+        ],
+        "delta_min_pp": 2.75,
+        "delta_min_ci95": [
+          2.28,
+          3.46
+        ],
+        "delta_min_exact_raw": [
+          2.279515495705072,
+          2.7482668182721084,
+          3.461504783794589
+        ]
+      },
+      "four_yolo_sgd_df36": {
+        "df": 36,
+        "per_arch_sd": [
+          0.8241,
+          1.0744,
+          1.2793,
+          0.9112
+        ],
+        "per_arch_dmin_exact": [
+          2.284370605739221,
+          2.97809138286636,
+          3.545924456248735,
+          2.5256516574383068
+        ],
+        "levene_stat": 0.5382,
+        "levene_p": 0.6592,
+        "bartlett_stat": 1.9469,
+        "bartlett_p": 0.5835,
+        "pooled_sd": 1.0369,
+        "pooled_sd_ci95": [
+          0.8432,
+          1.3468
+        ],
+        "delta_min_pp": 2.87,
+        "delta_min_ci95": [
+          2.34,
+          3.73
+        ],
+        "delta_min_exact_raw": [
+          2.337180112976137,
+          2.874016087864332,
+          3.7332334571830432
+        ]
+      }
+    },
+    "GC10-DET": {
+      "five_detectors_df45": {
+        "df": 45,
+        "per_arch_sd": [
+          1.447,
+          1.5586,
+          1.8631,
+          1.4393,
+          1.9814
+        ],
+        "per_arch_dmin_exact": [
+          4.010884715138729,
+          4.3203366074183105,
+          5.164269121089278,
+          3.9895510672809076,
+          5.492226622077537
+        ],
+        "levene_stat": 0.2172,
+        "levene_p": 0.9275,
+        "bartlett_stat": 1.5353,
+        "bartlett_p": 0.8204,
+        "pooled_sd": 1.6728,
+        "pooled_sd_ci95": [
+          1.3875,
+          2.107
+        ],
+        "delta_min_pp": 4.64,
+        "delta_min_ci95": [
+          3.85,
+          5.84
+        ],
+        "delta_min_exact_raw": [
+          3.8460015198318387,
+          4.636879363133527,
+          5.840255389560916
+        ]
+      },
+      "four_yolo_sgd_df36": {
+        "df": 36,
+        "per_arch_sd": [
+          1.447,
+          1.5586,
+          1.8631,
+          1.4393
+        ],
+        "per_arch_dmin_exact": [
+          4.010884715138729,
+          4.3203366074183105,
+          5.164269121089278,
+          3.9895510672809076
+        ],
+        "levene_stat": 0.2784,
+        "levene_p": 0.8406,
+        "bartlett_stat": 0.7916,
+        "bartlett_p": 0.8515,
+        "pooled_sd": 1.5863,
+        "pooled_sd_ci95": [
+          1.29,
+          2.0606
+        ],
+        "delta_min_pp": 4.4,
+        "delta_min_ci95": [
+          3.58,
+          5.71
+        ],
+        "delta_min_exact_raw": [
+          3.5757851758705823,
+          4.397121156876699,
+          5.7116868229981845
+        ]
+      }
+    },
+    "yolo11n_a100_vs_3090": {
+      "a100_mean": 77.01,
+      "a100_sd": 0.8241,
+      "rtx3090_mean": 76.98,
+      "rtx3090_sd": 1.1832,
+      "f_ratio_3090_over_a100": 2.0611,
+      "df1": 9,
+      "df2": 9,
+      "p_two_sided": 0.2963
+    },
+    "claimed_gains_below_pooled_bounds": {
+      "five_detectors_df45": {
+        "ci95_lo": {
+          "neu_thresh": 2.28,
+          "gc10_thresh": 3.85,
+          "neu_count": 34,
+          "neu_pct": 28.3,
+          "gc10_count": 33,
+          "gc10_pct": 63.5,
+          "total_count": 67,
+          "total_pct": 39.0
+        },
+        "point": {
+          "neu_thresh": 2.75,
+          "gc10_thresh": 4.64,
+          "neu_count": 41,
+          "neu_pct": 34.2,
+          "gc10_count": 37,
+          "gc10_pct": 71.2,
+          "total_count": 78,
+          "total_pct": 45.3
+        },
+        "ci95_hi": {
+          "neu_thresh": 3.46,
+          "gc10_thresh": 5.84,
+          "neu_count": 49,
+          "neu_pct": 40.8,
+          "gc10_count": 39,
+          "gc10_pct": 75.0,
+          "total_count": 88,
+          "total_pct": 51.2
+        }
+      },
+      "four_yolo_sgd_df36": {
+        "ci95_lo": {
+          "neu_thresh": 2.34,
+          "gc10_thresh": 3.58,
+          "neu_count": 35,
+          "neu_pct": 29.2,
+          "gc10_count": 32,
+          "gc10_pct": 61.5,
+          "total_count": 67,
+          "total_pct": 39.0
+        },
+        "point": {
+          "neu_thresh": 2.87,
+          "gc10_thresh": 4.4,
+          "neu_count": 42,
+          "neu_pct": 35.0,
+          "gc10_count": 36,
+          "gc10_pct": 69.2,
+          "total_count": 78,
+          "total_pct": 45.3
+        },
+        "ci95_hi": {
+          "neu_thresh": 3.73,
+          "gc10_thresh": 5.71,
+          "neu_count": 57,
+          "neu_pct": 47.5,
+          "gc10_count": 38,
+          "gc10_pct": 73.1,
+          "total_count": 95,
+          "total_pct": 55.2
+        }
+      }
+    },
+    "unrounded_per_detector_extreme_bounds": {
+      "neu_lo_pp": 2.173701596094896,
+      "neu_hi_pp": 3.545924456248735,
+      "gc10_lo_pp": 3.9895510672809076,
+      "gc10_hi_pp": 5.492226622077537,
+      "n_below_lo": 63,
+      "pct_below_lo": 36.6,
+      "n_below_hi": 90,
+      "pct_below_hi": 52.3,
+      "n_total": 172
+    }
+  },
+  "m6_exact_noncentral_t_power": {
+    "standardized_effects": [
+      {
+        "d_over_sd": 3.0,
+        "n_z_approx": 2,
+        "actual_power_at_nz": 0.3874,
+        "n_exact_t": 4,
+        "power_at_n_exact_t": 0.9389,
+        "n_exact_t_continuous": 3.07
+      },
+      {
+        "d_over_sd": 2.5,
+        "n_z_approx": 3,
+        "actual_power_at_nz": 0.636,
+        "n_exact_t": 4,
+        "power_at_n_exact_t": 0.836,
+        "n_exact_t_continuous": 3.762
+      },
+      {
+        "d_over_sd": 2.0,
+        "n_z_approx": 4,
+        "actual_power_at_nz": 0.6569,
+        "n_exact_t": 6,
+        "power_at_n_exact_t": 0.8764,
+        "n_exact_t_continuous": 5.09
+      },
+      {
+        "d_over_sd": 1.5,
+        "n_z_approx": 7,
+        "actual_power_at_nz": 0.7313,
+        "n_exact_t": 9,
+        "power_at_n_exact_t": 0.8476,
+        "n_exact_t_continuous": 8.06
+      },
+      {
+        "d_over_sd": 1.0,
+        "n_z_approx": 16,
+        "actual_power_at_nz": 0.7814,
+        "n_exact_t": 17,
+        "power_at_n_exact_t": 0.807,
+        "n_exact_t_continuous": 16.715
+      },
+      {
+        "d_over_sd": 0.75,
+        "n_z_approx": 28,
+        "actual_power_at_nz": 0.787,
+        "n_exact_t": 29,
+        "power_at_n_exact_t": 0.8014,
+        "n_exact_t_continuous": 28.9
+      },
+      {
+        "d_over_sd": 0.5,
+        "n_z_approx": 63,
+        "actual_power_at_nz": 0.7952,
+        "n_exact_t": 64,
+        "power_at_n_exact_t": 0.8015,
+        "n_exact_t_continuous": 63.766
+      }
+    ],
+    "concrete_deltas_by_dataset": {
+      "NEU-DET": {
+        "1.0pp": {
+          "n_min_arch": 11,
+          "n_pooled": 17,
+          "n_max_arch": 27,
+          "n_z_range": [
+            10,
+            26
+          ]
+        },
+        "2.0pp": {
+          "n_min_arch": 4,
+          "n_pooled": 6,
+          "n_max_arch": 8,
+          "n_z_range": [
+            3,
+            7
+          ]
+        },
+        "3.0pp": {
+          "n_min_arch": 3,
+          "n_pooled": 4,
+          "n_max_arch": 5,
+          "n_z_range": [
+            2,
+            3
+          ]
+        },
+        "4.0pp": {
+          "n_min_arch": 3,
+          "n_pooled": 3,
+          "n_max_arch": 3,
+          "n_z_range": [
+            1,
+            2
+          ]
+        },
+        "5.0pp": {
+          "n_min_arch": 2,
+          "n_pooled": 3,
+          "n_max_arch": 3,
+          "n_z_range": [
+            1,
+            2
+          ]
+        }
+      },
+      "GC10-DET": {
+        "1.0pp": {
+          "n_min_arch": 34,
+          "n_pooled": 45,
+          "n_max_arch": 63,
+          "n_z_range": [
+            33,
+            62
+          ]
+        },
+        "2.0pp": {
+          "n_min_arch": 10,
+          "n_pooled": 13,
+          "n_max_arch": 17,
+          "n_z_range": [
+            9,
+            16
+          ]
+        },
+        "3.0pp": {
+          "n_min_arch": 5,
+          "n_pooled": 7,
+          "n_max_arch": 8,
+          "n_z_range": [
+            4,
+            7
+          ]
+        },
+        "4.0pp": {
+          "n_min_arch": 4,
+          "n_pooled": 4,
+          "n_max_arch": 6,
+          "n_z_range": [
+            3,
+            4
+          ]
+        },
+        "5.0pp": {
+          "n_min_arch": 3,
+          "n_pooled": 4,
+          "n_max_arch": 4,
+          "n_z_range": [
+            2,
+            3
+          ]
+        }
+      }
+    }
+  },
+  "m1_leakage_recall_sensitivity": {
+    "observed_map50_all_mean": 0.3836,
+    "observed_map50_all_ci95_hi": 1.0588,
+    "rows": [
+      {
+        "label": "r=1.00 (graph complete)",
+        "recall": 1.0,
+        "map50_point_pp": 0.38,
+        "map50_ci95_hi_pp": 1.06,
+        "map50_95_point_pp": 0.69,
+        "map50_95_ci95_hi_pp": 1.28
+      },
+      {
+        "label": "r=0.777 (223/(223+64) sensitivity scenario)",
+        "recall": 0.777,
+        "map50_point_pp": 0.49,
+        "map50_ci95_hi_pp": 1.36,
+        "map50_95_point_pp": 0.89,
+        "map50_95_ci95_hi_pp": 1.64
+      },
+      {
+        "label": "r=0.50",
+        "recall": 0.5,
+        "map50_point_pp": 0.77,
+        "map50_ci95_hi_pp": 2.12,
+        "map50_95_point_pp": 1.38,
+        "map50_95_ci95_hi_pp": 2.55
+      },
+      {
+        "label": "r=0.25",
+        "recall": 0.25,
+        "map50_point_pp": 1.53,
+        "map50_ci95_hi_pp": 4.24,
+        "map50_95_point_pp": 2.76,
+        "map50_95_ci95_hi_pp": 5.11
+      }
+    ],
+    "critical_recall_for_2_2pp": 0.174,
+    "critical_recall_for_pooled_2_75pp": 0.139
+  },
+  "m6_consensus_graph_184": {
+    "full_223_graph": {
+      "n_edges": 223,
+      "n_components": 147,
+      "n_images": 351,
+      "max_component_size": 8,
+      "naive_random_cross_edges": 74,
+      "naive_random_train_test_edges": 32
+    },
+    "unanimous_184_subgraph": {
+      "n_edges": 184,
+      "n_components": 131,
+      "n_images": 304,
+      "max_component_size": 8,
+      "naive_random_cross_edges": 61,
+      "naive_random_train_test_edges": 26
+    }
+  },
+  "m6_val_minus_test_10splits": {
+    "per_split_pp": {
+      "e2_g00": 1.72,
+      "e2_g01": 1.11,
+      "e2_g02": 3.85,
+      "e2_g03": 2.83,
+      "e2_g04": -2.57,
+      "e2_g05": 4.11,
+      "e2_g06": 8.65,
+      "e2_g07": -2.85,
+      "e2_g08": 4.24,
+      "e2_g09": 4.61
+    },
+    "mean_val": 78.29,
+    "mean_test": 75.72,
+    "mean_val_minus_test": 2.57,
+    "min_val_minus_test": -2.85,
+    "max_val_minus_test": 8.65
+  },
+  "corpus_journals_years_and_subtypes": {
+    "included_papers": 130,
+    "journal_counts": {
+      "Sensors (Basel, Switzerland)": 49,
+      "Scientific reports": 49,
+      "PloS one": 15,
+      "Materials (Basel, Switzerland)": 4,
+      "Biomimetics (Basel, Switzerland)": 3,
+      "Journal of imaging": 2,
+      "Computational intelligence and neuroscience": 2,
+      "Frontiers in neurorobotics": 2,
+      "Frontiers in artificial intelligence": 1,
+      "Heliyon": 1,
+      "PeerJ. Computer science": 1,
+      "The International journal, advanced manufacturing technology": 1
+    },
+    "top3_journals_count": 113,
+    "top3_journals_pct": 86.9,
+    "n_distinct_journals": 12,
+    "year_counts": {
+      "2020": 2,
+      "2021": 2,
+      "2022": 6,
+      "2023": 14,
+      "2024": 18,
+      "2025": 44,
+      "2026": 44
+    },
+    "years_2025_2026_count": 88,
+    "years_2025_2026_pct": 67.7,
+    "f14_breakdown": {
+      "rerun_stated": 84,
+      "mixed": 11,
+      "not_applicable": 1
+    },
+    "f08_breakdown": {
+      "same_set": 2,
+      "separate": 6
+    }
+  }
+}

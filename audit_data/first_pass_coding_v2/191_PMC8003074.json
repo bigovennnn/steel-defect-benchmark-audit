@@ -1,0 +1,12 @@
+{
+  "idx": 191,
+  "pmcid": "PMC8003074",
+  "eligibility": "exclude",
+  "exclusion_code": "E2",
+  "eligibility_reason": "Trains and evaluates a 5-class BNN image classifier on cropped 200x200 sub-regions from four NEU-DET classes (reporting 97.9% binary and 88.07% 5-class classification accuracy) and only applies Selective Search + NMS qualitatively in Fig. 9 without bounding-box detection evaluation.",
+  "detector_family": "",
+  "is_preprint_or_version_note": "",
+  "datasets": [],
+  "code_links": [],
+  "coder_notes": "Re-coded by Gemini (Gemini 4 Hydrogen) on 2026-11-14. Reclassified from regex-generated include (which misidentified detector_family as YOLO and hallucinated mAP50=92.1 / baseline=89.6 from a cited paper in §1) to exclude (E2): §2.1.1-§2.1.2 select 4 NEU-DET classes and extract 200x200 sub-regions plus defect-free sub-regions to train a 5-class BNN image classifier (§2.2); §3.1 evaluates only image classification accuracy (97.9% binary defective/defect-free, 88.07% 5-class); §2.4 and §3.3 apply Selective Search + BNN + NMS only qualitatively (Fig. 9) with no quantitative bounding-box detection evaluation (no mAP, AP, box recall, or IoU evaluation metrics)."
+}

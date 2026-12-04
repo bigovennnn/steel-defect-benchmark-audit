@@ -1,0 +1,251 @@
+{
+  "idx": 85,
+  "pmcid": "PMC12913998",
+  "eligibility": "include",
+  "exclusion_code": "",
+  "eligibility_reason": "Original research proposing DEENet (built upon YOLOv8 with CNN-Transformer dual encoder) for bounding-box steel surface defect detection evaluated on NEU-DET and GC10-DET.",
+  "detector_family": "YOLOv8 (DEENet CNN-Transformer dual-encoder)",
+  "is_preprint_or_version_note": "",
+  "datasets": [
+    {
+      "dataset": "NEU-DET",
+      "fields": {
+        "F01": {
+          "status": "reported",
+          "value": "1,800 grayscale images, 6 classes (300/class), 200x200 pixels, NEU [39]; Kaggle dataset link in Data availability",
+          "evidence": "Each category contains 300 samples, yielding a total of 1,800 grayscale images with an original resolution of 200 × 200 pixels.",
+          "location": "§Experiments > Dataset and experimental settings; Data availability"
+        },
+        "F02": {
+          "status": "reported",
+          "value": "train/test = 8:2 random split (1,440 training / 360 test images)",
+          "evidence": "For experimental purposes, the dataset was randomly split 8:2 into training and test sets, resulting in 1,440 training images and 360 test images.",
+          "location": "§Experiments > Dataset and experimental settings"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including Data availability)"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F05": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (§Dataset and experimental settings mentions 'validation loss' only for LR decay, not checkpoint selection)"
+        },
+        "F07": {
+          "status": "ambiguous",
+          "value": "8:2 train/test split defined and §Robustness analysis perturbs the test set (clean mAP 81.4 matches Tables 5 and 7), but §Dataset and experimental settings also mentions 'validation loss' and Tables 4-7 do not explicitly name the evaluation split",
+          "evidence": "We simulated interference in a real industrial environment by applying Gaussian noise to the test set and adjusting the brightness.",
+          "location": "§Experiments > Dataset and experimental settings; §Robustness analysis; Tables 4-7, 9"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "§Experiments > Dataset and experimental settings; §Robustness analysis"
+        },
+        "F09": {
+          "status": "ambiguous",
+          "value": "640x640 shown as DEENet architectural input tensor (B, 3, 640, 640) in Table 2, but §Experiments and Table 3 do not explicitly state training and inference input dimensions (raw NEU-DET resolution is 200x200)",
+          "evidence": "Preprocessing / Patch Embedding | (B, 3, 640, 640) | CNN: (B, 64, 320, 320)ViT: (B, 128, 160, 160)",
+          "location": "§The overview of methods; Table 2"
+        },
+        "F10": {
+          "status": "reported",
+          "value": "1,000 epochs (Table 3 and §Further analysis; §Dataset and experimental settings prose mistakenly writes '1,000 iterations')",
+          "evidence": "according to Table 3, the model was trained for a total of 1000 epochs",
+          "location": "§Experiments > Dataset and experimental settings; Table 3; §Further analysis"
+        },
+        "F11": {
+          "status": "reported",
+          "value": "16 (training mini-batch size)",
+          "evidence": "Batch Size | 16",
+          "location": "§Experiments > Dataset and experimental settings; Table 3"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F14": {
+          "status": "ambiguous",
+          "value": "unclear / potentially mixed: §Model performance comparison implies YOLO baselines were run 'Under identical hyperparameter settings', while RT-DETR40, MSD-YOLO41, and MD-YOLO42 carry literature citations in Tables 5-6 without stating rerun vs copied",
+          "evidence": "Under identical hyperparameter settings, our method yields mAP gains of 11.1% over YOLOv5s, 7.7% over YOLOv9, 9.6% over YOLOv10, and 7.6% over YOLOv11.",
+          "location": "§Experiments > Model performance comparison; Tables 5, 6"
+        },
+        "F15": {
+          "status": "ambiguous",
+          "value": "NVIDIA GeForce RTX 3090 (24 GB) GPU and Intel Xeon Gold 5218 CPU reported; FPS reported in §Comparative study of activation functions (104 FPS for DEENet-Mish, Fig. 8), but inference batch size, precision, warmup, and pre/post-processing not stated",
+          "evidence": "All experiments were conducted on a Windows 10 operating system with an Intel Xeon Gold 5218 CPU, 64 GB RAM, and an NVIDIA GeForce RTX 3090 GPU with 24 GB memory.",
+          "location": "§Experiments > Dataset and experimental settings; §Comparative study of activation functions (Fig. 8)"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "no code link (Data availability provides Kaggle NEU-DET dataset link only)",
+          "evidence": "",
+          "location": "Data availability; full text checked"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including Data availability)"
+        }
+      },
+      "main_result": {
+        "model": "DEENet",
+        "map50": 81.4,
+        "map50_95": null,
+        "baseline": "YOLOv8",
+        "baseline_map50": 76.6,
+        "improvement_pp": 4.8,
+        "single_run": null,
+        "evidence": "Method 5, namely the proposed DEENet algorithm, combines the Dual-Branch Backbone, DCF, and C2f_EEM modules, increasing the mAP from 76.6% of the baseline model to 81.4%, an increase of 4.8%",
+        "location": "§Experiments > Ablation studies; Table 5; Table 7; Abstract"
+      }
+    },
+    {
+      "dataset": "GC10-DET",
+      "fields": {
+        "F01": {
+          "status": "not_reported_in_paper",
+          "value": "only dataset name 'GC10-DET dataset' stated in §Generalization analysis; image count, class count, citation, and source link not stated",
+          "evidence": "",
+          "location": "§Experiments > Generalization analysis on GC10-DET dataset; Data availability"
+        },
+        "F02": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "§Experiments > Generalization analysis on GC10-DET dataset; full text checked"
+        },
+        "F03": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F04": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F05": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F06": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F07": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "§Experiments > Generalization analysis on GC10-DET dataset; Table 8"
+        },
+        "F08": {
+          "status": "not_reported_in_paper",
+          "value": "unclear",
+          "evidence": "",
+          "location": "§Experiments > Generalization analysis on GC10-DET dataset"
+        },
+        "F09": {
+          "status": "ambiguous",
+          "value": "640x640 shown as DEENet architectural input tensor (B, 3, 640, 640) in Table 2, but §Generalization analysis on GC10-DET dataset gives no GC10-DET input dimensions",
+          "evidence": "Preprocessing / Patch Embedding | (B, 3, 640, 640) | CNN: (B, 64, 320, 320)ViT: (B, 128, 160, 160)",
+          "location": "§The overview of methods; Table 2"
+        },
+        "F10": {
+          "status": "ambiguous",
+          "value": "1,000 epochs stated in Table 3 under §Dataset and experimental settings (immediately following NEU-DET setup); not explicitly stated to apply to GC10-DET in §Generalization analysis",
+          "evidence": "Number of Epochs | 1000",
+          "location": "§Experiments > Dataset and experimental settings; Table 3"
+        },
+        "F11": {
+          "status": "ambiguous",
+          "value": "16 stated in Table 3 under §Dataset and experimental settings (immediately following NEU-DET setup); not explicitly stated to apply to GC10-DET in §Generalization analysis",
+          "evidence": "Batch Size | 16",
+          "location": "§Experiments > Dataset and experimental settings; Table 3"
+        },
+        "F12": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F13": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked"
+        },
+        "F14": {
+          "status": "not_reported_in_paper",
+          "value": "not stated whether Table 8 comparison models on GC10-DET were retrained or copied from literature",
+          "evidence": "",
+          "location": "§Experiments > Generalization analysis on GC10-DET dataset; Table 8"
+        },
+        "F15": {
+          "status": "not_applicable",
+          "value": "no inference speed (FPS or latency) reported for GC10-DET (Table 8 reports mAP, Precision, Recall, Params, and FLOPs only)",
+          "evidence": "",
+          "location": "§Experiments > Generalization analysis on GC10-DET dataset; Table 8"
+        },
+        "F16": {
+          "status": "not_reported_in_paper",
+          "value": "no code link",
+          "evidence": "",
+          "location": "Data availability; full text checked"
+        },
+        "F17": {
+          "status": "not_reported_in_paper",
+          "value": "",
+          "evidence": "",
+          "location": "full text checked (including Data availability)"
+        }
+      },
+      "main_result": {
+        "model": "DEENet",
+        "map50": 71.5,
+        "map50_95": null,
+        "baseline": "YOLOv8 (host baseline in Table 8; §Generalization analysis highlights YOLOv10 = 70.4, +1.1 pp)",
+        "baseline_map50": 69.2,
+        "improvement_pp": 2.3,
+        "single_run": null,
+        "evidence": "As shown in Table 8, DEENet maintains a competitive mAP of 71.5%, outperforming YOLOv10 by 1.1%.",
+        "location": "§Experiments > Generalization analysis on GC10-DET dataset; Table 8"
+      }
+    }
+  ],
+  "code_links": [
+    "https://www.kaggle.com/datasets/kaustubhdikshit/neu-surface-defect-database"
+  ],
+  "coder_notes": "Re-coded by Gemini (Gemini 4 Hydrogen) on 2026-11-14. Previously regex-generated draft misidentified the model as YOLO11-improved, fabricated baseline_map50 (78.9) on NEU-DET and both values (65.0 vs 62.5) on GC10-DET, extrapolated NEU-DET raw 200x200 size as F09 for both datasets while missing Table 2 (B,3,640,640), missed Table 3 Batch Size (16), wrongly marked GC10-DET F01 and F15 reported, and extrapolated NEU-DET F14 to GC10-DET. Internal inconsistencies in the paper: (1) Table 4 and §Comparison give DEENet Cr AP = 53.5% on NEU-DET (6-class mean = 81.40%), whereas Table 6 and §Model performance comparison give Cr AP = 56.5% (which would yield mean 81.90%); (2) Table 4 compares YOLOv8 (6-class mean = 76.52%) vs DEENet, while §Ablation studies reports YOLOv8 baseline mAP = 76.6% (not shown in Table 7 rows, and Table 5 omits YOLOv8); (3) Table 7 appears to swap FLOPs/G (8.2) and Param/M (12.4) for DEENet compared with Tables 5 and 8 (Param/M=8.2, FLOPs/G=12.4), and Table 8 prints YOLOv8 Param/M=12.4, FLOPs/G=8.2; (4) §Dataset and experimental settings prose says '1,000 iterations' whereas Table 3 and §Further analysis say '1000 epochs', and line 84 mentions 'validation loss' despite only an 8:2 train/test split being defined; (5) Table 8 caption says 'for each defect type' although only overall metrics are shown, and model citations shift from [40-42] in Tables 5-6 to [33-35] in Table 8; (6) Discussion states evaluation is primarily on NEU-DET and lacks broader validation, giving no GC10-DET dataset statistics, split, or training details."
+}
