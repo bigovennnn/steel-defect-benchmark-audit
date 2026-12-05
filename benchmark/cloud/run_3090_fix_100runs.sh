@@ -7,7 +7,9 @@
 #   1. Foreground test (30s preflight only, val split only):
 #        bash benchmark/cloud/run_3090_fix_100runs.sh --smoke
 #   2. Full 100-run background queue (5 concurrent on 24GB RTX 3090):
-#        nohup bash benchmark/cloud/run_3090_fix_100runs.sh --shutdown > fix100.log 2>&1 &
+#        nohup bash benchmark/cloud/run_3090_fix_100runs.sh > fix100.log 2>&1 &
+#      Only add --shutdown on your own dedicated cloud instance if you want it
+#      to power off after results are exported. Do not use it on a shared host.
 #      Monitor progress:
 #        tail -f fix100.log
 # ==============================================================================
