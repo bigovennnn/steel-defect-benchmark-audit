@@ -76,8 +76,10 @@ python scripts/stepH_export_public_external_cohort.py --verify
 ### 3. Run Verified 100-Run RTX 3090 Module + Interaction Queue
 ```bash
 # Runs CPU preflight (493/499 COCO transfer check), then 40 Mod-10S + 60 Split×Model runs
-nohup bash benchmark/cloud/run_3090_fix_100runs.sh --shutdown > fix100.log 2>&1 &
+nohup bash benchmark/cloud/run_3090_fix_100runs.sh > fix100.log 2>&1 &
 ```
+
+The example leaves the host running. Only add `--shutdown` if you are using your own dedicated cloud instance and want it to power off after results are exported. Do not use it on a shared host.
 
 ### 4. Regenerate Publication Figures (16 Active Figure Scripts)
 ```bash
